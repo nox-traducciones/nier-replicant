@@ -2,6 +2,12 @@
 
 Una entrada por versión, de la más nueva a la más vieja (REPO.md del kit, «Versiones»). La web de las traducciones la muestra en «Cambios»: el título es la primera línea, y cada viñeta, un cambio. Sin spoilers.
 
+## 0.9.2 — 2026-12-02
+
+Ajuste de nombre de salida para imágenes `.dec.iso` en el instalador.
+
+- El instalador ahora conserva la extensión compuesta al nombrar la copia traducida (`NOMBRE (Español).dec.iso` en lugar de `NOMBRE.dec (Español).iso`).
+
 ## 0.9.1 — 2026-12-02
 
 Soporte directo para imágenes `.iso` descifradas de PS3 en el instalador.
