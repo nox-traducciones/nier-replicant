@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-02",
  "status": "preparation",
- "stage": "Set de oro",
+ "stage": "Piloto",
  "version": null,
  "lines": 14777,
  "done": 0,
@@ -65,8 +65,8 @@
   {
    "n": 4,
    "name": "Set de oro",
-   "state": "pending",
-   "note": null
+   "state": "done",
+   "note": "14 de 14 casos bien en `oro-001`; `golden.lock.json` y `kit.lock.json` vigentes."
   },
   {
    "n": 5,
