@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-02",
  "status": "preparation",
- "stage": "Inventario y costo",
+ "stage": "Glosario y fichas",
  "version": null,
  "lines": 14777,
  "done": 0,
@@ -53,8 +53,8 @@
   {
    "n": 2,
    "name": "Inventario y costo",
-   "state": "pending",
-   "note": "14.777 líneas"
+   "state": "done",
+   "note": "14.777 líneas (11.574 únicas); ~89 % salen 1:1 de *ver. 1.22* y ~1.459 únicas (~8–10 lotes) pasan por agentes."
   },
   {
    "n": 3,

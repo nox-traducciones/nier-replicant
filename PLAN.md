@@ -38,8 +38,23 @@ Antes de esto no se decide nada más.
 
 ### Fase 2. Inventario y costo
 
-- [ ] Volumen por sección (`loc.py progress`).
-- [ ] Costo estimado por sección, antes de empezarla.
+> 14.777 líneas (11.574 únicas); ~89 % salen 1:1 de *ver. 1.22* y ~1.459 únicas (~8–10 lotes) pasan por agentes.
+
+- [x] Volumen por sección (`loc.py progress`).
+- [x] Costo estimado por sección, antes de empezarla.
+
+Cruce de los 112 archivos de PS3 (14.777 líneas traducibles + 156 excluidas en `tools/hooks.py`) contra *NieR Replicant ver.1.22474487139* (Steam) y estimación de tokens por lote completo (4 agentes: traductor, revisor, corrector y editor; referencia de `METHOD.md`: ~100.000 tokens leídos y ~72.000 escritos cada 250 líneas únicas):
+
+| Sección | Líneas | Únicas | 1:1 *ver. 1.22* | A agentes (únicas) | Lotes (~250) | Tokens leídos est. | Tokens escritos est. |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Interfaz | 1.429 | 1.216 | 1.362 | 65 | 1 | ~26.000 | ~19.000 |
+| Objetos y equipo | 894 | 766 | 884 | 4 | 1 | ~4.000 | ~3.000 |
+| Lugares | 54 | 50 | 53 | 1 | 1 | ~2.000 | ~1.500 |
+| Secundarias | 810 | 752 | 736 | 71 | 1 | ~28.000 | ~20.000 |
+| Historia | 11.590 | 8.845 | 10.115 | 1.318 | 6 | ~527.000 | ~380.000 |
+| **Total Fase 6** | **14.777** | **11.574** | **13.150 (89,0 %)** | **1.459** | **8–10** | **~587.000** | **~423.500** |
+
+Desglose de las 1.627 líneas (1.459 únicas) que no empatan 1:1 con español en *ver. 1.22*: 391 con retoque menor en el japonés de *ver. 1.22* (similitud ≥ 80 % y español oficial de referencia), 1.082 presentes en japonés de *ver. 1.22* pero con celda española vacía (bloques residuales o descartados en 2021) y 154 exclusivas de PS3 o con cambio sustancial. Fases previas estimadas: Fase 3 (terminólogo + perfilador, ~150.000–250.000 leídos / ~40.000–70.000 escritos) y Fase 4 (set de oro, ~35.000 leídos / ~15.000 escritos).
 
 ### Fase 3. Glosario y fichas
 
