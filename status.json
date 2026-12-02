@@ -2,7 +2,7 @@
  "updated": "2026-12-02",
  "status": "beta",
  "stage": "Prueba en el juego",
- "version": null,
+ "version": "0.9.0",
  "lines": 14615,
  "done": 14615,
  "sections": [
@@ -89,9 +89,19 @@
   {
    "n": 8,
    "name": "Entrega",
-   "state": "pending",
+   "state": "in_progress",
    "note": null
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "version": "0.9.0",
+   "date": "2026-12-02",
+   "title": "Primera versión de prueba (beta).",
+   "items": [
+    "Todo el juego en español (14.615 líneas: interfaz, objetos y equipo, lugares, historia y misiones secundarias), todavía en prueba en el juego.",
+    "Instalador autónomo para Windows (`nier-replicant-esp-install.exe`) y script multiplataforma (`install.py`) que generan una copia traducida sin modificar la original."
+   ]
+  }
+ ]
 }

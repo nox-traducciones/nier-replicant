@@ -231,14 +231,36 @@ def pseudolocalize(text: str) -> str:
     return "\n".join(_pseudo_line(ln) for ln in text.split("\n"))
 
 
-def build_ps3_files(
-    ps3_dir: Path = PS3_EXTRACTED,
+FIXED_TEXT_FILES = (
+    "TEXT/NIER_TEXT.TXD",
+    "TEXT/TALK_TEXT/TALKER_NAME.PS3.TND",
+    "TEXT/INFO_TEXT/INFOWINDOW.JA.INW",
+    "TEXT/RADIO_TEXT/RADIO_A.JA.RAW",
+    "TEXT/RADIO_TEXT/RADIO_B.JA.RAW",
+    "TEXT/TALK_TEXT/TALK_A.JA.PS3.TKD",
+    "TEXT/TALK_TEXT/TALK_B.JA.PS3.TKD",
+    "TEXT/TALK_TEXT/TALK_C.JA.PS3.TKD",
+    "TEXT/TALK_TEXT/TALK_D.JA.PS3.TKD",
+    "TEXT/TALK_TEXT/TALK_COMMON.JA.PS3.TKD",
+    "TEXT/CAPTION_TEXT/CAPTION_SCRIPT.JA.PS3.CAP",
+)
+
+
+def build_ps3_files_from_blobs(
+    blobs: dict[str, bytes],
     translations: dict[str, str] | None = None,
     pseudo: bool = False,
 ) -> dict[str, bytes]:
-    """Rebuild all 112 PS3 text files in memory from translations (or pseudo)."""
+    """Rebuild all 112 PS3 text files in memory from raw CPK blobs + translations."""
     tr = translations or {}
     built: dict[str, bytes] = {}
+    by_upper = {k.upper(): v for k, v in blobs.items()}
+
+    def get_blob(rel: str) -> bytes:
+        data = by_upper.get(rel.upper())
+        if data is None:
+            raise KeyError(f"Falta el archivo esperado en el juego: {rel}")
+        return data
 
     def resolve(key: str, orig: str) -> str:
         if pseudo:
@@ -252,7 +274,7 @@ def build_ps3_files(
 
     # 1. TEXT/NIER_TEXT.TXD
     rel = "TEXT/NIER_TEXT.TXD"
-    rows, trailing = _split_tsv_crlf((ps3_dir / rel).read_bytes())
+    rows, trailing = _split_tsv_crlf(get_blob(rel))
     for r in rows:
         if len(r) >= 2 and r[1].strip():
             key = f"{_txd_prefix(r[0])}#{r[0]}"
@@ -261,7 +283,7 @@ def build_ps3_files(
 
     # 2. TEXT/TALK_TEXT/TALKER_NAME.PS3.TND
     rel = "TEXT/TALK_TEXT/TALKER_NAME.PS3.TND"
-    rows, trailing = _split_tsv_crlf((ps3_dir / rel).read_bytes())
+    rows, trailing = _split_tsv_crlf(get_blob(rel))
     for r in rows:
         if len(r) >= 2 and r[1].strip():
             r[1] = resolve(f"ui/talker_name#{r[0]}", r[1])
@@ -269,7 +291,7 @@ def build_ps3_files(
 
     # 3. TEXT/INFO_TEXT/INFOWINDOW.JA.INW
     rel = "TEXT/INFO_TEXT/INFOWINDOW.JA.INW"
-    rows, trailing = _split_tsv_crlf((ps3_dir / rel).read_bytes())
+    rows, trailing = _split_tsv_crlf(get_blob(rel))
     for idx, r in enumerate(rows):
         if len(r) > 12 and r[12].strip():
             r[12] = resolve(f"ui/infowindow#R{idx:04d}_title", r[12])
@@ -280,7 +302,7 @@ def build_ps3_files(
     # 4. RADIO
     for part, key_file in (("A", "story/radio_a"), ("B", "story/radio_b")):
         rel = f"TEXT/RADIO_TEXT/RADIO_{part}.JA.RAW"
-        rows, trailing = _split_tsv_crlf((ps3_dir / rel).read_bytes())
+        rows, trailing = _split_tsv_crlf(get_blob(rel))
         for idx, r in enumerate(rows):
             if len(r) > 11 and r[11].strip():
                 r[11] = resolve(f"{key_file}#R{idx:04d}", r[11])
@@ -295,7 +317,7 @@ def build_ps3_files(
         ("TALK_COMMON.JA.PS3.TKD", "story/talk_common"),
     ]:
         rel = f"TEXT/TALK_TEXT/{fname}"
-        rows, trailing = _split_tsv_crlf((ps3_dir / rel).read_bytes())
+        rows, trailing = _split_tsv_crlf(get_blob(rel))
         for idx, r in enumerate(rows):
             if len(r) > 15 and r[15].strip():
                 r[15] = resolve(f"{key_file}#R{idx:04d}", r[15])
@@ -303,22 +325,75 @@ def build_ps3_files(
 
     # 6. CAPTION_SCRIPT
     rel = "TEXT/CAPTION_TEXT/CAPTION_SCRIPT.JA.PS3.CAP"
-    rows, trailing = _split_tsv_crlf((ps3_dir / rel).read_bytes())
+    rows, trailing = _split_tsv_crlf(get_blob(rel))
     for idx, r in enumerate(rows):
         if len(r) > 9 and r[9].strip():
             r[9] = resolve(f"story/caption_script#R{idx:04d}", r[9])
     built[rel] = _join_tsv_crlf(rows, trailing)
 
     # 7. EVENT/CAPTION/*.JA.PS3.CAP
-    for p in sorted((ps3_dir / "EVENT/CAPTION").glob("*.JA.PS3.CAP")):
-        rel = f"EVENT/CAPTION/{p.name}"
-        stem = p.name.replace(".JA.PS3.CAP", "")
-        rows, trailing = _split_tsv_crlf(p.read_bytes())
+    cap_keys = sorted(
+        k for k in blobs
+        if k.upper().startswith("EVENT/CAPTION/") and k.upper().endswith(".JA.PS3.CAP")
+    )
+    for rel in cap_keys:
+        fname = rel.split("/")[-1]
+        stem = fname[:-len(".JA.PS3.CAP")]
+        rows, trailing = _split_tsv_crlf(blobs[rel])
         for idx, r in enumerate(rows):
             if len(r) > 9 and r[9].strip():
                 r[9] = resolve(f"story/event_captions#{stem}_R{idx:04d}", r[9])
         built[rel] = _join_tsv_crlf(rows, trailing)
 
+    return built
+
+
+def build_ps3_files(
+    ps3_dir: Path = PS3_EXTRACTED,
+    translations: dict[str, str] | None = None,
+    pseudo: bool = False,
+) -> dict[str, bytes]:
+    """Rebuild all 112 PS3 text files in memory from an extracted directory."""
+    blobs = {rel: (ps3_dir / rel).read_bytes() for rel in _list_ps3_text_files(ps3_dir)}
+    return build_ps3_files_from_blobs(blobs, translations=translations, pseudo=pseudo)
+
+
+def build_ps3_files_from_sdat(
+    sdat_path: Path,
+    translations: dict[str, str],
+    use_western_font: bool = False,
+    pseudo: bool = False,
+) -> dict[str, bytes]:
+    """Read original text files directly from STABLE.SDAT in memory and apply translations."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from cpk import CpkArchive
+    from sdat import SdatReader
+
+    needed_fixed = {p.upper() for p in FIXED_TEXT_FILES}
+    blobs: dict[str, bytes] = {}
+    western_fonts: dict[str, bytes] = {}
+    with SdatReader(sdat_path) as sr:
+        cpk = CpkArchive(sr)
+        for e in cpk.entries:
+            up = e["path"].upper()
+            if up in needed_fixed or (up.startswith("EVENT/CAPTION/") and up.endswith(".JA.PS3.CAP")):
+                blobs[e["path"]] = cpk.read_entry(e, decompress=True)
+            elif use_western_font and up == "FONT/FONT_MAIN.PS3.BIN":
+                western_fonts["FONT/FONT_MAIN_JP.PS3.BIN"] = cpk.read_entry(e, decompress=False)
+            elif use_western_font and up == "FONT/FONT_VRAM.PS3.BIN":
+                western_fonts["FONT/FONT_VRAM_JP.PS3.BIN"] = cpk.read_entry(e, decompress=False)
+
+    missing = sorted(p for p in FIXED_TEXT_FILES if p.upper() not in {k.upper() for k in blobs})
+    if missing:
+        raise ValueError(
+            "Este STABLE.SDAT no corresponde a NieR Replicant japonés para PS3 (BLJM60223); "
+            f"faltan archivos esperados ({missing[0]})."
+        )
+    built = build_ps3_files_from_blobs(blobs, translations=translations, pseudo=pseudo)
+    if use_western_font:
+        if len(western_fonts) != 2:
+            raise ValueError("No se encontraron las fuentes occidentales dentro de STABLE.SDAT.")
+        built.update(western_fonts)
     return built
 
 
