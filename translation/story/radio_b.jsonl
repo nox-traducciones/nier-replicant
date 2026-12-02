@@ -440,7 +440,9 @@
 {"key": "story/radio_b#R0450", "es": "Ha muerto. Volvamos con el cliente."}
 {"key": "story/radio_b#R0452", "es": "Puede que haya más al acecho entre la polvareda."}
 {"key": "story/radio_b#R0453", "es": "Será mejor que informemos al cliente sobre esta Sombra."}
+{"key": "story/radio_b#R0454", "es": "¡Así que esta es la Sombra que se ha instalado en las llanuras del sur...!"}
 {"key": "story/radio_b#R0455", "es": "Hemos vengado a los carteros. Hora de volver e informar al respecto."}
+{"key": "story/radio_b#R0456", "es": "¡Así que esta es la Sombra que estaba sellada en el templo...!"}
 {"key": "story/radio_b#R0458", "es": "En fin, no tenemos nada más que hacer aquí. Volvamos e informemos al rey."}
 {"key": "story/radio_b#R0459", "es": "Esas Sombras son un hueso duro de roer cuando trabajan en equipo."}
 {"key": "story/radio_b#R0460", "es": "Seguro que volvemos a ver este tipo de tácticas. Será mejor que andemos con cuidado en adelante"}
@@ -449,11 +451,18 @@
 {"key": "story/radio_b#R0463", "es": "Vaya tela. No me extraña que la encerraran."}
 {"key": "story/radio_b#R0464", "es": "¡Pero no hay quien pueda con nosotros dos!"}
 {"key": "story/radio_b#R0465", "es": "Ya te digo. Ahora, llevémonos al bandido superviviente a Fachada."}
+{"key": "story/radio_b#R0466", "es": "Allí... parece que podemos seguir adelante."}
+{"key": "story/radio_b#R0467", "es": "...¿Qué hay escrito?"}
 {"key": "story/radio_b#R0468", "es": "A saber. Parece que tiene algo escrito, pero no sé lo que quiere decir."}
 {"key": "story/radio_b#R0469", "es": "¡Cuán inútil por tu parte!\nEn fin..., vamos a preguntarle a Popola."}
 {"key": "story/radio_b#R0470", "es": "¡Deprisa! ¡El chaval no va a durar mucho!"}
 {"key": "story/radio_b#R0471", "es": "¡Lo sé!"}
+{"key": "story/radio_b#R0472", "es": "¡¡Cuidado!!"}
+{"key": "story/radio_b#R0473", "es": "¡N-No puedo aguantar más!\n¡¡¡A-Aaaahhh!!!"}
 {"key": "story/radio_b#R0474", "es": "La mansión encantada del señorito Emil"}
+{"key": "story/radio_b#R0475", "es": "¡Ahora en aquella plaza! ¡Vamos a darle caza!"}
+{"key": "story/radio_b#R0476", "es": "¡Ahora! ¡Dale el golpe de gracia con el botón B!"}
+{"key": "story/radio_b#R0477", "es": "¡Es inútil! ¡No acabaremos nunca si nos entretenemos con esa morralla!\n¡Apunta a los ojos rojos!"}
 {"key": "story/radio_b#R0478", "es": "¿Es aquí?"}
 {"key": "story/radio_b#R0479", "es": "¡Tienes que sacarlo de ahí ahora mismo!"}
 {"key": "story/radio_b#R0480", "es": "¡Oh, qué gran consejo!"}
@@ -466,8 +475,19 @@
 {"key": "story/radio_b#R0487", "es": "¡Ya no es posible «coexistir»!\n¡Jamás! ¡Jamás! ¡Jamás!"}
 {"key": "story/radio_b#R0488", "es": "(¡Tenga cuidado, mi señor!)."}
 {"key": "story/radio_b#R0489", "es": "¡Debemos proteger al rey y al consejero!"}
+{"key": "story/radio_b#R0490", "es": "¡Vengad a nuestros compañeros! ¡Aniquilad a los lobos!"}
+{"key": "story/radio_b#R0491", "es": "(¡¡Visitante, diríjanos!!)."}
+{"key": "story/radio_b#R0492", "es": "(¡El tamaño de la manada no importa!\nSi logramos abatir al líder de los lobos...)."}
+{"key": "story/radio_b#R0493", "es": "(¡No os entretengáis con la morralla!\n¡¡Abatid al líder de los lobos!!)."}
+{"key": "story/radio_b#R0494", "es": "Ah, justo a tiempo."}
 {"key": "story/radio_b#R0495", "es": "¿Qué?"}
+{"key": "story/radio_b#R0496", "es": "Verás, necesito que me compres una cosa en Nido del Águila."}
+{"key": "story/radio_b#R0497", "es": "Quiero usar un adhesivo muy potente llamado «seda de araña del valle» para reparar el tejado. ¿Podrías encargarte?"}
+{"key": "story/radio_b#R0498", "es": "¿Esa aldea donde se encierran en esos depósitos?"}
 {"key": "story/radio_b#R0499", "es": "No, señor."}
+{"key": "story/radio_b#R0500", "es": "En esa aldea no tratan con forasteros."}
+{"key": "story/radio_b#R0501", "es": "Pues... parece que últimamente ha cambiado. Por lo visto hasta han abierto una tienda."}
+{"key": "story/radio_b#R0502", "es": "¿Te importaría ir a comprarlo y echar un vistazo de paso?"}
 {"key": "story/radio_b#R0503", "es": "¿No te alegras de volver a casa, Kainé?"}
 {"key": "story/radio_b#R0504", "es": "Pero si ese lugar es una letrina del infierno."}
 {"key": "story/radio_b#R0505", "es": "No te pongas nerviosa, Kainé. Te protegeremos."}
@@ -485,14 +505,19 @@
 {"key": "story/radio_b#R0517", "es": "Eh... ¿Quién anda ahí?"}
 {"key": "story/radio_b#R0518", "es": "¡Ji, ji, ji! Ah, al crío no le pasa nada."}
 {"key": "story/radio_b#R0519", "es": "Se acabó... Todo se acabó..."}
+{"key": "story/radio_b#R0520", "es": "¡Iiihhh!"}
 {"key": "story/radio_b#R0521", "es": "¡Socorro! ¡Ayuda, por favor!"}
+{"key": "story/radio_b#R0522", "es": "¡Una Sombra, una Sombraaa!"}
 {"key": "story/radio_b#R0523", "es": "¡Aguanta! ¡Ese no está poseído!"}
+{"key": "story/radio_b#R0524", "es": "¡No te acerques! ¡Engendro poseído por una Sombra!"}
 {"key": "story/radio_b#R0525", "es": "¡Aléjate, chico! ¡Tu hermana es uno de ellos ahora!"}
 {"key": "story/radio_b#R0526", "es": "¡Me da igual lo que sea! Es mi hermana y la quiero."}
 {"key": "story/radio_b#R0527", "es": "¡Aaaaah! ¡Kainé! ¡No... puedo más!"}
 {"key": "story/radio_b#R0528", "es": "Vamos! ¡Ayúdame a acabar con ella!"}
 {"key": "story/radio_b#R0529", "es": "Estoy en ello."}
 {"key": "story/radio_b#R0530", "es": "¡Su punto débil está en la espalda!\n¡Ataca desde arriba!"}
+{"key": "story/radio_b#R0531", "es": "Quién iba a pensar que habría un pasadizo en un sitio así..."}
+{"key": "story/radio_b#R0532", "es": "Es absurdamente rebuscado."}
 {"key": "story/radio_b#R0533", "es": "¡Pft! No detecto ni un ápice de inteligencia en ese bloque de hierro."}
 {"key": "story/radio_b#R0534", "es": "¡¿Qué importa su inteligencia cuando te puede aplastar como a un insecto?!"}
 {"key": "story/radio_b#R0535", "es": "¡Ninguna máquina es rival para nuestra inteligencia y habilidad!"}
@@ -564,6 +589,11 @@
 {"key": "story/radio_b#R0601", "es": "Espero que esté en el cielo, de pesca junto al estanque."}
 {"key": "story/radio_b#R0602", "es": "Eso espero yo también, Weiss."}
 {"key": "story/radio_b#R0603", "es": "Es fascinante cómo la alta cocina sobrevive incluso durante las hambrunas."}
+{"key": "story/radio_b#R0604", "es": "¡Y es que la buena comida hace feliz a la gente!"}
+{"key": "story/radio_b#R0605", "es": "¿Cuál es tu comida favorita, Emil?"}
+{"key": "story/radio_b#R0606", "es": "A ver... ¡Macarons y milhojas!\n¡Ah, pero si me hicieran elegir entre la tarta de crepes y el milhojas, no sabría cuál escoger!\n¡Y con una tarta de chocolate, no puede faltar el helado de vainilla por encima!\n¡Y además, tarta de frutas, crème brûlée y un bizcocho chiffon bien tiernooo!\n¡Ah, pero sería una falta de respeto olvidarse del clásico pastel de fresas con nata!"}
+{"key": "story/radio_b#R0607", "es": "Entendido. Es decir, no he entendido absolutamente nada, pero tu entusiasmo ha quedado meridianamente claro."}
+{"key": "story/radio_b#R0608", "es": "¡Sí!"}
 {"key": "story/radio_b#R0609", "es": "Me pregunto si esta gente usará la misma máscara toda la vida."}
 {"key": "story/radio_b#R0610", "es": "A saber. La lavarán en algún momento, ¿no?"}
 {"key": "story/radio_b#R0611", "es": "Es más higiénico que el mismo papel pegado a las mismas tapas de por vida."}
@@ -587,10 +617,13 @@
 {"key": "story/radio_b#R0629", "es": "En eso estamos de acuerdo: otra cosa no, pero romántica sí que era."}
 {"key": "story/radio_b#R0630", "es": "Sí, supongo que sí."}
 {"key": "story/radio_b#R0631", "es": "Está hasta arriba de pociones y documentos extraños."}
+{"key": "story/radio_b#R0632", "es": "También hay armas. ¡Ah, y hasta bombas!"}
 {"key": "story/radio_b#R0633", "es": "¿Qué diablos estaba transportando esa anciana?"}
 {"key": "story/radio_b#R0634", "es": "Una sabia elección. Registrar las posesiones ajenas es un hábito despreciable."}
+{"key": "story/radio_b#R0635", "es": "Pero ¿qué habría dentro? Qué curiosidad..."}
 {"key": "story/radio_b#R0636", "es": "Medicinas y explosivos de nuevo. ¿Para qué es todo esto?"}
 {"key": "story/radio_b#R0637", "es": "Un suministro así sería suficiente para el ejército un país no muy grande."}
+{"key": "story/radio_b#R0638", "es": "Si hay quien lo vende, es porque hay demanda."}
 {"key": "story/radio_b#R0639", "es": "Parece que los humanos sois incapaces de aprender de los errores del pasado."}
 {"key": "story/radio_b#R0640", "es": "No veo ninguna razón por la que la mujer pudiera necesitar todo esto."}
 {"key": "story/radio_b#R0641", "es": "Eso no nos corresponde a nosotros juzgarlo."}
@@ -602,8 +635,21 @@
 {"key": "story/radio_b#R0647", "es": "En fin, ahora ya no podemos entregársela."}
 {"key": "story/radio_b#R0648", "es": "La ha recibido en la otra vida. Estoy convencido."}
 {"key": "story/radio_b#R0649", "es": "Ojalá sea así."}
+{"key": "story/radio_b#R0650", "es": "¡Ánimo, esfuérzate!"}
+{"key": "story/radio_b#R0651", "es": "¡Ah, pero tampoco te esfuerces demasiado!"}
+{"key": "story/radio_b#R0652", "es": "¡Busca una brecha y ataca!"}
+{"key": "story/radio_b#R0653", "es": "¡Demuestra el orgullo de tu máscara!"}
+{"key": "story/radio_b#R0654", "es": "Todo va bien. ¡Mantén la calma!"}
+{"key": "story/radio_b#R0655", "es": "¡Fíjate bien en los movimientos del rival!"}
+{"key": "story/radio_b#R0656", "es": "Por cierto, ¡qué alegría que haya aprobado!"}
 {"key": "story/radio_b#R0657", "es": "Sí..."}
+{"key": "story/radio_b#R0658", "es": "¿Qué ocurre? Tienes cara de preocupación."}
+{"key": "story/radio_b#R0659", "es": "Cuando alguien se hace soldado, tiene que renunciar a sí mismo y a su familia para luchar."}
+{"key": "story/radio_b#R0660", "es": "Puede que algún día acabe perdiendo la vida."}
+{"key": "story/radio_b#R0661", "es": "¿De verdad estuvo bien recomendar un oficio así?"}
 {"key": "story/radio_b#R0662", "es": "No tienes por qué..."}
+{"key": "story/radio_b#R0663", "es": "Eligió ese destino por su cuenta."}
+{"key": "story/radio_b#R0664", "es": "Aunque fuera un error, no se arrepentirá."}
 {"key": "story/radio_b#R0665", "es": "Pues sí."}
 {"key": "story/radio_b#R0666", "es": "Ladrones en la aldea... ¡No me lo puedo creer!"}
 {"key": "story/radio_b#R0667", "es": "Se podría decir que es consecuencia de los tiempos que corren."}
@@ -619,10 +665,14 @@
 {"key": "story/radio_b#R0677", "es": "Bueno, todos cometemos errores."}
 {"key": "story/radio_b#R0678", "es": "Mmm..."}
 {"key": "story/radio_b#R0679", "es": "¿De qué se trata?"}
+{"key": "story/radio_b#R0680", "es": "¿Puedo tomar eso que llaman «vigorizante»?"}
+{"key": "story/radio_b#R0681", "es": "No hace falta que lo sepas, Emil."}
 {"key": "story/radio_b#R0682", "es": "No se dirá que no tiene un don para medicamentos extraños."}
 {"key": "story/radio_b#R0683", "es": "Ajá."}
 {"key": "story/radio_b#R0684", "es": "Imagínate, ¡una medicina que te mantiene despierto una semana! ¿La probarías?"}
 {"key": "story/radio_b#R0685", "es": "Creo que paso, gracias."}
+{"key": "story/radio_b#R0686", "es": "¿Puedo tomar eso que llaman «vigorizante»?"}
+{"key": "story/radio_b#R0687", "es": "Aún eres demasiado joven para eso, Emil."}
 {"key": "story/radio_b#R0688", "es": "Supongo que todos los críos son adorables para sus propios padres..."}
 {"key": "story/radio_b#R0689", "es": "Sí."}
 {"key": "story/radio_b#R0690", "es": "Pero, si el origen de la enfermedad es un misterio, ¿cómo encontramos la cura?"}
@@ -664,7 +714,12 @@
 {"key": "story/radio_b#R0726", "es": "Si con este tipo de cosas podemos proteger a los demás, apuesto por ello."}
 {"key": "story/radio_b#R0727", "es": "Es una enorme carga."}
 {"key": "story/radio_b#R0728", "es": "Aunque reconozco que no me disgusta tu forma de pensar."}
+{"key": "story/radio_b#R0729", "es": "Ya veo... Así que hubo alguien que cuidó de mí."}
+{"key": "story/radio_b#R0730", "es": "Aunque parece que me borraron los recuerdos y no soy capaz de recordarlo."}
+{"key": "story/radio_b#R0731", "es": "¡Pero me alegra solo con saber que hubo alguien cuidándome como una madre!"}
 {"key": "story/radio_b#R0732", "es": "Emil..."}
+{"key": "story/radio_b#R0733", "es": "¡Pero ahora es como si tuviera un hermano mayor, una hermana mayor y un abuelo!"}
+{"key": "story/radio_b#R0734", "es": "¿Lo de «abuelo»... va por mí?"}
 {"key": "story/radio_b#R0735", "es": "Todo el mundo en Fachada parecía estar deprimido."}
 {"key": "story/radio_b#R0736", "es": "Lo normal, cuando atacan los lobos y se comen a tu princesa."}
 {"key": "story/radio_b#R0737", "es": "Fyra era muy querida, ¿verdad?"}
@@ -681,6 +736,10 @@
 {"key": "story/radio_b#R0749", "es": "No, está más cerca."}
 {"key": "story/radio_b#R0750", "es": "Pero temo que no sea una razón de peso como para retenerla."}
 {"key": "story/radio_b#R0751", "es": "¿Esa es...?"}
+{"key": "story/radio_b#R0752", "es": "¿Qué pasa, Kainé?"}
+{"key": "story/radio_b#R0753", "es": "No... no es nada."}
+{"key": "story/radio_b#R0754", "es": "Sea como fuere, parece que por ahora tendremos que dejarla suelta."}
+{"key": "story/radio_b#R0755", "es": "¡Joder! ¡Al final sí que estaba poseída por una Sombra!"}
 {"key": "story/radio_b#R0756", "es": "No... ¡No pueden estar aquí!"}
 {"key": "story/radio_b#R0757", "es": "¡Ya basta de tonterías! ¡Matadlos!"}
 {"key": "story/radio_b#R0758", "es": "La fresca tiene razón, tenemos que eliminar a estas bestias."}
@@ -707,10 +766,20 @@
 {"key": "story/radio_b#R0779", "es": "Sí... Era él, ¿verdad?"}
 {"key": "story/radio_b#R0780", "es": "¡Qué bonito! ¿Cuándo fue eso? ¡Suena muy romántico!"}
 {"key": "story/radio_b#R0781", "es": "Pues... no salió muy bien."}
+{"key": "story/radio_b#R0782", "es": "Ah... ¿En serio?... Qué lástima."}
+{"key": "story/radio_b#R0783", "es": "Sin embargo, parece que ya ha pasado página y ahora se gana la vida cultivando Lágrimas lunares."}
+{"key": "story/radio_b#R0784", "es": "Incluso ha formado una familia y parece que vive feliz."}
 {"key": "story/radio_b#R0785", "es": "No me digas que se convirtió en una Sombra."}
 {"key": "story/radio_b#R0786", "es": "¡Qué destino tan cruel!"}
 {"key": "story/radio_b#R0787", "es": "¿Deberíamos contarle al chico que su novia es una Sombra?"}
 {"key": "story/radio_b#R0788", "es": "La verdad es que no lo sé."}
+{"key": "story/radio_b#R0789", "es": "Ese corte... No es obra de una Sombra, sino de mano humana."}
+{"key": "story/radio_b#R0790", "es": "Sí. Pero ¿quién habrá sido...?"}
+{"key": "story/radio_b#R0791", "es": "Esto va mucho más allá de una Sombra."}
+{"key": "story/radio_b#R0792", "es": "Busquemos a los otros mercenarios."}
+{"key": "story/radio_b#R0793", "es": "¡Resulta que era una Sombra!"}
+{"key": "story/radio_b#R0794", "es": "¡¿Por qué hacer algo tan enrevesado?!"}
+{"key": "story/radio_b#R0795", "es": "¡Weiss! ¡Si bajas la guardia, acabarán contigo!"}
 {"key": "story/radio_b#R0796", "es": "¡¿Quién te ha dicho que puedes quedarte a vivir en mi casa?!"}
 {"key": "story/radio_b#R0797", "es": "¡Te aplastaré como a un insecto! "}
 {"key": "story/radio_b#R0798", "es": "¡Cuidado, por favor!"}
@@ -725,6 +794,7 @@
 {"key": "story/radio_b#R0807", "es": "No me sorprendería verlas diseñando trampas complejas muy pronto."}
 {"key": "story/radio_b#R0808", "es": "Mejor matarlas a todas, antes de que se vuelvan demasiado inteligentes."}
 {"key": "story/radio_b#R0809", "es": "En cualquier caso, no habrá paz hasta que matemos al Señor de las sombras."}
+{"key": "story/radio_b#R0810", "es": "¿Así que esta es la Sombra que aparece en las tormentas de arena?"}
 {"key": "story/radio_b#R0811", "es": "¡Aquí no vamos a ver un carajo!"}
 {"key": "story/radio_b#R0812", "es": "¡Uf! ¡Fe me ha metido arena en la foca!"}
 {"key": "story/radio_b#R0813", "es": "Menudo contratiempo."}
@@ -760,6 +830,9 @@
 {"key": "story/radio_b#R0843", "es": "Sí, como si hubiéramos estado aquí antes, ya sabes."}
 {"key": "story/radio_b#R0844", "es": "Y, al mismo tiempo, como si algo me apretara el pecho con fuerza."}
 {"key": "story/radio_b#R0845", "es": "Bueno, tan solo ha sido un sueño. Será mejor que lo olvides."}
+{"key": "story/radio_b#R0846", "es": "¡No lances magia de frente! ¡Le darás de lleno a Emil!"}
+{"key": "story/radio_b#R0847", "es": "¡Confía en la resistencia a la magia de Emil! ¡Detén su avance con magia!"}
+{"key": "story/radio_b#R0848", "es": "No sé si le aguantarán las fuerzas a Emil... ¡Ten cuidado!"}
 {"key": "story/radio_b#R0849", "es": "¡Esta cosa es rápida como un rayo!"}
 {"key": "story/radio_b#R0850", "es": "¡Cuidado con los escombros!"}
 {"key": "story/radio_b#R0851", "es": "¡Cuidado!"}
@@ -773,6 +846,7 @@
 {"key": "story/radio_b#R0859", "es": "Parece que el líder puede repeler la magia..."}
 {"key": "story/radio_b#R0860", "es": "Mmm... Parece que los lobos van a por ti."}
 {"key": "story/radio_b#R0861", "es": "¡Estupendo! Ahora, sigue así."}
+{"key": "story/radio_b#R0862", "es": "Cuando está en tierra es el momento ideal para atacar."}
 {"key": "story/radio_b#R0863", "es": "¡Qué velocidad!"}
 {"key": "story/radio_b#R0864", "es": "Siento algo en el interior de la criatura..."}
 {"key": "story/radio_b#R0865", "es": "Los tentáculos que la rodean parecen repeler la magia."}
@@ -873,6 +947,7 @@
 {"key": "story/radio_b#R0960", "es": "¡Os mataré a todas y cada una!"}
 {"key": "story/radio_b#R0961", "es": "¡¿Eso es todo?!"}
 {"key": "story/radio_b#R0962", "es": "Maldita sea... ¡No pienso morir de esta forma!"}
+{"key": "story/radio_b#R0963", "es": "¡Morid, cabrones de mierda!"}
 {"key": "story/radio_b#R0964", "es": "¡Voy a despedazar a estos cabrones!"}
 {"key": "story/radio_b#R0965", "es": "¡Ignora a los más pequeños! "}
 {"key": "story/radio_b#R0966", "es": "¡Ataca al grandullón!"}
@@ -882,12 +957,25 @@
 {"key": "story/radio_b#R0970", "es": "¡Apunta más abajo!"}
 {"key": "story/radio_b#R0971", "es": "¡Apunta a la derecha!"}
 {"key": "story/radio_b#R0972", "es": "¡Apunta a la izquierda!"}
+{"key": "story/radio_b#R0973", "es": "¡Cuidado con los cabrones de alrededor!"}
+{"key": "story/radio_b#R0974", "es": "¡Cuidado con ese puto ataque desde arriba!"}
+{"key": "story/radio_b#R0975", "es": "Viene un puto ataque desde abajo."}
+{"key": "story/radio_b#R0976", "es": "Viene un puto ataque desde arriba."}
+{"key": "story/radio_b#R0977", "es": "Viene un puto ataque desde la derecha."}
+{"key": "story/radio_b#R0978", "es": "Viene un puto ataque desde la izquierda."}
+{"key": "story/radio_b#R0979", "es": "Esquiva ese puto ataque saltando."}
 {"key": "story/radio_b#R0980", "es": "¡No bajes la guardia!"}
 {"key": "story/radio_b#R0981", "es": "¡Machácalos con magia!"}
+{"key": "story/radio_b#R0982", "es": "Apunta a la cabeza de esa escoria."}
+{"key": "story/radio_b#R0983", "es": "Apunta a los brazos de esa escoria."}
+{"key": "story/radio_b#R0984", "es": "Apunta a las piernas de esa escoria."}
+{"key": "story/radio_b#R0985", "es": "¡Tiene el punto débil al descubierto! ¡¡Pedazo de escoria!!"}
 {"key": "story/radio_b#R0986", "es": "¡Ya casi está!"}
 {"key": "story/radio_b#R0987", "es": "¡Sigue así!"}
 {"key": "story/radio_b#R0988", "es": "¡Joder, la magia no sirve!"}
 {"key": "story/radio_b#R0989", "es": "¡Está repeliendo nuestra magia!"}
+{"key": "story/radio_b#R0990", "es": "¡Le voy a meter esta puta magia por la boca!"}
+{"key": "story/radio_b#R0991", "es": "¡¡Maldita escoria!! ¡Voy a cortarla en mil pedazos!"}
 {"key": "story/radio_b#R0992", "es": "¿Estáis todos bien?"}
 {"key": "story/radio_b#R0993", "es": "¡No forcéis demasiado!"}
 {"key": "story/radio_b#R0994", "es": "¡No pasa nada! Solo es un rasguño."}
@@ -957,6 +1045,13 @@
 {"key": "story/radio_b#R1058", "es": "¡Los adultos no deberían correr por ahí de esa forma!"}
 {"key": "story/radio_b#R1059", "es": "Mami ya no sonríe desde que papi nos dejó."}
 {"key": "story/radio_b#R1060", "es": "Ojalá pudiera irme de aquí..."}
+{"key": "story/radio_b#R1061", "es": "Pero... conque así es el mundo exterior."}
+{"key": "story/radio_b#R1062", "es": "Como he estado siempre en la mansión, no lo sabía."}
+{"key": "story/radio_b#R1063", "es": "Ya te llevaré a otros sitios también. Hay un montón de lugares distintos."}
+{"key": "story/radio_b#R1064", "es": "¡Hala! ¿De verdad?"}
+{"key": "story/radio_b#R1065", "es": "¿Qué tal el mar? Seguro que jamás has visto un lugar lleno de agua hasta donde alcanza la vista."}
+{"key": "story/radio_b#R1066", "es": "¡Sí! Pero primero voy a deshacer la petrificación de Kainé."}
+{"key": "story/radio_b#R1067", "es": "Sí, cuento contigo."}
 {"key": "story/radio_b#R1068", "es": "La primera visita que recibimos en cinco años... Tampoco es que me ilusione."}
 {"key": "story/radio_b#R1069", "es": "Todavía tengo asuntos pendientes aquí."}
 {"key": "story/radio_b#R1070", "es": "¿Asuntos dices?"}
@@ -1009,14 +1104,17 @@
 {"key": "story/radio_b#R1117", "es": "¡Aaah!"}
 {"key": "story/radio_b#R1118", "es": "Todo ha terminado... La aldea es historia..."}
 {"key": "story/radio_b#R1119", "es": "¡Hermana! ¡Hermana!"}
+{"key": "story/radio_b#R1120", "es": "Oye, perdona por todo."}
 {"key": "story/radio_b#R1121", "es": "No te rindas, ¿vale?"}
 {"key": "story/radio_b#R1122", "es": "Sé que vas a encontrar a Yonah, seguro."}
 {"key": "story/radio_b#R1123", "es": "Toma. Quiero que guardes esto."}
 {"key": "story/radio_b#R1124", "es": "Nosotros protegeremos la aldea en tu ausencia."}
 {"key": "story/radio_b#R1125", "es": "Mucho ánimo."}
+{"key": "story/radio_b#R1126", "es": "Al final se marcha, ¿eh?"}
 {"key": "story/radio_b#R1127", "es": "Dicen que ha averiguado dónde está Yonah."}
 {"key": "story/radio_b#R1128", "es": "¡No dudes en pedir ayuda si la necesitas!"}
 {"key": "story/radio_b#R1129", "es": "Gracias por proteger nuestra aldea."}
+{"key": "story/radio_b#R1130", "es": "¿Te vas a jugar por ahí?"}
 {"key": "story/radio_b#R1131", "es": "Este es el pueblo del sueño."}
 {"key": "story/radio_b#R1132", "es": "Sí."}
 {"key": "story/radio_b#R1133", "es": "Una pesadilla que espero que no se repita..."}
@@ -1066,8 +1164,12 @@
 {"key": "story/radio_b#R1177", "es": "Un análisis un tanto simplista, pero puede que cierto, después de todo."}
 {"key": "story/radio_b#R1178", "es": "Nuestro grupo está lleno de chalados, así que no podemos dar muchos consejos."}
 {"key": "story/radio_b#R1180", "es": "¿Seguro que no es fruto de tu imaginación?"}
+{"key": "story/radio_b#R1181", "es": "No, es evidente que se está acercando."}
 {"key": "story/radio_b#R1182", "es": "Pero temo que no sea una razón de peso como para retenerla."}
 {"key": "story/radio_b#R1183", "es": "¿Esa es...?"}
+{"key": "story/radio_b#R1184", "es": "¿Qué pasa, Kainé?"}
+{"key": "story/radio_b#R1185", "es": "No... no es nada."}
+{"key": "story/radio_b#R1186", "es": "Sea como fuere, parece que por ahora tendremos que dejarla suelta."}
 {"key": "story/radio_b#R1187", "es": "No... ¡No pueden estar aquí!"}
 {"key": "story/radio_b#R1188", "es": "¡Ya basta de tonterías! ¡Matadlos!"}
 {"key": "story/radio_b#R1189", "es": "La fresca tiene razón, tenemos que eliminar a estas bestias."}
@@ -1165,14 +1267,22 @@
 {"key": "story/radio_b#R1281", "es": "No lo sé. Quizá por desconocimiento."}
 {"key": "story/radio_b#R1282", "es": "O quizá porque haya algún motivo para hacerlo."}
 {"key": "story/radio_b#R1283", "es": "Está hasta arriba de pociones y documentos extraños."}
+{"key": "story/radio_b#R1284", "es": "También hay armas. ¡Ah, y hasta bombas!"}
 {"key": "story/radio_b#R1285", "es": "¿Qué diablos estaba transportando esa anciana?"}
 {"key": "story/radio_b#R1286", "es": "Una sabia elección. Registrar las posesiones ajenas es un hábito despreciable."}
+{"key": "story/radio_b#R1287", "es": "Pero ¿qué habría dentro? Qué curiosidad..."}
 {"key": "story/radio_b#R1288", "es": "Medicinas y explosivos de nuevo. ¿Para qué es todo esto?"}
 {"key": "story/radio_b#R1289", "es": "Un suministro así sería suficiente para el ejército un país no muy grande."}
+{"key": "story/radio_b#R1290", "es": "Si hay quien lo vende, es porque hay demanda."}
 {"key": "story/radio_b#R1291", "es": "Parece que los humanos sois incapaces de aprender de los errores del pasado."}
 {"key": "story/radio_b#R1292", "es": "No veo ninguna razón por la que la mujer pudiera necesitar todo esto."}
 {"key": "story/radio_b#R1293", "es": "Eso no nos corresponde a nosotros juzgarlo."}
+{"key": "story/radio_b#R1294", "es": "Ya veo... Así que hubo alguien que cuidó de mí."}
+{"key": "story/radio_b#R1295", "es": "Aunque parece que me borraron los recuerdos y no soy capaz de recordarlo."}
+{"key": "story/radio_b#R1296", "es": "¡Pero me alegra solo con saber que hubo alguien cuidándome como una madre!"}
 {"key": "story/radio_b#R1297", "es": "Emil..."}
+{"key": "story/radio_b#R1298", "es": "¡Pero ahora es como si tuviera un hermano mayor, una hermana mayor y un abuelo!"}
+{"key": "story/radio_b#R1299", "es": "¿Lo de «abuelo»... va por mí?"}
 {"key": "story/radio_b#R1300", "es": "Ladrones en la aldea... ¡No me lo puedo creer!"}
 {"key": "story/radio_b#R1301", "es": "Se podría decir que es consecuencia de los tiempos que corren."}
 {"key": "story/radio_b#R1302", "es": "Casi nadie roba por afición, suele ser por necesidad."}
@@ -1300,6 +1410,7 @@
 {"key": "story/radio_b#R1424", "es": "No me sorprendería verlas diseñando trampas complejas muy pronto."}
 {"key": "story/radio_b#R1425", "es": "Mejor matarlas a todas, antes de que se vuelvan demasiado inteligentes."}
 {"key": "story/radio_b#R1426", "es": "En cualquier caso, no habrá paz hasta que matemos al Señor de las sombras."}
+{"key": "story/radio_b#R1427", "es": "¿Así que esta es la Sombra que aparece en las tormentas de arena?"}
 {"key": "story/radio_b#R1428", "es": "¡Aquí no vamos a ver un carajo!"}
 {"key": "story/radio_b#R1429", "es": "¡Uf! ¡Fe me ha metido arena en la foca!"}
 {"key": "story/radio_b#R1430", "es": "Menudo contratiempo."}
@@ -1361,3 +1472,4 @@
 {"key": "story/radio_b#R1486", "es": "No la abandonaré. Así no."}
 {"key": "story/radio_b#R1487", "es": "¡Ese aldeano está siendo atacado!"}
 {"key": "story/radio_b#R1488", "es": "¡¿De verdad vas a abandonarlo a su suerte?!"}
+{"key": "story/radio_b#R1489", "es": "No uses la espada.\n¡Detén su avance con proyectiles de magia!"}

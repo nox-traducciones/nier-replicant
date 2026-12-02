@@ -18,3 +18,7 @@ Se deciden al ver la pantalla.
 ### Lote secundarias-001 (2026-12-02)
 
 - [ ] `quests/nier_text#12831300` (proofreader, sin regla): «"quien custodia la derecha del rey"» → ««quien custodia la derecha del rey»». Usa comillas rectas ASCII en lugar de comillas españolas («») o tipográficas (“”); TECH.md (T-5) admite todas y falta fijar en STYLE.md (E-58) cuál sigue ver. 1.22.
+
+### Lote historia-002 (2026-12-02)
+
+- [ ] `story/radio_b#R0476` (proofreader, sin regla): «botón B» → «botón o icono correspondiente de PS3 (verificar original japonés)». El proyecto es para PS3 (TECH.md), cuyos mandos no tienen botón B; conviene comprobar qué botón o etiqueta <ICON=N> corresponde en el original.
