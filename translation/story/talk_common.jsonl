@@ -97,15 +97,24 @@
 {"key": "story/talk_common#R0152", "es": "¿Adónde quieres ir?\n<LIST=149>Aldea de Nier</LIST>\n<LIST=150>Ciudad Costera</LIST>\n<LIST=151>Desierto</LIST>\n<LIST=152>Llanuras del norte 2</LIST>\n<LIST=153>Cancelar</LIST>"}
 {"key": "story/talk_common#R0158", "es": "¿Adónde quieres ir?\n<LIST=155>Aldea de Nier</LIST>\n<LIST=156>Ciudad Costera</LIST>\n<LIST=157>Desierto</LIST>\n<LIST=158>Llanuras del norte 1</LIST>\n<LIST=159>Cancelar</LIST>"}
 {"key": "story/talk_common#R0164", "es": "¿Adónde quieres ir?\n<LIST=161>Ciudad Costera</LIST>\n<LIST=162>Chatarrería</LIST>\n<LIST=163>Nido del Águila</LIST>\n<LIST=164>Bosque de las Leyendas</LIST>\n<LIST=165>Fachada</LIST>\n<LIST=166>Cancelar</LIST>"}
+{"key": "story/talk_common#R0171", "es": "¿Adónde quieres ir?\n<LIST=168>Aldea de Nier</LIST>\n<LIST=169>Chatarrería</LIST>\n<LIST=170>Nido del Águila</LIST>\n<LIST=171>Bosque de las Leyendas</LIST>\n<LIST=172>Fachada</LIST>\n<LIST=173>Cancelar</LIST>"}
+{"key": "story/talk_common#R0178", "es": "¿Adónde quieres ir?\n<LIST=175>Aldea de Nier</LIST>\n<LIST=176>Ciudad Costera</LIST>\n<LIST=177>Nido del Águila</LIST>\n<LIST=178>Bosque de las Leyendas</LIST>\n<LIST=179>Fachada</LIST>\n<LIST=180>Cancelar</LIST>"}
+{"key": "story/talk_common#R0185", "es": "¿Adónde quieres ir?\n<LIST=182>Aldea de Nier</LIST>\n<LIST=183>Ciudad Costera</LIST>\n<LIST=184>Chatarrería</LIST>\n<LIST=185>Bosque de las Leyendas</LIST>\n<LIST=186>Fachada</LIST>\n<LIST=187>Cancelar</LIST>"}
+{"key": "story/talk_common#R0192", "es": "¿Adónde quieres ir?\n<LIST=189>Aldea de Nier</LIST>\n<LIST=190>Ciudad Costera</LIST>\n<LIST=191>Chatarrería</LIST>\n<LIST=192>Nido del Águila</LIST>\n<LIST=193>Fachada</LIST>\n<LIST=194>Cancelar</LIST>"}
+{"key": "story/talk_common#R0199", "es": "¿Adónde quieres ir?\n<LIST=196>Aldea de Nier</LIST>\n<LIST=197>Ciudad Costera</LIST>\n<LIST=198>Chatarrería</LIST>\n<LIST=199>Nido del Águila</LIST>\n<LIST=200>Bosque de las Leyendas</LIST>\n<LIST=201>Cancelar</LIST>"}
+{"key": "story/talk_common#R0206", "es": "Mensaje provisional."}
 {"key": "story/talk_common#R0207", "es": "[En desarrollo] Juego\nAquí irá un minijuego de recoger la fruta que se le cae a Fyra."}
 {"key": "story/talk_common#R0208", "es": "[En desarrollo] Juego\nAquí irá una misión en la que Fyra te guía para conocer el funcionamiento de Fachada."}
+{"key": "story/talk_common#R0209", "es": "¿Quieres salir?\n<LIST=206>Sí</LIST>\n<LIST=207>No</LIST>"}
 {"key": "story/talk_common#R0212", "es": "¡Bienvenido! Adelante, prueba nuestras especialidades de la casa."}
 {"key": "story/talk_common#R0213", "es": "¡Gracias por tu apoyo!"}
+{"key": "story/talk_common#R0214", "es": "Hola.\n¿Necesitas algo?"}
 {"key": "story/talk_common#R0215", "es": "Vuelve cuando quieras."}
 {"key": "story/talk_common#R0216", "es": "No se me ha perdido nada por ahí."}
 {"key": "story/talk_common#R0217", "es": "Hemos venido a ver a Emil, ¿no?"}
 {"key": "story/talk_common#R0218", "es": "Tenemos que ir al patio."}
 {"key": "story/talk_common#R0219", "es": "¿Y si vamos a ver a la anciana? Tengo ciertas sospechas sobre ella..."}
+{"key": "story/talk_common#R0220", "es": "Ya he recogido los tres documentos, así que será mejor ir a ver a Popola."}
 {"key": "story/talk_common#R0221", "es": "Ahora no es momento de escribir cartas."}
 {"key": "story/talk_common#R0222", "es": "Creo que no se abre."}
 {"key": "story/talk_common#R0223", "es": "¿Qué propósito tiene este lugar?"}
@@ -136,5 +145,7 @@
 {"key": "story/talk_common#R0248", "es": "Acabamos con este idiota en la chatarrería."}
 {"key": "story/talk_common#R0249", "es": "Fue un enemigo temible, pero en un entorno como este, lo encuentro incluso... agradable."}
 {"key": "story/talk_common#R0250", "es": "¿Por qué coleccionaría Popola estatuillas de las Sombras que derrotamos?"}
+{"key": "story/talk_common#R0251", "es": "Ni idea..."}
+{"key": "story/talk_common#R0252", "es": "Si no son Sombras de verdad, me da igual."}
 {"key": "story/talk_common#R0253", "es": "Parece que nos han encerrado..."}
 {"key": "story/talk_common#R0254", "es": "¡Bienvenido! Me temo que no tenemos nada de género ahora mismo, pero vuelve cuando quieras."}

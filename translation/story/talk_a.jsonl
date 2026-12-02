@@ -2357,6 +2357,7 @@
 {"key": "story/talk_a#R2499", "es": "Calma. El hombre que conserva su cabeza en combate se alza con la victoria."}
 {"key": "story/talk_a#R2500", "es": "¡Esto es de locos! ¡Peleas como un pollo sin cabeza!"}
 {"key": "story/talk_a#R2501", "es": "¡¿Te puedes callar un segundo?!"}
+{"key": "story/talk_a#R2502", "es": "¡Maldita sea, son muy fuertes!"}
 {"key": "story/talk_a#R2503", "es": "¡No bajes la guardia!"}
 {"key": "story/talk_a#R2504", "es": "[En desarrollo] Escena A\nAquí irá una escena.\nNier dispara Lanza oscura.\nGretel pasa a modo defensa y repele el ataque de Nier."}
 {"key": "story/talk_a#R2505", "es": "Diálogo 2<WAIT=2>"}
@@ -2447,6 +2448,7 @@
 {"key": "story/talk_a#R2590", "es": "¡Kainé, intentaré que vaya hacia ti! ¡Tú sube ahí arriba a esperarlo!"}
 {"key": "story/talk_a#R2591", "es": "¡Vale! Mucho cuidado."}
 {"key": "story/talk_a#R2592", "es": "[En desarrollo] Escena A\nAquí irá una escena.\nLa \"Mano oscura\" de Nier manda a Garfio\nhasta la tabla C."}
+{"key": "story/talk_a#R2593", "es": "Deberíamos unirnos a ella."}
 {"key": "story/talk_a#R2594", "es": "¡Sí!"}
 {"key": "story/talk_a#R2595", "es": "¡Mi abuela jamás diría algo así!"}
 {"key": "story/talk_a#R2596", "es": "¡Ni muerta diría \"no merece la pena vivir\"!<WAIT=2>"}
@@ -2549,6 +2551,7 @@
 {"key": "story/talk_a#R2695", "es": "¿Hicimos lo correcto?"}
 {"key": "story/talk_a#R2696", "es": "¿Era feliz?"}
 {"key": "story/talk_a#R2697", "es": "No lo sé."}
+{"key": "story/talk_a#R2698", "es": "Nadie sabe en qué consiste la verdadera felicidad."}
 {"key": "story/talk_a#R2699", "es": "Los humanos y los tomos mágicos son criaturas más inciertas de lo que creemos."}
 {"key": "story/talk_a#R2700", "es": "Sí, supongo."}
 {"key": "story/talk_a#R2701", "es": "[En desarrollo] Escena B\nAquí irá la escena en la que llevan a Kainé a la ciudad para que la acepten."}
@@ -2631,9 +2634,12 @@
 {"key": "story/talk_a#R2778", "es": "¿Algún problema?"}
 {"key": "story/talk_a#R2779", "es": "(Nos han informado de que unos bandidos pretenden entrar en el Templo Árido,\npero nuestras reglas nos prohíben acceder al interior)."}
 {"key": "story/talk_a#R2780", "es": "(Por eso queremos pedirle que acabe con esos bandidos)."}
+{"key": "story/talk_a#R2781", "es": "El tipo de trabajo que me gusta."}
 {"key": "story/talk_a#R2782", "es": "(Mucho cuidado. Ya tenemos bastante con que hayan profanado nuestro lugar más sagrado, pero como encima toquen el sello...)."}
 {"key": "story/talk_a#R2783", "es": "Disculpa, ¿el sello?"}
+{"key": "story/talk_a#R2784", "es": "(Cuenta la leyenda que una poderosa Sombra permanece encerrada en una sección del templo)."}
 {"key": "story/talk_a#R2785", "es": "(Como se topen con ella mientras buscan tesoros...)."}
+{"key": "story/talk_a#R2786", "es": "Mmm, sí, sería horrible. Y para esos vándalos, también."}
 {"key": "story/talk_a#R2787", "es": "Habrá que atraparlos antes de que pase eso.\n¡Vamos ahora mismo!"}
 {"key": "story/talk_a#R2788", "es": "(Por favor, ¡acabe con esos bandidos en nuestro nombre!)."}
 {"key": "story/talk_a#R2789", "es": "¿Mmm? ¿Hay alguien delante del templo?"}
@@ -2655,6 +2661,7 @@
 {"key": "story/talk_a#R2805", "es": "Buen trabajo.\n¿Alguna novedad por aquí?"}
 {"key": "story/talk_a#R2806", "es": "Esta vez voy a necesitar tres peces de arena. Son unos diablillos de lo más traicionero que viven en los mares de arena, cerca del embarcadero."}
 {"key": "story/talk_a#R2807", "es": "Aquí tiene el pescado."}
+{"key": "story/talk_a#R2808", "es": "¡Vaya, pásame por la quilla! Me parece que ya no me queda mucho que enseñarte, marinero de agua dulce."}
 {"key": "story/talk_a#R2809", "es": "Pues menos mal. No sé si podría soportar mucho más sus locas enseñanzas."}
 {"key": "story/talk_a#R2810", "es": "¿Esto te parece loco? ¡Bah! La juventud de ahora, con vuestros espadones, vuestros pantalones holgados y esos tonitos de superioridad que os gastáis. ¡No habéis visto la guerra! ¡No sabéis lo que es pasarlo mal!"}
 {"key": "story/talk_a#R2811", "es": "......"}
@@ -2665,13 +2672,16 @@
 {"key": "story/talk_a#R2816", "es": "¡En esta ocasión necesito tres peces reales! ¡Venga, ¿a qué estás esperando?!"}
 {"key": "story/talk_a#R2817", "es": "Aquí tiene el pescado."}
 {"key": "story/talk_a#R2818", "es": "¡Vaya, remad con más brío! ¡Parece que el grumete se ha convertido en capitán!"}
+{"key": "story/talk_a#R2819", "es": "¿Qué? ¿Te crees que puedes quitarme el puesto? ¡Pues venga! ¡Demuéstralo!"}
 {"key": "story/talk_a#R2820", "es": "......"}
 {"key": "story/talk_a#R2821", "es": "Ay, madre."}
 {"key": "story/talk_a#R2822", "es": "¡Ja, ja, ja! ¡Y eso que solo estoy usando la mano izquierda!"}
 {"key": "story/talk_a#R2823", "es": "Me parece que esto ya no se trata solo de pescar..."}
 {"key": "story/talk_a#R2824", "es": "¡Que tengas suerte con los tres peces reales!"}
+{"key": "story/talk_a#R2825", "es": "¡Esta vez te tengo preparado algo especial! Quiero que pesques dos agujas azules."}
 {"key": "story/talk_a#R2826", "es": "¿Y eso qué tiene de especial?"}
 {"key": "story/talk_a#R2827", "es": "Bueno, yo solamente he podido pescar una en toda mi vida. ¡Tú tráemelas y reconoceré que eres un auténtico maestro pescador!"}
+{"key": "story/talk_a#R2828", "es": "¿Es este el pescado que quería?"}
 {"key": "story/talk_a#R2829", "es": "Me cago en la... Jamás pensé que..."}
 {"key": "story/talk_a#R2830", "es": "Bien hecho, maestro pescador. Parece que solo me queda una técnica por enseñarte."}
 {"key": "story/talk_a#R2831", "es": "......"}
@@ -2710,6 +2720,7 @@
 {"key": "story/talk_a#R2864", "es": "Vale. Volveré cuando lo haya encontrado todo."}
 {"key": "story/talk_a#R2865", "es": "Aquí traemos las cosas que nos pediste."}
 {"key": "story/talk_a#R2866", "es": "Déjame ver... ¡Genial! Está todo. Toma, te lo has ganado."}
+{"key": "story/talk_a#R2867", "es": "Es mucho más de lo que habíamos hablado."}
 {"key": "story/talk_a#R2868", "es": "En fin, ya sabes, por las molestias."}
 {"key": "story/talk_a#R2869", "es": "¡No me ofendas! ¡Acepta el ofrecimiento y da las gracias!"}
 {"key": "story/talk_a#R2870", "es": "Vale, vale. Gracias por el oro."}
@@ -2731,6 +2742,7 @@
 {"key": "story/talk_a#R2886", "es": "Vamos allá. ¿Con esto basta?"}
 {"key": "story/talk_a#R2887", "es": "(Ah, sí, el hierro y los troncos. Me pondré a trabajar ahora mismo, pero puede que tarde un rato, ¿vale?)."}
 {"key": "story/talk_a#R2888", "es": "(Enviaré las piezas terminadas directamente al lugar donde las necesitan. Dile a la clienta que sea paciente)."}
+{"key": "story/talk_a#R2889", "es": "Eso haré."}
 {"key": "story/talk_a#R2890", "es": "(Me harán falta diez trozos de hierro y diez troncos)."}
 {"key": "story/talk_a#R2891", "es": "(Enviaré las piezas terminadas directamente al lugar donde las necesitan. Dile a la clienta que sea paciente)."}
 {"key": "story/talk_a#R2892", "es": "No quedaban piezas de repuesto para el molino de agua, así que las he encargado.\nDe hecho, tampoco había materiales y me ha tocado conseguirlos."}
@@ -2746,11 +2758,16 @@
 {"key": "story/talk_a#R2902", "es": "(Aunque seguro que puedo fabricar una, pero voy a necesitar piezas eléctricas y metálicas. Pueden ser difíciles de encontrar)."}
 {"key": "story/talk_a#R2903", "es": "¿Qué necesitas?"}
 {"key": "story/talk_a#R2904", "es": "(Diez motores estropeados y diez cables cortados. Puedes quitárselos a los robots)."}
+{"key": "story/talk_a#R2905", "es": "Muy bien. Yo me encargo."}
 {"key": "story/talk_a#R2906", "es": "Traigo lo que me pediste."}
 {"key": "story/talk_a#R2907", "es": "(Motores estropeados y cables cortados... Estupendo. Te recuerdo que me llevará su tiempo, así que dile al cliente que se la enviaré cuando la termine)."}
+{"key": "story/talk_a#R2908", "es": "Eso haré."}
 {"key": "story/talk_a#R2909", "es": "(Voy a necesitar diez motores estropeados y diez cables cortados)."}
 {"key": "story/talk_a#R2910", "es": "(Empiezas a convertirte en mi mejor cliente. Ojalá siempre hiciera negocios tan provechosos)."}
+{"key": "story/talk_a#R2911", "es": "Te enviará la bomba de agua en cuanto la tenga lista."}
 {"key": "story/talk_a#R2912", "es": "¡Muchas gracias! Toma esto como muestra de agradecimiento."}
+{"key": "story/talk_a#R2913", "es": "Eh, ¿recuerdas ese libro que me conseguiste? Pues hay otra receta que me ha llamado la atención."}
+{"key": "story/talk_a#R2914", "es": "¿Podrías echarme un cable?"}
 {"key": "story/talk_a#R2915", "es": "¿Qué tienes pensado preparar?"}
 {"key": "story/talk_a#R2916", "es": "Pez gato a la parrilla con arroz."}
 {"key": "story/talk_a#R2917", "es": "Tan solo me hacen falta diez peces gato gigantes y diez sacos de arroz. ¿Crees que puedes ayudarme?"}
@@ -2768,6 +2785,7 @@
 {"key": "story/talk_a#R2929", "es": "(Me encantan las flores, pero en el desierto apenas hay)."}
 {"key": "story/talk_a#R2930", "es": "(Mi sueño es encontrar semillas de flor y convertir este lugar yermo en un precioso jardín)."}
 {"key": "story/talk_a#R2931", "es": "(Estoy intentando reunir semillas de flor de luna rosa. Sería estupendo conseguir diez en total)."}
+{"key": "story/talk_a#R2932", "es": "Si logro encontrarlas, te las traeré."}
 {"key": "story/talk_a#R2933", "es": "(¡¿Lo dices en serio?! ¡Mil gracias!)."}
 {"key": "story/talk_a#R2934", "es": "Te traigo tus semillas."}
 {"key": "story/talk_a#R2935", "es": "(Vaya, ¡muchas gracias!)."}
@@ -2802,6 +2820,8 @@
 {"key": "story/talk_a#R2964", "es": "¡Venga, ve a pescar diez carpas!"}
 {"key": "story/talk_a#R2965", "es": "¡S-socorro! ¡Socorroooo!"}
 {"key": "story/talk_a#R2966", "es": "Tú debes de ser uno de los bandidos. ¿Qué ha ocurrido?"}
+{"key": "story/talk_a#R2967", "es": "¡A-adentro hay una Sombra inmensa! Habíamos entrado a buscar tes... Ehhh, mmm... ¡Eso, inmensa!"}
+{"key": "story/talk_a#R2968", "es": "Yo he logrado salir, pero los otros ladr... Digo, mmm... ¡Que mis amigos siguen allí!"}
 {"key": "story/talk_a#R2969", "es": "Parece que estamos ante una situación bastante peliaguda."}
 {"key": "story/talk_a#R2970", "es": "Que les den a esos gañanes. Ahora, que se jodan."}
 {"key": "story/talk_a#R2971", "es": "Si esa Sombra es tan grande como dicen, sería demasiado peligrosa dejarla con vida."}
@@ -3018,6 +3038,7 @@
 {"key": "story/talk_a#R3184", "es": "¿Hemos agotado todos nuestros recursos?..."}
 {"key": "story/talk_a#R3185", "es": "Maldita sea, ¡¿dónde está la salida?!"}
 {"key": "story/talk_a#R3186", "es": "¡Kainé!"}
+{"key": "story/talk_a#R3187", "es": "¿Y dónde te habías metido, eh?"}
 {"key": "story/talk_a#R3188", "es": "Me perdí. ¿Dónde estabais?"}
 {"key": "story/talk_a#R3189", "es": "¡Llevándonos una paliza de esta cosa! ¡Ayúdanos!"}
 {"key": "story/talk_a#R3190", "es": "¡La fuerza de este enemigo es colosal!"}
@@ -3090,9 +3111,11 @@
 {"key": "story/talk_a#R3257", "es": "¡Puede que las propiedades curativas de este pez chamán les levante el ánimo!"}
 {"key": "story/talk_a#R3258", "es": "Parece que hay que subir por estas escaleras."}
 {"key": "story/talk_a#R3259", "es": "Aquí no tenemos nada que hacer."}
+{"key": "story/talk_a#R3260", "es": "¡Argh! ¡Buah! Ag... ¡Tengo arena entre las páginas!"}
 {"key": "story/talk_a#R3261", "es": "Tengo arena en lugares de mi cuerpo que no sabía ni que existían."}
 {"key": "story/talk_a#R3262", "es": "¡He dicho que aquí no tenemos nada que hacer! ¡Deberíamos dar media vuelta!"}
 {"key": "story/talk_a#R3263", "es": "Entonces, esto era un cementerio..."}
+{"key": "story/talk_a#R3264", "es": "Las lápidas parecen nuevas."}
 {"key": "story/talk_a#R3265", "es": "Los lobos han debido de diezmar la población. Qué destino tan cruel."}
 {"key": "story/talk_a#R3266", "es": "*suspiro*"}
 {"key": "story/talk_a#R3267", "es": "¿Qué tal, Popola?"}
