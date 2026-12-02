@@ -1,0 +1,15 @@
+# Voz: habitantes y soldados de Fachada
+
+**Hablantes cubiertos (`speaker`):** `仮面の人` (Persona enmascarada), `仮面の兵士` (Soldado enmascarado), `仮面の子供` (Niño enmascarado), `仮面の素材屋` (Comerciante de materiales)
+
+- **Género:** compartida (sin marcar género, E-41). Cubre ciudadanos, soldados, comerciantes y niños de ambos géneros; nunca marcar el género de quien habla (E-41).
+- **Trato:** **tú** en trato individual de calle, tiendas y niños (`¿Cómo te va?`, `¿En qué puedo ayudarte?`, `¿Por qué vas vestido así?`, `story/radio_a#R1067`, `story/talk_a#R2303`, `R2309`); **vosotros** cuando se dirigen al grupo de visitantes (`Perdón por haceros esperar`, `tiene una gran deuda con vosotros`, `story/talk_a#R0768`, `story/radio_b#R0333`); **usted** solo cuando un soldado u oficial emplea trato muy deferente hacia el protagonista en encargo (`acabe con esos bandidos`, `story/talk_a#R2788`).
+- **Registro:** respetuoso y normativo en `仮面の人` y `仮面の素材屋` (saludos cotidianos mezclados con apego a las reglas); marcial, rígido y solemne en `仮面の兵士` (`我等`, órdenes de combate, dilemas legales); infantil, curioso o asustado ante los castigos por romper reglas en `仮面の子供` (`story/talk_a#R2288`, `R2308`).
+- **Muletillas y tics:** paréntesis exteriores `（...）` en la gran mayoría de parlamentos (propios de la lengua de Fachada, conservados en *ver. 1.22*); mención continua a reglas numeradas (`掟 + número` → `regla + número` en minúscula); fórmulas rituales en tiendas (`掟に従い、...` → `De acuerdo con la regla...`, `我等が掟、その名の下に`); titubeos cómicos cuando chocan dos normas (`ううううむ……`, `story/talk_a#R0777`–`R0779`).
+- **Groserías:** muy escasas; alguna interjección o descalificación de combate (`¡Maldita sea!`, `chuchos sarnosos`, `malditos lobos`, `story/radio_b#R1082`, `story/radio_a#R0457`, `story/radio_b#R1091`).
+- **Ejemplos:**
+  - `story/radio_a#R1068` (`仮面の人`): «（今日も一日掟を守って暮らせますように）» → «(Que pases un estupendo día respetando las reglas).»
+  - `story/talk_a#R0775` (`仮面の兵士`): «（ええっ！掟５０５２７王族の者以外、神殿に立ち入ってはならないに該当するじゃないか！）» → «(¡¿Qué?! ¡Pero la regla 50 527 dictamina que solo la nobleza puede entrar al templo! ¡Eso significa que no podemos ir a buscarle!).»
+  - `story/talk_a#R2288` (`仮面の子供`): «（うぅ……お使いを頼まれたのに掟７０１７をやぶっちゃった……ママにまた掟４２１７されちゃうよ……）» → «(He salido a hacer recados, pero he incumplido la regla 7017 a mitad de camino. Ahora, mi madre va a aplicarme la regla 4217 cuando llegue a casa).»
+  - `story/talk_a#R2303` (`仮面の素材屋`): «（掟に従い、素材の質を見極めん……素材、どうですか？）» → «(De acuerdo con la regla 4202, me encargo de comerciar con materiales. ¿En qué puedo ayudarte?).»
+- **Fuente:** muestras de `仮面の人`, `仮面の兵士`, `仮面の子供` y `仮面の素材屋` en `speakers_secondary.json` (`story/radio_a#R0457`–`R1073`, `story/radio_b#R0130`–`R1094`, `story/talk_a#R0768`–`R3667`, `story/talk_b#R1230`–`R3052`). *Nota: `仮面の子供` incluye también líneas de oficiales/adultos de Fachada (`story/talk_a#R2777`–`R2804`, `story/talk_b#R2412`–`R2416`) y de una viajera sin paréntesis (`story/talk_b#R3046`–`R3052`); revisar clave y contexto en lote.*
