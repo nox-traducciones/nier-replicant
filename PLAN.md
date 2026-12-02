@@ -66,11 +66,13 @@ Desglose de las 1.627 líneas (1.459 únicas) que no empatan 1:1 con español en
 
 ### Fase 4. Set de oro
 
+> 14 de 14 casos bien en `oro-001`; `golden.lock.json` y `kit.lock.json` vigentes.
+
 Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
-- [ ] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres).
-- [ ] Aprobarlo (`loc.py golden approve`).
-- [ ] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase.
+- [x] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres).
+- [x] Aprobarlo (`loc.py golden approve`).
+- [x] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase.
 
 ### Fase 5. Piloto
 
