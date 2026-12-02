@@ -6,22 +6,32 @@ Traducción al español de *NieR Replicant* para PlayStation 3 (RPCS3), que port
 
 ## Instalar
 <!-- loc:install -->
-Necesitas tu propia copia de la versión japonesa de NieR Replicant para PlayStation 3 (BLJM-60223): una imagen .iso descifrada (p. ej. *.iso o *.dec.iso) o la carpeta descomprimida con PS3_GAME/USRDIR/MEDIA/STABLE.SDAT. En RPCS3, activa Write Color Buffers en la configuración de GPU.
+**Requisitos:**
+
+- Copia propia de NieR Replicant para PS3, versión JPN (`BLJM-60223`).
+- Imagen `.iso` descifrada (`.iso` o `.dec.iso`), carpeta descomprimida con `PS3_GAME`, o el archivo `STABLE.SDAT`.
+- En **RPCS3**, activa **Write Color Buffers** en la configuración de GPU.
 
 **Windows:**
 
-1. Descarga **nier-replicant-esp-install.exe** de la [última versión](https://github.com/nox-traducciones/nier-replicant/releases/latest). No hace falta Python.
-2. Ábrelo con doble clic, arrastra tu imagen `.iso` descifrada (o la carpeta del juego con `PS3_GAME`, o el archivo `STABLE.SDAT`) a la ventana y presiona Enter.
-3. Al lado de tu copia aparece otra, traducida: «NOMBRE (Español).dec.iso» (o «NOMBRE (Español).iso» / «NOMBRE (Español)»). Ábrela en RPCS3 (con **Write Color Buffers** activado en GPU) o en tu PS3. La original no se toca.
+1. Descarga `nier-replicant-esp-install.exe` de la [última versión](https://github.com/nox-traducciones/nier-replicant/releases/latest).
+2. Ábrelo con doble clic, arrastra tu `.iso` descifrada (o la carpeta del juego / `STABLE.SDAT`) a la ventana y pulsa **Enter**.
+3. Abre la copia generada (`NOMBRE (Español).dec.iso` o carpeta traducida) en RPCS3 o en tu PS3 con CFW/HEN.
+
+- No hace falta Python y tu copia original no se modifica.
+- En RPCS3, recuerda tener **Write Color Buffers** activado en GPU.
 
 <details>
 <summary>Linux o macOS</summary>
 
-1. Descarga el repositorio, instala `cryptography` (`pip install cryptography`) y ejecuta el instalador. Te pide la ruta de tu `.iso` descifrado (o carpeta del juego / `STABLE.SDAT`) y crea al lado la copia traducida:
+1. Descarga el repositorio e instala la dependencia con `pip install cryptography`.
+2. Ejecuta el instalador e indica la ruta de tu `.iso` descifrada, carpeta del juego o `STABLE.SDAT`:
 
 ```sh
 python3 install.py
 ```
+
+- Se crea una copia traducida junto a la original sin modificarla.
 
 </details>
 <!-- /loc:install -->

@@ -1,28 +1,43 @@
 {
   "title": "NieR Replicant",
   "platform": "PS3",
-  "platform_long": "PlayStation 3 (RPCS3 o consola con CFW/HEN)",
-  "game_version": "Japón (BLJM-60223), .iso descifrado o carpeta descomprimida",
+  "platform_long": "PlayStation 3",
+  "game_version": "JPN (BLJM-60223)",
   "translated_from": "Japonés",
-  "untranslated": "Gráficos con texto integrado y créditos",
+  "untranslated": [
+    "Gráficos con texto integrado",
+    "Créditos"
+  ],
   "owner": "Square Enix",
   "tagline": "Un RPG de acción en el que un joven recorre un mundo en ruinas buscando una cura para la enfermedad de su hermana.",
-  "requirements": "Necesitas tu propia copia de la versión japonesa de NieR Replicant para PlayStation 3 (BLJM-60223): una imagen .iso descifrada (p. ej. *.iso o *.dec.iso) o la carpeta descomprimida con PS3_GAME/USRDIR/MEDIA/STABLE.SDAT. En RPCS3, activa Write Color Buffers en la configuración de GPU.",
+  "requirements": [
+    "Copia propia de NieR Replicant para PS3, versión JPN (`BLJM-60223`).",
+    "Imagen `.iso` descifrada (`.iso` o `.dec.iso`), carpeta descomprimida con `PS3_GAME`, o el archivo `STABLE.SDAT`.",
+    "En **RPCS3**, activa **Write Color Buffers** en la configuración de GPU."
+  ],
   "install": [
     {
       "system": "Windows",
       "steps": [
-        "Descarga **nier-replicant-esp-install.exe** de la [última versión](https://github.com/nox-traducciones/nier-replicant/releases/latest). No hace falta Python.",
-        "Ábrelo con doble clic, arrastra tu imagen `.iso` descifrada (o la carpeta del juego con `PS3_GAME`, o el archivo `STABLE.SDAT`) a la ventana y presiona Enter.",
-        "Al lado de tu copia aparece otra, traducida: «NOMBRE (Español).dec.iso» (o «NOMBRE (Español).iso» / «NOMBRE (Español)»). Ábrela en RPCS3 (con **Write Color Buffers** activado en GPU) o en tu PS3. La original no se toca."
+        "Descarga `nier-replicant-esp-install.exe` de la [última versión](https://github.com/nox-traducciones/nier-replicant/releases/latest).",
+        "Ábrelo con doble clic, arrastra tu `.iso` descifrada (o la carpeta del juego / `STABLE.SDAT`) a la ventana y pulsa **Enter**.",
+        "Abre la copia generada (`NOMBRE (Español).dec.iso` o carpeta traducida) en RPCS3 o en tu PS3 con CFW/HEN."
+      ],
+      "notes": [
+        "No hace falta Python y tu copia original no se modifica.",
+        "En RPCS3, recuerda tener **Write Color Buffers** activado en GPU."
       ]
     },
     {
       "system": "Linux o macOS",
       "steps": [
-        "Descarga el repositorio, instala `cryptography` (`pip install cryptography`) y ejecuta el instalador. Te pide la ruta de tu `.iso` descifrado (o carpeta del juego / `STABLE.SDAT`) y crea al lado la copia traducida:"
+        "Descarga el repositorio e instala la dependencia con `pip install cryptography`.",
+        "Ejecuta el instalador e indica la ruta de tu `.iso` descifrada, carpeta del juego o `STABLE.SDAT`:"
       ],
-      "code": "python3 install.py"
+      "code": "python3 install.py",
+      "notes": [
+        "Se crea una copia traducida junto a la original sin modificarla."
+      ]
     }
   ],
   "downloads": [
