@@ -4,7 +4,7 @@
  "stage": "Traducción (Historia)",
  "version": null,
  "lines": 14615,
- "done": 13960,
+ "done": 14224,
  "sections": [
   {
    "name": "Interfaz",
@@ -27,7 +27,7 @@
   {
    "name": "Historia",
    "lines": 11428,
-   "done": 10773,
+   "done": 11037,
    "common": true
   },
   {
@@ -78,7 +78,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "95,5 %"
+   "note": "97,3 %"
   },
   {
    "n": 7,

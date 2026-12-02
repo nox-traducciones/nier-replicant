@@ -16,9 +16,9 @@ Todavía no hay una versión para descargar.
 | Interfaz | 1.429 | 1.429 | 100,0 % |
 | Objetos y equipo | 894 | 894 | 100,0 % |
 | Lugares | 54 | 54 | 100,0 % |
-| Historia | 11.428 | 10.773 | 94,3 % |
+| Historia | 11.428 | 11.037 | 96,6 % |
 | Secundarias | 810 | 810 | 100,0 % |
-| **Total** | **14.615** | **13.960** | **95,5 %** |
+| **Total** | **14.615** | **14.224** | **97,3 %** |
 <!-- /loc:progress -->
 
 ## Documentación
