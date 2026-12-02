@@ -1,39 +1,39 @@
 {
  "updated": "2026-12-02",
- "status": "preparation",
- "stage": "Piloto",
+ "status": "translation",
+ "stage": "Traducción (Historia)",
  "version": null,
- "lines": 14777,
- "done": 0,
+ "lines": 14615,
+ "done": 13424,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 1429,
-   "done": 0,
+   "done": 1429,
    "common": true
   },
   {
    "name": "Objetos y equipo",
    "lines": 894,
-   "done": 0,
+   "done": 894,
    "common": true
   },
   {
    "name": "Lugares",
    "lines": 54,
-   "done": 0,
+   "done": 54,
    "common": true
   },
   {
    "name": "Historia",
-   "lines": 11590,
-   "done": 0,
+   "lines": 11428,
+   "done": 10237,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 810,
-   "done": 0,
+   "done": 810,
    "common": true
   }
  ],
@@ -71,14 +71,14 @@
   {
    "n": 5,
    "name": "Piloto",
-   "state": "pending",
-   "note": null
+   "state": "done",
+   "note": "Portado 1:1 de *ver. 1.22* + 3 lotes piloto (`interfaz-001`, `secundarias-001`, `historia-001`); 4 de 5 secciones al 100 %."
   },
   {
    "n": 6,
    "name": "Traducción",
-   "state": "pending",
-   "note": null
+   "state": "in_progress",
+   "note": "91,9 %"
   },
   {
    "n": 7,

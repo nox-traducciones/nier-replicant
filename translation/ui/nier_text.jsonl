@@ -1,0 +1,776 @@
+{"key": "ui/nier_text#1100000", "es": "¿Guardar?"}
+{"key": "ui/nier_text#1100100", "es": "¿Cargar?"}
+{"key": "ui/nier_text#1100200", "es": "Operación completada."}
+{"key": "ui/nier_text#1100300", "es": "Error al guardar."}
+{"key": "ui/nier_text#1110000", "es": "Nivel"}
+{"key": "ui/nier_text#1110100", "es": "Fecha"}
+{"key": "ui/nier_text#1110200", "es": "Tiempo total de juego"}
+{"key": "ui/nier_text#1110300", "es": "Ubicación"}
+{"key": "ui/nier_text#1111000", "es": "Selecciona un archivo para guardar tus datos del juego."}
+{"key": "ui/nier_text#1111100", "es": "Selecciona los datos del juego que te gustaría cargar."}
+{"key": "ui/nier_text#1111500", "es": "Nivel de dificultad actual:"}
+{"key": "ui/nier_text#1112000", "es": "Sin datos"}
+{"key": "ui/nier_text#1112100", "es": "Datos corruptos"}
+{"key": "ui/nier_text#1112500", "es": "Pulsa cualquier botón"}
+{"key": "ui/nier_text#1113000", "es": "Aldea de <NAME>"}
+{"key": "ui/nier_text#1114000", "es": "Datos guardados 01"}
+{"key": "ui/nier_text#1114100", "es": "Datos guardados 02"}
+{"key": "ui/nier_text#1114200", "es": "Datos guardados 03"}
+{"key": "ui/nier_text#1114300", "es": "Datos del sistema"}
+{"key": "ui/nier_text#1114400", "es": "Crear nuevos datos"}
+{"key": "ui/nier_text#1114500", "es": "Recuerdo 1"}
+{"key": "ui/nier_text#1114600", "es": "Recuerdo 2"}
+{"key": "ui/nier_text#1114700", "es": "Recuerdo 3"}
+{"key": "ui/nier_text#1114900", "es": "Nivel:"}
+{"key": "ui/nier_text#1115000", "es": "Tiempo total de juego:"}
+{"key": "ui/nier_text#1115100", "es": "Área:"}
+{"key": "ui/nier_text#1115200", "es": "Dificultad:"}
+{"key": "ui/nier_text#1115300", "es": "Final:"}
+{"key": "ui/nier_text#1115400", "es": "Datos del sistema"}
+{"key": "ui/nier_text#1200000", "es": "Forjado"}
+{"key": "ui/nier_text#1200100", "es": "Cancelar"}
+{"key": "ui/nier_text#1200200", "es": "Poder de ataque"}
+{"key": "ui/nier_text#1200300", "es": "Peso"}
+{"key": "ui/nier_text#1200400", "es": "Coste de forjado"}
+{"key": "ui/nier_text#1200500", "es": "Dinero"}
+{"key": "ui/nier_text#1200600", "es": "No tienes ningún arma que puedas forjar."}
+{"key": "ui/nier_text#1200700", "es": "¿Forjar?"}
+{"key": "ui/nier_text#1200800", "es": "Sí"}
+{"key": "ui/nier_text#1200900", "es": "No"}
+{"key": "ui/nier_text#1201000", "es": "G"}
+{"key": "ui/nier_text#1201100", "es": "Nv. 1"}
+{"key": "ui/nier_text#1201200", "es": "Nv. 2"}
+{"key": "ui/nier_text#1201300", "es": "Nv. 3"}
+{"key": "ui/nier_text#1203000", "es": "Nv. 4"}
+{"key": "ui/nier_text#1201400", "es": "Material"}
+{"key": "ui/nier_text#1201500", "es": "Necesario"}
+{"key": "ui/nier_text#1201600", "es": "Inventario"}
+{"key": "ui/nier_text#1201700", "es": "No puedes forjar esta arma ahora mismo."}
+{"key": "ui/nier_text#1201800", "es": "Poder mágico"}
+{"key": "ui/nier_text#1201900", "es": "→"}
+{"key": "ui/nier_text#1202000", "es": "Tienda de armas"}
+{"key": "ui/nier_text#1202100", "es": "Tienda de objetos"}
+{"key": "ui/nier_text#1202200", "es": "Floristería"}
+{"key": "ui/nier_text#1202300", "es": "Tienda de materiales"}
+{"key": "ui/nier_text#1202400", "es": "Tienda de alimentación"}
+{"key": "ui/nier_text#1202500", "es": "Pescadería"}
+{"key": "ui/nier_text#1202600", "es": "Tienda de objetos raros"}
+{"key": "ui/nier_text#1202700", "es": "Tienda de aparejos"}
+{"key": "ui/nier_text#1202800", "es": "Tienda de objetos raros"}
+{"key": "ui/nier_text#1202900", "es": "Herrero"}
+{"key": "ui/nier_text#1300000", "es": "Comprar"}
+{"key": "ui/nier_text#1300100", "es": "Vender"}
+{"key": "ui/nier_text#1300200", "es": "Cancelar"}
+{"key": "ui/nier_text#1300300", "es": "Poder de ataque"}
+{"key": "ui/nier_text#1300400", "es": "Peso"}
+{"key": "ui/nier_text#1300500", "es": "Total"}
+{"key": "ui/nier_text#1300600", "es": "Dinero"}
+{"key": "ui/nier_text#1300700", "es": "No tienes objetos para vender."}
+{"key": "ui/nier_text#1300800", "es": "No hay ningún objeto que puedas comprar."}
+{"key": "ui/nier_text#1300900", "es": "¿Confirmas la compra?"}
+{"key": "ui/nier_text#1301000", "es": "¿Confirmas la venta?"}
+{"key": "ui/nier_text#1301100", "es": "Sí"}
+{"key": "ui/nier_text#1301200", "es": "No"}
+{"key": "ui/nier_text#1301300", "es": "G"}
+{"key": "ui/nier_text#1301400", "es": "("}
+{"key": "ui/nier_text#1301500", "es": ")"}
+{"key": "ui/nier_text#1301600", "es": "Poder mágico"}
+{"key": "ui/nier_text#1301700", "es": "Armería de los hermanos"}
+{"key": "ui/nier_text#1400000", "es": "Cancelar"}
+{"key": "ui/nier_text#1400100", "es": "Elige un destino:"}
+{"key": "ui/nier_text#1401000", "es": "Superficie"}
+{"key": "ui/nier_text#1401100", "es": "Primer piso"}
+{"key": "ui/nier_text#1401200", "es": "Segundo piso"}
+{"key": "ui/nier_text#1402100", "es": "Sótano 1"}
+{"key": "ui/nier_text#1402200", "es": "Sótano 2"}
+{"key": "ui/nier_text#1402300", "es": "Sótano 3"}
+{"key": "ui/nier_text#1403000", "es": "Aldea de <NIER>"}
+{"key": "ui/nier_text#1403100", "es": "Ciudad Costera"}
+{"key": "ui/nier_text#1403200", "es": "Chatarrería"}
+{"key": "ui/nier_text#1403300", "es": "Nido del Águila"}
+{"key": "ui/nier_text#1403400", "es": "Bosque de las Leyendas"}
+{"key": "ui/nier_text#1403500", "es": "Fachada"}
+{"key": "ui/nier_text#1403600", "es": "Desierto"}
+{"key": "ui/nier_text#1403700", "es": "Llanuras del norte"}
+{"key": "ui/nier_text#1403800", "es": "Santuario Perdido: Camino tra."}
+{"key": "ui/nier_text#1404000", "es": "Entrada"}
+{"key": "ui/nier_text#1404100", "es": "Tienda de armas"}
+{"key": "ui/nier_text#1404200", "es": "Tienda de alimentación"}
+{"key": "ui/nier_text#1404300", "es": "Mansión del rey"}
+{"key": "ui/nier_text#1404400", "es": "Tienda de materiales"}
+{"key": "ui/nier_text#1404500", "es": "Tienda de objetos raros"}
+{"key": "ui/nier_text#1405000", "es": "Entrada al desierto"}
+{"key": "ui/nier_text#1405100", "es": "Cementerio de Fachada"}
+{"key": "ui/nier_text#1405200", "es": "Fachada"}
+{"key": "ui/nier_text#1405300", "es": "Templo Árido"}
+{"key": "ui/nier_text#1500000", "es": "Dificultad"}
+{"key": "ui/nier_text#1500100", "es": "Selección de vestimenta"}
+{"key": "ui/nier_text#1500200", "es": "Instalar"}
+{"key": "ui/nier_text#1500300", "es": "Instalando datos del juego..."}
+{"key": "ui/nier_text#1500400", "es": "Pulsa el botón START"}
+{"key": "ui/nier_text#1510000", "es": "Fácil"}
+{"key": "ui/nier_text#1510100", "es": "Normal"}
+{"key": "ui/nier_text#1510200", "es": "Difícil"}
+{"key": "ui/nier_text#1520000", "es": "Estándar"}
+{"key": "ui/nier_text#1520100", "es": "Kabuki"}
+{"key": "ui/nier_text#1520200", "es": "Samurái"}
+{"key": "ui/nier_text#1520300", "es": "Traje 04"}
+{"key": "ui/nier_text#1520400", "es": "Traje 05"}
+{"key": "ui/nier_text#1600000", "es": "Objetos de recuperación"}
+{"key": "ui/nier_text#1600100", "es": "Espada a una mano"}
+{"key": "ui/nier_text#1600200", "es": "Espada a dos manos"}
+{"key": "ui/nier_text#1600300", "es": "Lanza"}
+{"key": "ui/nier_text#1600400", "es": "Poder de ataque"}
+{"key": "ui/nier_text#1600600", "es": "→"}
+{"key": "ui/nier_text#1600700", "es": "Poder mágico"}
+{"key": "ui/nier_text#1600800", "es": "Peso"}
+{"key": "ui/nier_text#1600900", "es": "Inventario"}
+{"key": "ui/nier_text#1601000", "es": " %"}
+{"key": "ui/nier_text#1601100", "es": "Nv."}
+{"key": "ui/nier_text#1601200", "es": "No tienes objetos que puedas utilizar."}
+{"key": "ui/nier_text#1700000", "es": "\"Conejo brincador\"\n"}
+{"key": "ui/nier_text#1700100", "es": "\"Lobo corredor\"\n"}
+{"key": "ui/nier_text#1700200", "es": "\"Ratón escurridizo\"\n"}
+{"key": "ui/nier_text#1700300", "es": "\"Tortuga guarecida\"\n"}
+{"key": "ui/nier_text#1700400", "es": "\"Tigre con garras\"\n"}
+{"key": "ui/nier_text#1700500", "es": "\"Murciélago lanzador de magia\"\n"}
+{"key": "ui/nier_text#1700600", "es": "\"Búho estático\"\n"}
+{"key": "ui/nier_text#1700700", "es": "\"Mono desmemoriado\"\n"}
+{"key": "ui/nier_text#1800000", "es": "Nier"}
+{"key": "ui/nier_text#1800100", "es": "Escribe tu nombre."}
+{"key": "ui/nier_text#1800200", "es": "¿Cómo se llama mi persona favorita?"}
+{"key": "ui/nier_text#1800300", "es": "¿Cuál es mi comida favorita?"}
+{"key": "ui/nier_text#1800400", "es": "¿Cuál es mi libro favorito?"}
+{"key": "ui/nier_text#1800500", "es": "¿Cuál es mi lugar favorito?"}
+{"key": "ui/nier_text#1800600", "es": "¿Cuál es mi flor favorita?"}
+{"key": "ui/nier_text#1800700", "es": "¿A quién quiero más que a nadie?"}
+{"key": "ui/nier_text#1830000", "es": "Vamos a ver qué trabajo tengo hoy para ti..."}
+{"key": "ui/nier_text#1830100", "es": "¿Qué trabajo te encargo primero?"}
+{"key": "ui/nier_text#1830200", "es": "Pues parece que ahora no tengo trabajo para ti. Vuelve a pasarte por aquí cuando estés libre, ¿vale?"}
+{"key": "ui/nier_text#1830300", "es": "Pásate por aquí cuando tengas un rato, ¿vale?"}
+{"key": "ui/nier_text#1830400", "es": "Te he marcado la ubicación del cliente en el mapa, así que ve hacia allí para que te informe de los detalles."}
+{"key": "ui/nier_text#1830500", "es": "Espera, ¿no tienes un mapa? Ah, vaya. Bueno, solo tienes que preguntarle al cliente por los detalles."}
+{"key": "ui/nier_text#1830600", "es": "Ah, ¿quieres otro trabajo diferente?"}
+{"key": "ui/nier_text#1830700", "es": "Creo que Popola aún sigue con ese resfriado puñetero. \n¿Puedes ir de mi parte a ver cómo está?"}
+{"key": "ui/nier_text#1830800", "es": "Oye, el guardián necesita entregar una especie de mensaje.\nEl chico nunca abandona su puesto, ¿podrías ayudarle?"}
+{"key": "ui/nier_text#1830900", "es": "Popola dijo que tenía un trabajo para ti.\nDesde luego, ¡no puede pasar sin ti!"}
+{"key": "ui/nier_text#1831000", "es": "Al parecer, un aldeano tiene un trabajo para ti. La cosa va de gallinas... o algo así.\nNo lo sé, los detalles me aburren. En fin, dile al cliente que te informe."}
+{"key": "ui/nier_text#1831100", "es": "Chico, ¡las mujeres no te dejan en paz! He oído que hay otra en busca de ayuda.\nAlgo relacionado con un carnero, al parecer."}
+{"key": "ui/nier_text#1831200", "es": "Se ve que la florista está buscando ayuda.\nMe parece que necesita algo de Ciudad Costera."}
+{"key": "ui/nier_text#1831300", "es": "He oído que alguien necesita ayuda para organizar unos libros.\nPopola está demasiado liada para encargarse, ¿te importaría echar una mano?"}
+{"key": "ui/nier_text#1831400", "es": "La señorita que se encarga de la taberna necesita ayuda.\nEs esa chica que tiene una abuela que está como una cabra."}
+{"key": "ui/nier_text#1831500", "es": "Se ve que alguien tiene un buen problema.\n¡Han quemado la cocina hasta los cimientos! Qué pocas luces..."}
+{"key": "ui/nier_text#1831600", "es": "La florista tiene una petición.\nParece que necesita que le hagan unas compras."}
+{"key": "ui/nier_text#1831700", "es": "Mmm... Bueno, esto es un poco raro. Es de parte de Yonah.\nVuelve a casa y échale un ojo, ¿vale? Creo que se siente sola."}
+{"key": "ui/nier_text#1831800", "es": "Alguien quiere que consigas un objeto de Nido del Águila.\nPregúntale los detalles al cliente, a mí me venció el sueño en esa parte."}
+{"key": "ui/nier_text#1831900", "es": "Hay un paquete para entregar en Nido del Águila.\nUna especie de compensación, deuda de honor o... yo qué sé. Algo así."}
+{"key": "ui/nier_text#1832000", "es": "Tengo una petición de una mujer.\nCreo que necesita reparar su molino de agua. ¿Podrías ayudarla?"}
+{"key": "ui/nier_text#1832100", "es": "Por lo visto, la fuente de la plaza de la aldea está averiada.\n¿Crees que podrías echarle un vistazo? ¿Porfa? ¿Lo harías por mí?"}
+{"key": "ui/nier_text#1832200", "es": "Tengo otra petición por aquí.\nUn paquete frágil que hay que llevar a Ciudad Costera."}
+{"key": "ui/nier_text#1832300", "es": "Un viejales de Ciudad Costera busca ayuda.\nLo siento, pero eso es todo lo que sé. Ah, y dice que te conoce."}
+{"key": "ui/nier_text#1832400", "es": "Ese viejo pescador tiene otro trabajo para ti.\nOs estáis volviendo muy amigos, ¿eh?"}
+{"key": "ui/nier_text#1832500", "es": "Un constructor de barcos de Ciudad Costera necesita ayuda.\nLe hacen falta materiales para un trabajo de reparación. ¿Por qué no te pasas y echas un vistazo?"}
+{"key": "ui/nier_text#1832600", "es": "El pescador viejales tiene otra petición.\n¡No tenía ni idea de que te gustase tanto pescar!"}
+{"key": "ui/nier_text#1832700", "es": "El pescador de Ciudad Costera vuelve con otro trabajo.\n¿Qué tal te va con la pesca? ¡Seguro que estás mejorando!"}
+{"key": "ui/nier_text#1832800", "es": "Adivina qué... Venga, ¡adivínalo! Bueno, vale, es otro trabajo del pescador.\nAl menos, te vas a poner morado a pescado."}
+{"key": "ui/nier_text#1832900", "es": "El pescador te necesita otra vez.\nMe alegra ver que te interesas tanto por las personas mayores."}
+{"key": "ui/nier_text#1833000", "es": "¿Otra vez? Sí, lo has adivinado: ha vuelto el pescador de Ciudad Costera.\nTen cuidado por ahí. No querrás clavarle el anzuelo al pobre Weiss."}
+{"key": "ui/nier_text#1833100", "es": "Menuda sorpresa. El viejo pescador te requiere...\nBla, bla, bla, ¿entendido? Ya sabes de qué va la cosa."}
+{"key": "ui/nier_text#1833200", "es": "¡El pescador de Ciudad Costera ha dicho que el próximo trabajo os podría costar la vida a los dos!\nSupongo que solo quería ser melodramático, pero aun así da algo de miedo."}
+{"key": "ui/nier_text#1833300", "es": "¡Hola, hola! La taberna de Ciudad Costera necesita ayuda.\nA lo mejor debería encargarme yo de esto. ¡Seguro que tienen unos manjares increíbles!"}
+{"key": "ui/nier_text#1833400", "es": "El tabernero de Ciudad Costera quiere hablarte de un plato nuevo.\n¡Te estás volviendo toda una celebridad!"}
+{"key": "ui/nier_text#1833500", "es": "¡Entrega especial! Desde tus manos, hasta Fachada. ¿Te parece?\nPor cierto, ¿cómo vas a entrar allí?"}
+{"key": "ui/nier_text#1833600", "es": "¡Tengo un trabajo de Fachada recién salido del horno!\nHay que ver la de gente que conoces, ¿eh? ¡Eres una celebridad, <NIER>!"}
+{"key": "ui/nier_text#1833700", "es": "Alguien en Fachada necesita tu ayuda.\n¿Los de allí son difíciles de tratar? Porque parecen rarísimos."}
+{"key": "ui/nier_text#1833800", "es": "Fachada busca ayuda de nuevo.\nEl rey necesita materiales para algo... Y un rey es un rey, ¡así que ponte manos a la obra!"}
+{"key": "ui/nier_text#1833900", "es": "Pero ¿qué puñetas?\nVale... Al parecer, alguien de Fachada quiere que le ayudes a salvar su matrimonio."}
+{"key": "ui/nier_text#1834000", "es": "Un ciudadano de Fachada busca ayuda.\nLa cosa va de flores o algo así."}
+{"key": "ui/nier_text#1834100", "es": "El tabernero de Ciudad Costera necesita tu ayuda.\nCreo que está buscando comida otra vez. ¡Debe pasar mucha hambre!"}
+{"key": "ui/nier_text#1834200", "es": "¿Quieres echarle una mano al herrero de la aldea?\nMmm... No sé mucho más. La petición no es muy concreta."}
+{"key": "ui/nier_text#1834300", "es": "¡Tengo una petición del gobierno de Fachada!\n¡Parece que fueras el embajador del pueblo!"}
+{"key": "ui/nier_text#1834400", "es": "Eh, mira. Yonah busca ayuda.\n¡Más vale que sea tu máxima prioridad, amigo!"}
+{"key": "ui/nier_text#1834500", "es": "Un habitante de Ciudad Costera tiene una carta que quiere que entregues.\n¿Podrías hacer de cartero?"}
+{"key": "ui/nier_text#1834600", "es": "Alguien ha perdido a su perro.\nNo hay trabajo insignificante, ¿verdad?"}
+{"key": "ui/nier_text#1834700", "es": "Un tipo de Ciudad Costera quiere convertirse en un comerciante famoso.\nSi a él le hace ilusión, pues nada. Te está esperando en el puerto."}
+{"key": "ui/nier_text#1834800", "es": "He oído que hay un hombre que quiere que sigas a su hijo.\nLa verdad es que es un poco raro. El niño es un hombre de pelo en pecho."}
+{"key": "ui/nier_text#1834900", "es": "¡Ahí va! Esta es buena.\nUn tipo quiere darle un regalo a una mujer y necesita tu ayuda."}
+{"key": "ui/nier_text#1835000", "es": "Tengo un trabajo urgente en Fachada.\n¡Una pobre chiquilla se ha perdido! Deberías ir para allá ahora mismo y echarles una mano."}
+{"key": "ui/nier_text#1835100", "es": "Fachada tiene una petición.\nAl parecer, necesitan que te encargues de unos bandidos. ¡Ya era hora de que te diesen trabajo de verdad!"}
+{"key": "ui/nier_text#1835200", "es": "¿Quieres ir a Ciudad Costera? Tengo una petición de una señora de allí.\nBueno, más bien es una orden. ¡Ojalá yo pudiera mangonear así a la gente!"}
+{"key": "ui/nier_text#1835300", "es": "Parece que hay una viajera en Ciudad Costera que está buscando algo. \n¿Por qué no vas a ver qué quiere?"}
+{"key": "ui/nier_text#1835400", "es": "¿Sabes qué? Hay otro trabajo de Fachada.\nDe un muchacho... Y eso es todo lo que sé."}
+{"key": "ui/nier_text#1835500", "es": "Hay una petición de un comerciante. Por lo visto, tiene problemas con unos ladrones.\n¡Estúpidos ladrones! ¡Dales una buena paliza!"}
+{"key": "ui/nier_text#1835600", "es": "El comerciante de Ciudad Costera tiene otra petición.\nBueno, más bien es un aspirante a comerciante... En fin, él te pondrá al día."}
+{"key": "ui/nier_text#1835700", "es": "La esposa de uno de los tenderos de la aldea necesita ayuda. Creo que tiene un hijo muy enfermo.\nNo es necesario que te insista con este, ¿no?"}
+{"key": "ui/nier_text#1835800", "es": "Hay una mujer en la aldea que está buscando a su novio.\n¡Ya podría ir a buscarlo ella! Bueno, quien paga, manda, así que punto en boca."}
+{"key": "ui/nier_text#1835900", "es": "Por lo visto, hay un hombre buscando una pieza de cubertería única.\nDice que pagará lo que haga falta... ¡Oooh! ¡Qué emocionante!"}
+{"key": "ui/nier_text#1836000", "es": "Tengo un trabajo en Ciudad Costera, si no estás muy liado.\nEs para un chico. Busca algo. Mira... Pregúntale mejor a él, ¿vale?"}
+{"key": "ui/nier_text#1836100", "es": "El mayordomo de la mansión necesita tu ayuda.\nMenudas compañías tan raras te buscas..."}
+{"key": "ui/nier_text#1836200", "es": "¿Hay Sombras en la aldea? ¡Aaaah!\n¡¿Qué?! ¡No te quedes ahí! ¡Ve a encargarte de ellas!"}
+{"key": "ui/nier_text#1836300", "es": "El florista de Ciudad Costera tiene un trabajo para ti.\nEs una entrega, sin más. Pan comido."}
+{"key": "ui/nier_text#1836400", "es": "Alguien en el Bosque de las Leyendas quiere ayuda.\nEs el primer trabajo que me llega desde allí en... Bueno, el primero que yo recuerde."}
+{"key": "ui/nier_text#1836500", "es": "Las Sombras han atacado a un aldeano en las llanuras del norte.\n¿Puedes ir a preguntarle? A lo mejor deberíamos investigarlo."}
+{"key": "ui/nier_text#1836600", "es": "Un cartero quiere que te encargues de unas Sombras.\nEsto se está poniendo muy peligroso últimamente."}
+{"key": "ui/nier_text#1836700", "es": "Al parecer, el mayordomo de la mansión dice que quiere tu consejo sobre una Sombra \"única\".\nEn fin, a mí no me mires..."}
+{"key": "ui/nier_text#1836800", "es": "Oye, hay un erudito de Ciudad Costera que preguntó por ti.\n¿Será que quiere ayuda con una investigación histórica?"}
+{"key": "ui/nier_text#1836900", "es": "Otro tipo de Fachada quería que le ayudases con algo.\nYa te digo yo que, si no fuera por ti, esa ciudad se caía a pedazos."}
+{"key": "ui/nier_text#1837000", "es": "Tengo una carta del rey de Fachada.\nDice que necesita que te encargues de un \"asunto\". ¿Qué será?"}
+{"key": "ui/nier_text#1837100", "es": "Uno de los aldeanos tiene problemas con un jabalí salvaje.\nEsos jabalís pueden ser un verdadero coñazo. ¿Podrías ayudarle?"}
+{"key": "ui/nier_text#1837200", "es": "Tengo un trabajo del cartero de Ciudad Costera.\nNecesita tu ayuda con un asunto personal."}
+{"key": "ui/nier_text#1837300", "es": "Tengo otro trabajo del cartero de Ciudad Costera.\nPor lo visto, una vieja cascarrabias le está dando la lata."}
+{"key": "ui/nier_text#1837400", "es": "Tengo una carta del cartero de Ciudad Costera.\nAl parecer, tiene algo que decirte. ¡Qué misterio, por favor!"}
+{"key": "ui/nier_text#1837500", "es": "Algo ocurre en la chatarrería.\nMe preocupa el chico que lleva la armería de los hermanos. ¿Puedes hacerles una visita?"}
+{"key": "ui/nier_text#1837700", "es": "Tengo un trabajo de Fachada.\nAlguien está preocupado por su hijo."}
+{"key": "ui/nier_text#1900000", "es": "MAPA"}
+{"key": "ui/nier_text#1900100", "es": "SIN MAPA"}
+{"key": "ui/nier_text#6000000", "es": "Editar palabras"}
+{"key": "ui/nier_text#6000100", "es": "Misiones"}
+{"key": "ui/nier_text#6000200", "es": "Armas"}
+{"key": "ui/nier_text#6000300", "es": "Mapas"}
+{"key": "ui/nier_text#6000400", "es": "Objetos"}
+{"key": "ui/nier_text#6000500", "es": "Notas"}
+{"key": "ui/nier_text#6000600", "es": "Sistema"}
+{"key": "ui/nier_text#6000700", "es": "Llave"}
+{"key": "ui/nier_text#6001000", "es": "Opciones"}
+{"key": "ui/nier_text#6002000", "es": "Nueva partida"}
+{"key": "ui/nier_text#6002100", "es": "Continuar"}
+{"key": "ui/nier_text#6002200", "es": "Contenido descargable"}
+{"key": "ui/nier_text#6100000", "es": "Elige una categoría de edición de palabras:"}
+{"key": "ui/nier_text#6100100", "es": "Elige un objetivo para editar:"}
+{"key": "ui/nier_text#6100200", "es": "Elige una palabra para editar:"}
+{"key": "ui/nier_text#6100300", "es": "Todas"}
+{"key": "ui/nier_text#6100400", "es": "Magia"}
+{"key": "ui/nier_text#6100500", "es": "Armas"}
+{"key": "ui/nier_text#6100600", "es": "Artes marciales"}
+{"key": "ui/nier_text#6100700", "es": "Muestra todos los objetivos de edición de palabras."}
+{"key": "ui/nier_text#6100800", "es": "Muestra todos los objetivos de edición de palabras mágicas."}
+{"key": "ui/nier_text#6100900", "es": "Muestra todos los objetivos de edición de palabras de armas."}
+{"key": "ui/nier_text#6101000", "es": "Muestra todos los objetivos de edición de palabras de artes marciales."}
+{"key": "ui/nier_text#6101100", "es": "No tienes ningún objetivo de edición de palabras configurable."}
+{"key": "ui/nier_text#6101200", "es": "No tienes ningún objetivo de edición de palabras mágicas configurable."}
+{"key": "ui/nier_text#6101300", "es": "No tienes ningún objetivo de edición de palabras de armas configurable."}
+{"key": "ui/nier_text#6101400", "es": "No tienes ningún objetivo de edición de palabras de artes marciales configurable."}
+{"key": "ui/nier_text#6101500", "es": "Sin efecto"}
+{"key": "ui/nier_text#6101600", "es": "Sin configurar"}
+{"key": "ui/nier_text#6101700", "es": "Editar palabra A"}
+{"key": "ui/nier_text#6101800", "es": "Editar palabra B"}
+{"key": "ui/nier_text#6101900", "es": "Editar un objetivo"}
+{"key": "ui/nier_text#6102000", "es": "No tienes una palabra A configurable."}
+{"key": "ui/nier_text#6102100", "es": "No tienes una palabra B configurable."}
+{"key": "ui/nier_text#6102200", "es": "Ya está equipada. Si la configuras, se desequipará."}
+{"key": "ui/nier_text#6102300", "es": "Quitar todas las palabras"}
+{"key": "ui/nier_text#6102400", "es": "Equipar las mejores palabras"}
+{"key": "ui/nier_text#6102500", "es": "Sí"}
+{"key": "ui/nier_text#6102600", "es": "No"}
+{"key": "ui/nier_text#6102700", "es": "Volver a la lista"}
+{"key": "ui/nier_text#6102800", "es": "Quitar todas las palabras equipadas."}
+{"key": "ui/nier_text#6102900", "es": "Equipar automáticamente las palabras más útiles."}
+{"key": "ui/nier_text#6103000", "es": "Volver a la lista de objetivos de edición de palabras."}
+{"key": "ui/nier_text#6103100", "es": "→"}
+{"key": "ui/nier_text#6103200", "es": "Quitar"}
+{"key": "ui/nier_text#6110000", "es": "Poder de ataque"}
+{"key": "ui/nier_text#6110100", "es": "Poder mágico"}
+{"key": "ui/nier_text#6110200", "es": "Coste de PM"}
+{"key": "ui/nier_text#6110300", "es": "Ruptura de armadura"}
+{"key": "ui/nier_text#6110400", "es": "Ruptura de guardia"}
+{"key": "ui/nier_text#6110500", "es": "Fuerza física"}
+{"key": "ui/nier_text#6111000", "es": "Resistencia de guardia"}
+{"key": "ui/nier_text#6111100", "es": "Defensa física"}
+{"key": "ui/nier_text#6111200", "es": "Defensa mágica"}
+{"key": "ui/nier_text#6111300", "es": "Tasa de EXP"}
+{"key": "ui/nier_text#6111400", "es": "Tasa de aparición de objetos"}
+{"key": "ui/nier_text#6111500", "es": "Tasa de recuperación de PM"}
+{"key": "ui/nier_text#6112000", "es": "Confusión"}
+{"key": "ui/nier_text#6112100", "es": "Veneno"}
+{"key": "ui/nier_text#6112200", "es": "Debilitación"}
+{"key": "ui/nier_text#6112300", "es": "Extraer PV"}
+{"key": "ui/nier_text#6112400", "es": "Extraer PM"}
+{"key": "ui/nier_text#6112500", "es": "Nivel "}
+{"key": "ui/nier_text#6112600", "es": "Sin efecto"}
+{"key": "ui/nier_text#6113000", "es": " + "}
+{"key": "ui/nier_text#6113100", "es": " - "}
+{"key": "ui/nier_text#6113200", "es": ", "}
+{"key": "ui/nier_text#6113300", "es": "Nv."}
+{"key": "ui/nier_text#6113400", "es": "%%"}
+{"key": "ui/nier_text#6113500", "es": "Armas: poder de ataque"}
+{"key": "ui/nier_text#6113600", "es": "Magia: poder mágico"}
+{"key": "ui/nier_text#6113700", "es": "Magia: coste de PM"}
+{"key": "ui/nier_text#6113800", "es": "Armas/magia: ruptura de armadura"}
+{"key": "ui/nier_text#6113900", "es": "Armas: ruptura de guardia"}
+{"key": "ui/nier_text#6114000", "es": "Artes marciales: fuerza física"}
+{"key": "ui/nier_text#6114100", "es": "Artes marciales: resistencia de guardia"}
+{"key": "ui/nier_text#6114200", "es": "Artes marciales: defensa física"}
+{"key": "ui/nier_text#6114300", "es": "Artes marciales: defensa mágica"}
+{"key": "ui/nier_text#6114400", "es": "Armas/magia: tasa de EXP"}
+{"key": "ui/nier_text#6114500", "es": "Armas/magia: tasa de aparición de objetos"}
+{"key": "ui/nier_text#6114600", "es": "Artes marciales: tasa de recuperación de PM"}
+{"key": "ui/nier_text#6114700", "es": "Armas/magia: confusión"}
+{"key": "ui/nier_text#6114800", "es": "Armas/magia: veneno"}
+{"key": "ui/nier_text#6114900", "es": "Armas/magia: debilitación"}
+{"key": "ui/nier_text#6115000", "es": "Armas/magia: extraer PV"}
+{"key": "ui/nier_text#6115100", "es": "Armas/magia: extraer PM"}
+{"key": "ui/nier_text#6115200", "es": "Armas/magia: Nv."}
+{"key": "ui/nier_text#6115300", "es": "Paralizar"}
+{"key": "ui/nier_text#6200000", "es": "Elige una categoría de misión:"}
+{"key": "ui/nier_text#6200100", "es": "Elige una misión:"}
+{"key": "ui/nier_text#6200200", "es": "Todas las misiones"}
+{"key": "ui/nier_text#6200300", "es": "Misión actual"}
+{"key": "ui/nier_text#6200400", "es": "Misiones sin completar"}
+{"key": "ui/nier_text#6200500", "es": "Misiones completadas"}
+{"key": "ui/nier_text#6200600", "es": "No hay ninguna misión."}
+{"key": "ui/nier_text#6200700", "es": "No tienes ninguna misión en curso."}
+{"key": "ui/nier_text#6200800", "es": "No hay ninguna misión sin completar."}
+{"key": "ui/nier_text#6200900", "es": "No has completado ninguna misión."}
+{"key": "ui/nier_text#6201000", "es": "Muestra todas las misiones."}
+{"key": "ui/nier_text#6201100", "es": "Muestra tu misión actual."}
+{"key": "ui/nier_text#6201200", "es": "Muestra solamente las misiones sin completar."}
+{"key": "ui/nier_text#6201300", "es": "Muestra solamente las misiones completadas."}
+{"key": "ui/nier_text#6201400", "es": "¿Establecer esta misión como misión actual?"}
+{"key": "ui/nier_text#6201500", "es": "Sí"}
+{"key": "ui/nier_text#6201600", "es": "No"}
+{"key": "ui/nier_text#6201700", "es": "Esta misión ya ha sido completada."}
+{"key": "ui/nier_text#6201800", "es": "Está misión está establecida como misión actual."}
+{"key": "ui/nier_text#6201900", "es": "Ver la misión \""}
+{"key": "ui/nier_text#6202000", "es": "\"."}
+{"key": "ui/nier_text#6202100", "es": "Progreso de la misión:"}
+{"key": "ui/nier_text#6202200", "es": " %"}
+{"key": "ui/nier_text#6202300", "es": "Esta misión aún no ha sido completada."}
+{"key": "ui/nier_text#6202400", "es": "●"}
+{"key": "ui/nier_text#6202500", "es": "Objetos"}
+{"key": "ui/nier_text#6202600", "es": "Requerido"}
+{"key": "ui/nier_text#6202700", "es": "En el inventario"}
+{"key": "ui/nier_text#6202800", "es": "No se requiere ningún objeto para la misión actual."}
+{"key": "ui/nier_text#6202900", "es": "Misiones que no se pueden completar"}
+{"key": "ui/nier_text#6203000", "es": "Mostrar solamente las misiones que no se pueden completar."}
+{"key": "ui/nier_text#6203100", "es": "No hay misiones que no se puedan completar."}
+{"key": "ui/nier_text#6203200", "es": "No puedes progresar más en esta misión."}
+{"key": "ui/nier_text#6300000", "es": "Elige una categoría de arma:"}
+{"key": "ui/nier_text#6300100", "es": "Elige un arma:"}
+{"key": "ui/nier_text#6300200", "es": "Nv."}
+{"key": "ui/nier_text#6300300", "es": "Peso"}
+{"key": "ui/nier_text#6300400", "es": "Poder de ataque"}
+{"key": "ui/nier_text#6300500", "es": "Efecto especial"}
+{"key": "ui/nier_text#6300600", "es": "Receta de forjado"}
+{"key": "ui/nier_text#6300700", "es": "Objeto"}
+{"key": "ui/nier_text#6300800", "es": "Necesario"}
+{"key": "ui/nier_text#6300900", "es": "Inventario"}
+{"key": "ui/nier_text#6301000", "es": "¿Equipar esta arma?"}
+{"key": "ui/nier_text#6301100", "es": "Sí"}
+{"key": "ui/nier_text#6301200", "es": "No"}
+{"key": "ui/nier_text#6301300", "es": "Equipada"}
+{"key": "ui/nier_text#6301400", "es": "Aún no tienes esta arma."}
+{"key": "ui/nier_text#6301500", "es": "Todas"}
+{"key": "ui/nier_text#6301600", "es": "Espadas a una mano"}
+{"key": "ui/nier_text#6301700", "es": "Espadas a dos manos"}
+{"key": "ui/nier_text#6301800", "es": "Lanzas"}
+{"key": "ui/nier_text#6301900", "es": "Muestra todas las armas."}
+{"key": "ui/nier_text#6302000", "es": "Muestra las espadas a una mano."}
+{"key": "ui/nier_text#6302100", "es": "Muestra las espadas a dos manos."}
+{"key": "ui/nier_text#6302200", "es": "Muestra las lanzas."}
+{"key": "ui/nier_text#6302300", "es": "Colección de armas:"}
+{"key": "ui/nier_text#6302400", "es": " %"}
+{"key": "ui/nier_text#6302500", "es": "Espadas a una mano"}
+{"key": "ui/nier_text#6302600", "es": "Espadas a dos manos"}
+{"key": "ui/nier_text#6302700", "es": "Lanzas"}
+{"key": "ui/nier_text#6302800", "es": "Muy ligera"}
+{"key": "ui/nier_text#6302900", "es": "Ligera"}
+{"key": "ui/nier_text#6303000", "es": "Moderada"}
+{"key": "ui/nier_text#6303100", "es": "Pesada"}
+{"key": "ui/nier_text#6303200", "es": "Muy pesada"}
+{"key": "ui/nier_text#6303300", "es": "Poder de ataque"}
+{"key": "ui/nier_text#6303400", "es": "Nivel"}
+{"key": "ui/nier_text#6303500", "es": "???"}
+{"key": "ui/nier_text#6303600", "es": "→"}
+{"key": "ui/nier_text#6303700", "es": "Equipar"}
+{"key": "ui/nier_text#6303800", "es": "Ver detalles"}
+{"key": "ui/nier_text#6303900", "es": "Poder mágico"}
+{"key": "ui/nier_text#6304000", "es": "Esta arma no puede mejorarse más."}
+{"key": "ui/nier_text#6304100", "es": "Extrapesada"}
+{"key": "ui/nier_text#6304200", "es": " + "}
+{"key": "ui/nier_text#6304300", "es": " - "}
+{"key": "ui/nier_text#6304400", "es": "No puedes equipar esto ahora."}
+{"key": "ui/nier_text#6304500", "es": "Quitar"}
+{"key": "ui/nier_text#6500000", "es": "Elige una categoría de objeto:"}
+{"key": "ui/nier_text#6500100", "es": "Elige un objeto:"}
+{"key": "ui/nier_text#6500200", "es": "Todos los objetos"}
+{"key": "ui/nier_text#6500300", "es": "Recuperación"}
+{"key": "ui/nier_text#6500400", "es": "Materiales"}
+{"key": "ui/nier_text#6500500", "es": "Pesca"}
+{"key": "ui/nier_text#6500600", "es": "Cultivo"}
+{"key": "ui/nier_text#6500700", "es": "Objetos clave"}
+{"key": "ui/nier_text#6500800", "es": "Usar"}
+{"key": "ui/nier_text#6500900", "es": "Descartar"}
+{"key": "ui/nier_text#6501000", "es": "Registro de tamaño"}
+{"key": "ui/nier_text#6501100", "es": "Registro de peso"}
+{"key": "ui/nier_text#6501200", "es": "No tienes ningún objeto."}
+{"key": "ui/nier_text#6501300", "es": "No puedes usar este objeto aquí."}
+{"key": "ui/nier_text#6501400", "es": "No puedes descartar este objeto."}
+{"key": "ui/nier_text#6501500", "es": "Muestra todos los objetos, sin importar su categoría."}
+{"key": "ui/nier_text#6501600", "es": "Muestra todos los objetos de recuperación."}
+{"key": "ui/nier_text#6501700", "es": "Muestra todos los materiales de forjado."}
+{"key": "ui/nier_text#6501800", "es": "Muestra los señuelos de pesca y los peces atrapados."}
+{"key": "ui/nier_text#6501900", "es": "Muestra las semillas y los cultivos cosechados."}
+{"key": "ui/nier_text#6502000", "es": "Muestra todos los objetos importantes vitales para tu viaje."}
+{"key": "ui/nier_text#6502100", "es": "No tienes ningún objeto de recuperación."}
+{"key": "ui/nier_text#6502200", "es": "No tienes ningún material."}
+{"key": "ui/nier_text#6502300", "es": "No tienes ningún objeto de pesca."}
+{"key": "ui/nier_text#6502400", "es": "No tienes ningún objeto de cultivo."}
+{"key": "ui/nier_text#6502500", "es": "No tienes ningún objeto clave."}
+{"key": "ui/nier_text#6502600", "es": "Mantener"}
+{"key": "ui/nier_text#6600000", "es": "Selecciona una categoría:"}
+{"key": "ui/nier_text#6600100", "es": "Estado"}
+{"key": "ui/nier_text#6600200", "es": "Lista de palabras"}
+{"key": "ui/nier_text#6600300", "es": "Documentos"}
+{"key": "ui/nier_text#6600400", "es": "Tutoriales"}
+{"key": "ui/nier_text#6600500", "es": "Consulta el estado de tu equipo."}
+{"key": "ui/nier_text#6600600", "es": "Consulta tu lista de palabras."}
+{"key": "ui/nier_text#6600700", "es": "Consulta tus documentos."}
+{"key": "ui/nier_text#6600800", "es": "Consulta los tutoriales."}
+{"key": "ui/nier_text#6600900", "es": "Registros de pesca"}
+{"key": "ui/nier_text#6601000", "es": "Muestra información sobre los peces que has pescado."}
+{"key": "ui/nier_text#6610000", "es": "Estado"}
+{"key": "ui/nier_text#6610100", "es": "Nivel"}
+{"key": "ui/nier_text#6610200", "es": "Experiencia"}
+{"key": "ui/nier_text#6610300", "es": "Para el siguiente nivel"}
+{"key": "ui/nier_text#6610400", "es": "PV"}
+{"key": "ui/nier_text#6610500", "es": "PM"}
+{"key": "ui/nier_text#6610600", "es": "Ataque"}
+{"key": "ui/nier_text#6610700", "es": "Defensa"}
+{"key": "ui/nier_text#6610800", "es": "Ataque mágico"}
+{"key": "ui/nier_text#6610900", "es": "Defensa mágica"}
+{"key": "ui/nier_text#6611000", "es": "Oro"}
+{"key": "ui/nier_text#6611100", "es": "Tiempo total de juego"}
+{"key": "ui/nier_text#6611200", "es": "G"}
+{"key": "ui/nier_text#6620000", "es": "Consulta la palabra que quieres ver:"}
+{"key": "ui/nier_text#6620100", "es": "Colección de palabras:"}
+{"key": "ui/nier_text#6620200", "es": " %"}
+{"key": "ui/nier_text#6620300", "es": "¿?"}
+{"key": "ui/nier_text#6620400", "es": "Palabra no adquirida"}
+{"key": "ui/nier_text#6620500", "es": "Usada con magia"}
+{"key": "ui/nier_text#6620600", "es": "Usada con armas"}
+{"key": "ui/nier_text#6620700", "es": "Usada con artes marciales"}
+{"key": "ui/nier_text#6620800", "es": "Usada con magia y armas"}
+{"key": "ui/nier_text#6620900", "es": "Usada con magia y artes marciales"}
+{"key": "ui/nier_text#6621000", "es": "Usada con armas y artes marciales"}
+{"key": "ui/nier_text#6621100", "es": "Usada con todas las categorías"}
+{"key": "ui/nier_text#6621200", "es": "Armas: poder de ataque"}
+{"key": "ui/nier_text#6621300", "es": "Magia: poder mágico"}
+{"key": "ui/nier_text#6621400", "es": "Magia: coste de PM"}
+{"key": "ui/nier_text#6621500", "es": "Armas/magia: ruptura de armadura"}
+{"key": "ui/nier_text#6621600", "es": "Armas: ruptura de guardia"}
+{"key": "ui/nier_text#6621700", "es": "Artes marciales: fuerza física"}
+{"key": "ui/nier_text#6621800", "es": "Artes marciales: resistencia de guardia"}
+{"key": "ui/nier_text#6621900", "es": "Artes marciales: defensa física"}
+{"key": "ui/nier_text#6622000", "es": "Artes marciales: defensa mágica"}
+{"key": "ui/nier_text#6622100", "es": "Armas/magia: tasa de EXP"}
+{"key": "ui/nier_text#6622200", "es": "Armas/magia: tasa de aparición de objetos"}
+{"key": "ui/nier_text#6622300", "es": "Artes marciales: tasa de recuperación de PM"}
+{"key": "ui/nier_text#6622400", "es": "Armas/magia: confusión"}
+{"key": "ui/nier_text#6622500", "es": "Armas/magia: veneno"}
+{"key": "ui/nier_text#6622600", "es": "Armas/magia: debilitación"}
+{"key": "ui/nier_text#6622700", "es": "Armas/magia: extraer PV"}
+{"key": "ui/nier_text#6622800", "es": "Armas/magia: extraer PM"}
+{"key": "ui/nier_text#6622900", "es": "Armas/magia: Nv."}
+{"key": "ui/nier_text#6623000", "es": " + "}
+{"key": "ui/nier_text#6623100", "es": " - "}
+{"key": "ui/nier_text#6623200", "es": ", "}
+{"key": "ui/nier_text#6623300", "es": "Nv."}
+{"key": "ui/nier_text#6623400", "es": "Sin efecto"}
+{"key": "ui/nier_text#6623500", "es": "Armas/magia: paralizar"}
+{"key": "ui/nier_text#6623600", "es": "No tienes ninguna palabra."}
+{"key": "ui/nier_text#6623700", "es": "Aún no tienes esta palabra."}
+{"key": "ui/nier_text#6630000", "es": "Selecciona un documento que quieras ver:"}
+{"key": "ui/nier_text#6630100", "es": "No tienes ningún documento."}
+{"key": "ui/nier_text#6640000", "es": "Selecciona el tutorial que quieras ver:"}
+{"key": "ui/nier_text#6640100", "es": "Aún no has desbloqueado ningún tutorial."}
+{"key": "ui/nier_text#6640200", "es": "Ve el tutorial seleccionado."}
+{"key": "ui/nier_text#6640300", "es": "<TUTORIAL>"}
+{"key": "ui/nier_text#6640400", "es": "Elige un pez:"}
+{"key": "ui/nier_text#6640500", "es": "Registro de tamaño"}
+{"key": "ui/nier_text#6640600", "es": "Registro de peso"}
+{"key": "ui/nier_text#6640700", "es": " in."}
+{"key": "ui/nier_text#6640800", "es": " lb."}
+{"key": "ui/nier_text#6640900", "es": "No tienes registros de pesca."}
+{"key": "ui/nier_text#6641000", "es": "Aún no tienes este pez."}
+{"key": "ui/nier_text#6641100", "es": "Aún no tienes este objeto."}
+{"key": "ui/nier_text#6700000", "es": "Selecciona entre las siguientes opciones:"}
+{"key": "ui/nier_text#6700100", "es": "Utiliza ↑ y ↓ para seleccionar una opción y ← y → para ajustarla."}
+{"key": "ui/nier_text#6700200", "es": "Selecciona un archivo para guardar tus datos del juego."}
+{"key": "ui/nier_text#6700300", "es": "Selecciona los datos del juego que te gustaría cargar."}
+{"key": "ui/nier_text#6700400", "es": "Selecciona el nivel de dificultad del juego:"}
+{"key": "ui/nier_text#6700500", "es": "Selecciona una temática para los trajes."}
+{"key": "ui/nier_text#6710000", "es": "Ajusta la configuración general del juego."}
+{"key": "ui/nier_text#6710100", "es": "Ajusta la configuración de volumen y salida de audio."}
+{"key": "ui/nier_text#6710200", "es": "Guardar datos del juego."}
+{"key": "ui/nier_text#6710300", "es": "Cargar datos del juego."}
+{"key": "ui/nier_text#6710400", "es": "Ajusta el nivel de dificultad del juego."}
+{"key": "ui/nier_text#6710500", "es": "Selecciona una temática para los trajes de los miembros de tu equipo."}
+{"key": "ui/nier_text#6710600", "es": "Guarda todos los ajustes y comienza la partida."}
+{"key": "ui/nier_text#6710700", "es": "Sal del juego y vuelve a la pantalla de título."}
+{"key": "ui/nier_text#6710800", "es": "Selecciona si se muestran subtítulos en las cinemáticas."}
+{"key": "ui/nier_text#6710900", "es": "Elige entre control de cámara vertical normal o invertido."}
+{"key": "ui/nier_text#6711000", "es": "Elige entre control de cámara horizontal normal o invertido."}
+{"key": "ui/nier_text#6711100", "es": "Activa o desactiva la vibración del mando."}
+{"key": "ui/nier_text#6711200", "es": "Selecciona si se muestra sangre cuando los personajes reciben daño."}
+{"key": "ui/nier_text#6711300", "es": "Selecciona si se muestra una flecha que indica la dirección del objetivo\ndurante las misiones."}
+{"key": "ui/nier_text#6711400", "es": "Selecciona si se muestran barras de salud para enemigos que no son jefes."}
+{"key": "ui/nier_text#6711500", "es": "Selecciona el tipo de salida de audio."}
+{"key": "ui/nier_text#6711600", "es": "Ajusta el volumen de la música de fondo que suena durante el juego."}
+{"key": "ui/nier_text#6711700", "es": "Ajusta el volumen de los efectos que suenan durante el juego."}
+{"key": "ui/nier_text#6711800", "es": "Ajusta el volumen de las voces de los personajes que suenan durante el juego."}
+{"key": "ui/nier_text#6711900", "es": "La configuración de dificultad más baja."}
+{"key": "ui/nier_text#6712000", "es": "La configuración de dificultad normal (predeterminada)."}
+{"key": "ui/nier_text#6712100", "es": "La configuración de dificultad más alta."}
+{"key": "ui/nier_text#6712200", "es": "Juega con los trajes estándar de los miembros del equipo."}
+{"key": "ui/nier_text#6712300", "es": "Juega con los trajes \"kabuki\" de los miembros del equipo."}
+{"key": "ui/nier_text#6712400", "es": "Juega con los trajes \"samurái\" de los miembros del equipo."}
+{"key": "ui/nier_text#6712500", "es": "Traje de contenido descargable 04."}
+{"key": "ui/nier_text#6712600", "es": "Traje de contenido descargable 05."}
+{"key": "ui/nier_text#6712700", "es": "Ajusta la sensibilidad de movimiento de la cámara horizontal."}
+{"key": "ui/nier_text#6712800", "es": "Ajusta la sensibilidad de movimiento de la cámara vertical."}
+{"key": "ui/nier_text#6712900", "es": "Ajusta con qué rapidez rota la cámara al seguir a tu personaje."}
+{"key": "ui/nier_text#6713000", "es": "Guarda todos los ajustes y vuelve a la pantalla anterior."}
+{"key": "ui/nier_text#6713100", "es": "Ajusta la distancia de la cámara respecto a tu personaje."}
+{"key": "ui/nier_text#6713200", "es": "Selecciona una temática para los trajes."}
+{"key": "ui/nier_text#6713300", "es": "Selecciona un nivel de dificultad."}
+{"key": "ui/nier_text#6713400", "es": "Selecciona si se muestra el registro de objetos en la esquina inferior\nizquierda de la pantalla."}
+{"key": "ui/nier_text#6713500", "es": "Selecciona si se muestra el contador de combos durante el combate."}
+{"key": "ui/nier_text#6713600", "es": "Ajusta el botón para ejecutar golpes fatales."}
+{"key": "ui/nier_text#6713700", "es": "Selecciona si se muestra el minimapa en la esquina inferior\nderecha de la pantalla."}
+{"key": "ui/nier_text#6713800", "es": "Restablece todos los ajustes predeterminados."}
+{"key": "ui/nier_text#6713900", "es": "Selecciona un dispositivo de almacenamiento para guardar los datos del juego."}
+{"key": "ui/nier_text#6714000", "es": "Selecciona un dispositivo de almacenamiento para cargar los datos del juego."}
+{"key": "ui/nier_text#6714100", "es": "Instala los datos del juego en el disco duro."}
+{"key": "ui/nier_text#6720000", "es": "Configuración del juego"}
+{"key": "ui/nier_text#6720100", "es": "Ajustes de sonido"}
+{"key": "ui/nier_text#6720200", "es": "Guardar"}
+{"key": "ui/nier_text#6720300", "es": "Cargar"}
+{"key": "ui/nier_text#6720400", "es": "Dificultad"}
+{"key": "ui/nier_text#6720500", "es": "Armario"}
+{"key": "ui/nier_text#6720600", "es": "Iniciar partida"}
+{"key": "ui/nier_text#6720700", "es": "Salir de la partida"}
+{"key": "ui/nier_text#6730000", "es": "Subtítulos"}
+{"key": "ui/nier_text#6730100", "es": "Control cámara (arriba/abajo)"}
+{"key": "ui/nier_text#6730200", "es": "Control cámara (izquierda/derecha)"}
+{"key": "ui/nier_text#6730300", "es": "Vibración"}
+{"key": "ui/nier_text#6730400", "es": "Sangre"}
+{"key": "ui/nier_text#6730500", "es": "Orientación de misión"}
+{"key": "ui/nier_text#6730600", "es": "Barras de salud de enemigos"}
+{"key": "ui/nier_text#6730700", "es": "Sensibilidad de cámara (izquierda/derecha)"}
+{"key": "ui/nier_text#6730800", "es": "Sensibilidad de cámara (arriba/abajo)"}
+{"key": "ui/nier_text#6730900", "es": "Seguir automáticamente"}
+{"key": "ui/nier_text#6731000", "es": "Volver"}
+{"key": "ui/nier_text#6731100", "es": "Retardo de la cámara."}
+{"key": "ui/nier_text#6731200", "es": "Registro de objetos"}
+{"key": "ui/nier_text#6731300", "es": "Contador de combos"}
+{"key": "ui/nier_text#6731400", "es": "Comando de golpe fatal"}
+{"key": "ui/nier_text#6731500", "es": "Minimapa"}
+{"key": "ui/nier_text#6731600", "es": "Seleccionar dispositivo"}
+{"key": "ui/nier_text#6740000", "es": "Salida de audio"}
+{"key": "ui/nier_text#6740100", "es": "Volumen de la música"}
+{"key": "ui/nier_text#6740200", "es": "Volumen de los efectos"}
+{"key": "ui/nier_text#6740300", "es": "Volumen de las voces"}
+{"key": "ui/nier_text#6750000", "es": "Sí"}
+{"key": "ui/nier_text#6750100", "es": "No"}
+{"key": "ui/nier_text#6750200", "es": "Normal"}
+{"key": "ui/nier_text#6750300", "es": "Invertido"}
+{"key": "ui/nier_text#6750400", "es": "Mono"}
+{"key": "ui/nier_text#6750500", "es": "Estéreo"}
+{"key": "ui/nier_text#6750600", "es": "Surround 5.1"}
+{"key": "ui/nier_text#6750700", "es": "Guardia+<ICON=2>"}
+{"key": "ui/nier_text#6750800", "es": "Guardia+<ICON=3>"}
+{"key": "ui/nier_text#6760000", "es": "Fácil"}
+{"key": "ui/nier_text#6760100", "es": "Normal"}
+{"key": "ui/nier_text#6760200", "es": "Difícil"}
+{"key": "ui/nier_text#6770000", "es": "Traje 01"}
+{"key": "ui/nier_text#6770100", "es": "Traje 02"}
+{"key": "ui/nier_text#6770200", "es": "Traje 03"}
+{"key": "ui/nier_text#6770300", "es": "Traje 04"}
+{"key": "ui/nier_text#6770400", "es": "Traje 05"}
+{"key": "ui/nier_text#6800000", "es": "Sacrificio"}
+{"key": "ui/nier_text#6800100", "es": "La ley de la robótica"}
+{"key": "ui/nier_text#6800200", "es": "El árbol de la memoria"}
+{"key": "ui/nier_text#6800300", "es": "El guardián de piedra"}
+{"key": "ui/nier_text#6800400", "es": "Cancerbero fiel"}
+{"key": "ui/nier_text#9000000", "es": "¡Kainé, a por ellos!"}
+{"key": "ui/nier_text#9000100", "es": "¡Necesito ayuda, Kainé!"}
+{"key": "ui/nier_text#9000200", "es": "¡Kainé, no bajes la guardia!"}
+{"key": "ui/nier_text#9010000", "es": "¡Emil, ataca!"}
+{"key": "ui/nier_text#9010100", "es": "¡Emil, échame una mano!"}
+{"key": "ui/nier_text#9010200", "es": "¡No bajes la guardia, Emil!"}
+{"key": "ui/nier_text#9020000", "es": "¡Ahora! ¡Ataquemos juntos!"}
+{"key": "ui/nier_text#9020100", "es": "¡El rey está en peligro! ¡Protégelo!"}
+{"key": "ui/nier_text#9020200", "es": "¡Nos están superando! ¡Céntrate en curar!"}
+{"key": "ui/nier_text#9030000", "es": "Animal"}
+{"key": "ui/nier_text#9030100", "es": "Kainé"}
+{"key": "ui/nier_text#9030200", "es": "Emil"}
+{"key": "ui/nier_text#9030300", "es": "Soldados enmascarados"}
+{"key": "ui/nier_text#9040000", "es": "Llamar"}
+{"key": "ui/nier_text#10000000", "es": "Magia/Habilidades"}
+{"key": "ui/nier_text#10000100", "es": "Grimoire Weiss"}
+{"key": "ui/nier_text#10000200", "es": "Órdenes"}
+{"key": "ui/nier_text#10000300", "es": "Cerrar"}
+{"key": "ui/nier_text#10000400", "es": "Quitar"}
+{"key": "ui/nier_text#10000500", "es": "Deshacer"}
+{"key": "ui/nier_text#10000600", "es": "Opciones"}
+{"key": "ui/nier_text#10000700", "es": "Objetos"}
+{"key": "ui/nier_text#10000800", "es": "Armas"}
+{"key": "ui/nier_text#10010000", "es": "Magia/Habilidades"}
+{"key": "ui/nier_text#10010100", "es": "Grimoire Weiss"}
+{"key": "ui/nier_text#10010200", "es": "Órdenes"}
+{"key": "ui/nier_text#10010300", "es": "Cerrar"}
+{"key": "ui/nier_text#10010400", "es": "Lanza oscura"}
+{"key": "ui/nier_text#10010500", "es": "Mano oscura"}
+{"key": "ui/nier_text#10010600", "es": "Fantasma oscuro"}
+{"key": "ui/nier_text#10010700", "es": "Esquivar"}
+{"key": "ui/nier_text#10010800", "es": "Defender"}
+{"key": "ui/nier_text#10010900", "es": "Explosión oscura"}
+{"key": "ui/nier_text#10011000", "es": "Muro oscuro"}
+{"key": "ui/nier_text#10011100", "es": "Remolino oscuro"}
+{"key": "ui/nier_text#10011200", "es": "Voracidad oscura"}
+{"key": "ui/nier_text#10011300", "es": "Ejecución oscura"}
+{"key": "ui/nier_text#10022000", "es": "ANIMAL"}
+{"key": "ui/nier_text#10022100", "es": "KAINÉ"}
+{"key": "ui/nier_text#10022200", "es": "EMIL"}
+{"key": "ui/nier_text#10022300", "es": "HOMBRE ENMASCARADO"}
+{"key": "ui/nier_text#10022400", "es": "LLAMAR"}
+{"key": "ui/nier_text#10022500", "es": "OPCIÓN"}
+{"key": "ui/nier_text#10022600", "es": "OBJETO"}
+{"key": "ui/nier_text#10022700", "es": "ARMA"}
+{"key": "ui/nier_text#10015000", "es": "Quitar"}
+{"key": "ui/nier_text#10015100", "es": "Deshacer"}
+{"key": "ui/nier_text#10021100", "es": "¡Kainé, a por ellos!"}
+{"key": "ui/nier_text#10021200", "es": "¡Necesito ayuda, Kainé!"}
+{"key": "ui/nier_text#10021300", "es": "¡Kainé, no bajes la guardia!"}
+{"key": "ui/nier_text#10021400", "es": "¡Emil, ataca!"}
+{"key": "ui/nier_text#10021500", "es": "¡Emil, échame una mano!"}
+{"key": "ui/nier_text#10021600", "es": "¡No bajes la guardia, Emil!"}
+{"key": "ui/nier_text#10021700", "es": "¡Ahora! ¡Ataquemos juntos!"}
+{"key": "ui/nier_text#10021800", "es": "¡El rey está en peligro! ¡Protégelo!"}
+{"key": "ui/nier_text#10021900", "es": "¡Nos están superando! ¡Céntrate en curar!"}
+{"key": "ui/nier_text#10050000", "es": "Nv."}
+{"key": "ui/nier_text#10050100", "es": "Siguiente"}
+{"key": "ui/nier_text#10050200", "es": "EXP"}
+{"key": "ui/nier_text#10050300", "es": "Oro"}
+{"key": "ui/nier_text#10050400", "es": "Arma"}
+{"key": "ui/nier_text#14000000", "es": "¡Empieza la carnicería! No sé\ndónde estoy ni por qué... Aún."}
+{"key": "ui/nier_text#14000100", "es": "Me fortalezco matando a esas...\ncosas espeluznantes y oscuras."}
+{"key": "ui/nier_text#14000200", "es": "Una voz inestable grita \nen un mundo inestable..."}
+{"key": "ui/nier_text#14000300", "es": "¿Ya estamos en el futuro?\n¿O esto es el pasado? Mmm..."}
+{"key": "ui/nier_text#14000400", "es": "¿Hora de cazar carneros?\nQué curioso, como en los MMO."}
+{"key": "ui/nier_text#14000500", "es": "Vastas llanuras, cielo azul...\ny ovejas blancas y mulliditas."}
+{"key": "ui/nier_text#14000600", "es": "Parece que soy un chico de los\nrecados. Yuju."}
+{"key": "ui/nier_text#14000700", "es": "De compras. La gente de\neste lugar parece muy pobre."}
+{"key": "ui/nier_text#14000800", "es": "Fui a ver a mi hermana.\n¿Tengo hermana?"}
+{"key": "ui/nier_text#14000900", "es": "Este lugar es terriblemente\nsombrío, pero parece seguro."}
+{"key": "ui/nier_text#14001000", "es": "Matando enemigos en su ocaso.\nVenga, a por ellos."}
+{"key": "ui/nier_text#14001100", "es": "Por fin termino de sacar\nla basura. Qué calvario..."}
+{"key": "ui/nier_text#14001200", "es": "Vuelvo a casa después de todo\nel día de un lado para otro."}
+{"key": "ui/nier_text#14001300", "es": "Mi hermana no está. Primero\nlo del carnero y ahora esto..."}
+{"key": "ui/nier_text#14001400", "es": "Una hermana desaparecida\nno puede traer nada bueno."}
+{"key": "ui/nier_text#14001500", "es": "Buscando a mi hermana.\nEsto no pinta bien."}
+{"key": "ui/nier_text#14001600", "es": "La operación \"encontrar a la\nhermana\" sigue. ¿Dónde estará?"}
+{"key": "ui/nier_text#14001700", "es": "Sigo buscando a Yonah.\nEstoy junto a un árbol gigante."}
+{"key": "ui/nier_text#14001800", "es": "Esas criaturas están por todas\npartes, pero ni rastro de Yonah."}
+{"key": "ui/nier_text#14001900", "es": "¡Ahí está! ¿Cómo es capaz de\ndormir en un momento así?"}
+{"key": "ui/nier_text#14002000", "es": "Acabo de derrotar a dos\ncaballeros de hierro. Casi nada."}
+{"key": "ui/nier_text#14002100", "es": "Mi hermana está maldita. Hay\nsímbolos negros sobre su cuerpo. "}
+{"key": "ui/nier_text#14002200", "es": "¿Qué ha hecho ella para merecer\nesto?"}
+{"key": "ui/nier_text#14002300", "es": "Así que ese es el objetivo de\neste juego. ¡Estupendo!"}
+{"key": "ui/nier_text#14002400", "es": "Recorriendo las llanuras. Esto\nestá siendo interminable."}
+{"key": "ui/nier_text#14002500", "es": "Explorando una extraña ciudad\nen la ladera de un acantilado."}
+{"key": "ui/nier_text#14002600", "es": "He dado con una humilde cabaña\na las afueras de la ciudad. "}
+{"key": "ui/nier_text#14002700", "es": "¿Pero quién es esta chica?\nVa en ropa interior."}
+{"key": "ui/nier_text#14002800", "es": "La chica está luchando contra\nun lagarto. Qué locura..."}
+{"key": "ui/nier_text#14002900", "es": "Así que tengo que reunir todos\nlos [SPOILER], ¿no? ¡Hecho!"}
+{"key": "ui/nier_text#14003000", "es": "¡He conseguido el primer\n[SPOILER]!"}
+{"key": "ui/nier_text#14003100", "es": "[SPOILER] es [SPOILER]. ¿Es\n[SPOILER] o [SPOILER]? Mmm."}
+{"key": "ui/nier_text#14003200", "es": "De excursión para ir a potenciar\nmi arma."}
+{"key": "ui/nier_text#14003300", "es": "Buscando trabajo en la taberna.\nDe algo hay que vivir."}
+{"key": "ui/nier_text#14003400", "es": "De camino a la chatarrería en\nbusca de algo que matar."}
+{"key": "ui/nier_text#14003500", "es": "Mi hermana está enferma y estoy\nde los nervios."}
+{"key": "ui/nier_text#14003600", "es": "Sssh. Intento pescar.\nNo preguntes."}
+{"key": "ui/nier_text#14003700", "es": "Me topé con una vieja quejica.\nAl menos las Sombras no hablan."}
+{"key": "ui/nier_text#14003800", "es": "Entregando cartas, corriendo en\nbusca de misiones... Lo normal."}
+{"key": "ui/nier_text#14003900", "es": "Hora de volver a la aldea de\nla chica en ropa interior."}
+{"key": "ui/nier_text#14004000", "es": "Luchando contra un lagarto que\nescupe hechizos. La leche."}
+{"key": "ui/nier_text#14004100", "es": "Se acabó la pelea, pero tengo\nque salvar a la chica."}
+{"key": "ui/nier_text#14004200", "es": "De camino al desierto. Tengo que\nrepasar mi lenguaje de signos."}
+{"key": "ui/nier_text#14004300", "es": "Un tipo está enviando cartas\na mi hermana. No me gusta."}
+{"key": "ui/nier_text#14004400", "es": "La chica se ha perdido en\nuna mansión encantada. Genial."}
+{"key": "ui/nier_text#14004500", "es": "Un chico con una venda en\nlos ojos tocando el piano. Vaya."}
+{"key": "ui/nier_text#14004600", "es": "Por fin consigo salir de la\nmansión. Hora de volver a casa."}
+{"key": "ui/nier_text#14004700", "es": "Sigue el ajetreo en la\nchatarrería. Ojalá parara."}
+{"key": "ui/nier_text#14004800", "es": "He luchado contra una lata\nde conservas, ¡menuda lata!"}
+{"key": "ui/nier_text#14004900", "es": "Dos hermanos quieren que busque\na su madre. Ojalá esté bien."}
+{"key": "ui/nier_text#14005000", "es": "Qué desdicha. La verdad puede\nser muy dura a veces."}
+{"key": "ui/nier_text#14005100", "es": "Qué triste, pero no todos los\nfinales son felices."}
+{"key": "ui/nier_text#14005200", "es": "En una preciosa ciudad portuaria\ntratando de pescar algo."}
+{"key": "ui/nier_text#14005300", "es": "¿Quién me iba a decir que iba\na sacar esto del mar?"}
+{"key": "ui/nier_text#14005400", "es": "Hora de llevarle sus medicinas\na Yonah. Odio verla sufrir..."}
+{"key": "ui/nier_text#14005500", "es": "Es vieja hacha necesita de tus\ncuidados. Es un fastidio..."}
+{"key": "ui/nier_text#14005600", "es": "He recibido una carta para la\nanciana. ¿Qué castigo es este?"}
+{"key": "ui/nier_text#14005700", "es": "Ya he ayudado a la anciana.\nEspero que esté satisfecha."}
+{"key": "ui/nier_text#14005800", "es": "Ya he ayudado a la anciana.\n¿Cómo sería su amado?"}
+{"key": "ui/nier_text#14005900", "es": "¿Desierto? Listo. ¿Lobos? Listo.\n¿Tipos enmascarados? Listo."}
+{"key": "ui/nier_text#14006000", "es": "En una ciudad rara llena de\narena. La gente aquí está loca."}
+{"key": "ui/nier_text#14006100", "es": "¡Reglas, reglas, reglas!\nNo paran de tocar los [SPOILER]."}
+{"key": "ui/nier_text#14006200", "es": "No podría vivir aquí. En serio,\nno sobreviviría."}
+{"key": "ui/nier_text#14006300", "es": "Envuelto en una conspiración\npara salvar al príncipe."}
+{"key": "ui/nier_text#14006400", "es": "Príncipe demente rescatado,\nciudad demente contenta. Me voy."}
+{"key": "ui/nier_text#14006500", "es": "¿Una especie de... sueño?\nPero ¿qué mierda está pasando?"}
+{"key": "ui/nier_text#14006600", "es": "Sueño, sueño, sueño...\nSueño, sueño, sueño..."}
+{"key": "ui/nier_text#14006700", "es": "Los aldeanos de la pesadilla...\nme están atormentando..."}
+{"key": "ui/nier_text#14006800", "es": "Menuda pesadilla de aldea,\n¡al igual que este juego!"}
+{"key": "ui/nier_text#14006900", "es": "Volviendo a casa después de\nmucho tiempo."}
+{"key": "ui/nier_text#14007000", "es": "Está empeorando... ¿Qué ha hecho\nella para merecer esto?"}
+{"key": "ui/nier_text#14007100", "es": "Necesito medicamentos para\nYonah o si no..."}
+{"key": "ui/nier_text#14007200", "es": "Parece que esta es la calma\nque precede a la tormenta..."}
+{"key": "ui/nier_text#14007300", "es": "Unas criaturas gigantes atacan\nla aldea. ¡Esto no pinta bien!"}
+{"key": "ui/nier_text#14007400", "es": "Alaridos de muerte y un eco\nmoribundo lo recorre todo."}
+{"key": "ui/nier_text#14007500", "es": "Hay enemigos en la biblioteca.\nTengo que proteger a mi hermana."}
+{"key": "ui/nier_text#14007600", "es": "Han pasado cinco años."}
+{"key": "ui/nier_text#14007700", "es": "Nuestro mundo empieza a\ndesmoronarse."}
+{"key": "ui/nier_text#14007800", "es": "Tengo que ir a esa mansión\na ver al chico de la venda."}
+{"key": "ui/nier_text#14007900", "es": "Buscando una sala secreta.\nTodo es secreto en este sitio."}
+{"key": "ui/nier_text#14008000", "es": "Creo que ya nada puede\nsorprenderme a estas alturas."}
+{"key": "ui/nier_text#14008100", "es": "Vale, eso me ha sorprendido."}
+{"key": "ui/nier_text#14008200", "es": "No sé hasta qué punto eso\nha merecido la pena..."}
+{"key": "ui/nier_text#14008300", "es": "Machacando a un enemigo\n¡Que no te levantes!"}
+{"key": "ui/nier_text#14008400", "es": "Golpes discriminatorios."}
+{"key": "ui/nier_text#14008500", "es": "De vuelta adonde empezó todo.\nHe completado el ciclo."}
+{"key": "ui/nier_text#14008600", "es": "Hora de reventar robots en la\nchatarrería."}
+{"key": "ui/nier_text#14008700", "es": "Al bosque de las pesadillas otra\nvez. Algún día lo entenderé."}
+{"key": "ui/nier_text#14008800", "es": "¿Llegarán cartas a una casa en\nla que nadie las espera?"}
+{"key": "ui/nier_text#14008900", "es": "Me faltan indicios. Hora de ir\na buscar más información."}
+{"key": "ui/nier_text#14009000", "es": "Voy a ver a los hermanos de la\nchatarrería. Ya va tocando."}
+{"key": "ui/nier_text#14009100", "es": "Deambulando por galerías de\nhierro en un paraíso mecanizado."}
+{"key": "ui/nier_text#14009200", "es": "Me pregunto qué pensaran los\nrobots supervivientes."}
+{"key": "ui/nier_text#14009300", "es": "Voy a por la nueva arma. Seguro\nque me facilita las cosas."}
+{"key": "ui/nier_text#14009400", "es": "Probando la nueva arma. Espero\nque las máquinas no sufran."}
+{"key": "ui/nier_text#14009500", "es": "Luchando contra una máquina\nsin sentido, como este mundo."}
+{"key": "ui/nier_text#14009600", "es": "Y una vez más, de vuelta a los\norígenes."}
+{"key": "ui/nier_text#14009700", "es": "Luchando contra un enemigo que\nse niega a rendirse."}
+{"key": "ui/nier_text#14009800", "es": "La de la ropa interior está\ndesatada. Mal asunto."}
+{"key": "ui/nier_text#14009900", "es": "Todas las respuestas que busco\nestán pasando este altar."}
+{"key": "ui/nier_text#14010000", "es": "De vuelta a un solitario hogar.\nUna carta aguarda."}
+{"key": "ui/nier_text#14010100", "es": "He recibido una invitación\ndel rey de Fachada."}
+{"key": "ui/nier_text#14010200", "es": "Teniendo una charla agradable,\nque ya tocaba."}
+{"key": "ui/nier_text#14010300", "es": "Alaridos resonantes. Ríos de\nsangre. Un futuro perdido..."}
+{"key": "ui/nier_text#14010400", "es": "Cumpliendo la promesa de\neliminar a los lobos."}
+{"key": "ui/nier_text#14010500", "es": "Hombre contra lobo.\n¿Quién saldrá victorioso?"}
+{"key": "ui/nier_text#14010600", "es": "Por cada cosa que gano,\npierdo algo más valioso."}
+{"key": "ui/nier_text#14010700", "es": "De vuelta a la extraña aldea de\nla ladera del acantilado."}
+{"key": "ui/nier_text#14010800", "es": "Todo el mundo es amable...\nDemasiado. No me fío."}
+{"key": "ui/nier_text#14010900", "es": "Sabía que iba a pasar esto.\n¡Qué rabia!"}
+{"key": "ui/nier_text#14011000", "es": "Una batalla contra el caos.\n¿Quién tiene la razón?"}
+{"key": "ui/nier_text#14011100", "es": "Todo está en su sitio.\nEs hora de acabar con esto."}
+{"key": "ui/nier_text#14011200", "es": "Mi hermana me espera en\nel último bastión enemigo."}
+{"key": "ui/nier_text#14011300", "es": "Hacia el castillo del Señor\nde las sombras. Menudas vistas."}
+{"key": "ui/nier_text#14011400", "es": "A por el jefe final.\n¡La aventura llega a su fin!"}
+{"key": "ui/nier_text#14011500", "es": "A veces conviene dejar\nlas cosas a medias."}
+{"key": "ui/nier_text#14011600", "es": "Ah, menuda encrucijada. Todo\ncamino conlleva sufrimiento."}
+{"key": "ui/nier_text#14011700", "es": "Un mundo envuelto en pesimismo.\nAquí comienza mi historia."}
+{"key": "ui/nier_text#14011800", "es": "Deambulando por tierras\ndesoladas. Hoy y siempre."}
+{"key": "ui/nier_text#14011900", "es": "Tomándome un descanso..."}
+{"key": "ui/nier_text#14012000", "es": "Sin nada que hacer..."}

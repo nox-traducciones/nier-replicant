@@ -14,3 +14,7 @@ Se deciden al ver la pantalla.
 - [ ] `ui/ps3-item-templates` (terminólogo, plantillas exclusivas de PS3): «を手に入れた» / «はもう持てない» → comprobar en pantalla cómo concatena el motor el nombre del objeto en PS3 para evitar cortes o concordancias forzadas (E-42).
 
 ## De los lotes
+
+### Lote secundarias-001 (2026-12-02)
+
+- [ ] `quests/nier_text#12831300` (proofreader, sin regla): «"quien custodia la derecha del rey"» → ««quien custodia la derecha del rey»». Usa comillas rectas ASCII en lugar de comillas españolas («») o tipográficas (“”); TECH.md (T-5) admite todas y falta fijar en STYLE.md (E-58) cuál sigue ver. 1.22.

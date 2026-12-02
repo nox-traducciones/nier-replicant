@@ -76,15 +76,17 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
 ### Fase 5. Piloto
 
-- [ ] Un primer lote de cada tipo de texto con el equipo completo.
-- [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
+> Portado 1:1 de *ver. 1.22* + 3 lotes piloto (`interfaz-001`, `secundarias-001`, `historia-001`); 4 de 5 secciones al 100 %.
+
+- [x] Un primer lote de cada tipo de texto con el equipo completo.
+- [x] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
-- [ ] Interfaz
-- [ ] Objetos y equipo
-- [ ] Lugares
+- [x] Interfaz
+- [x] Objetos y equipo
+- [x] Lugares
 - [ ] Historia
-- [ ] Secundarias
+- [x] Secundarias
 
 ### Fase 7. Prueba en el juego
 
