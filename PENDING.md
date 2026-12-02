@@ -22,3 +22,7 @@ Se deciden al ver la pantalla.
 ### Lote historia-002 (2026-12-02)
 
 - [ ] `story/radio_b#R0476` (proofreader, sin regla): «botón B» → «botón o icono correspondiente de PS3 (verificar original japonés)». El proyecto es para PS3 (TECH.md), cuyos mandos no tienen botón B; conviene comprobar qué botón o etiqueta <ICON=N> corresponde en el original.
+
+### Lote historia-005 (2026-12-02)
+
+- [ ] `story/talk_b#R2674` (proofreader, sin regla): «casa de ○○.» → «casa de tal persona.». El marcador japonés «○○» para aludir a alguien indeterminado no es natural ni transparente en español y ninguna regla del proyecto indica cómo tratarlo.

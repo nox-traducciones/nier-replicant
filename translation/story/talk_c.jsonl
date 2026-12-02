@@ -65,6 +65,7 @@
 {"key": "story/talk_c#R0064", "es": "Aldeano: Si podéis hablar conmigo..."}
 {"key": "story/talk_c#R0065", "es": "Aldeano: supongo que estáis atrapados en mi sueño."}
 {"key": "story/talk_c#R0066", "es": "<NIER>: ¿Qué quieres decir?"}
+{"key": "story/talk_c#R0067", "es": "El aldeano respondió."}
 {"key": "story/talk_c#R0068", "es": "Hace unas semanas, una enfermedad llamada \"sueño mortal\" se esparció por el Bosque de las Leyendas. Los afectados están destinados a dormir y vivir para siempre en el mundo de sus propios sueños. <STOP>El alcalde de la aldea cree firmemente que el sueño mortal se ha ido esparciendo por el boca a boca entre personas, pero antes de que consiguiera averiguar más, él también enfermó."}
 {"key": "story/talk_c#R0069", "es": "Weiss observó al alcalde, que movía la boca levemente."}
 {"key": "story/talk_c#R0070", "es": "\"Vamos a ver\", empezó, \"¿dices que estamos atrapados en tu sueño?\"."}
@@ -139,6 +140,7 @@
 {"key": "story/talk_c#R0139", "es": "\"Eso parece. Quizá un poco forzado, pero puede que sea la clave para salir de aquí\"."}
 {"key": "story/talk_c#R0140", "es": "\"¡Entonces, te dejo que respondas tú!\"."}
 {"key": "story/talk_c#R0141", "es": "<FONT=ITALIC>Para uno es insuficiente. Para dos es lo ideal.\nPara tres es peligroso. ¿De qué se trata?</FONT>"}
+{"key": "story/talk_c#R0142", "es": "<LIST=1045>¿Será... \"un secreto\"?</LIST>\n<LIST=1043>¿Será... \"un balancín\"?</LIST>\n<LIST=1044>¡Cómo voy a saberlo!</LIST>"}
 {"key": "story/talk_c#R0143", "es": "\"Algo que es ideal para dos personas y peligroso para tres...\"."}
 {"key": "story/talk_c#R0144", "es": "\"¡Claro! ¡Es un balancín!\"."}
 {"key": "story/talk_c#R0145", "es": "Weiss abrió la boca, pero antes de que pudiera pronunciar nada, el mundo cambió velozmente.<PAGE>"}
@@ -146,6 +148,7 @@
 {"key": "story/talk_c#R0147", "es": "<FONT=ITALIC>¡Criii-criii-criiic! ¡Criii-criii! ¡Criii-criii-criiic!</FONT><PAGE>"}
 {"key": "story/talk_c#R0148", "es": "Cuando <NIER> volvió en sí, el ruido de los insectos lo abrumó de nuevo."}
 {"key": "story/talk_c#R0149", "es": "Los chasquidos esbozaban palabras, palabras que había oído antes en algún lugar..."}
+{"key": "story/talk_c#R0150", "es": "\"¡Cómo voy a saberlo!\""}
 {"key": "story/talk_c#R0151", "es": "Weiss abrió la boca, pero antes de que pudiera pronunciar nada, el mundo cambió velozmente.<PAGE>"}
 {"key": "story/talk_c#R0152", "es": "<FONT=ITALIC>¡Buuu-buuu-buan! ¡Buuu-buuu-buan! ¡Buuu-buuu-buan!</FONT>"}
 {"key": "story/talk_c#R0153", "es": "<FONT=ITALIC>¡Criii-criii-criiic! ¡Criii-criii! ¡Criii-criii-criiic!</FONT><PAGE>"}
@@ -167,6 +170,7 @@
 {"key": "story/talk_c#R0169", "es": "\"¡Qué fácil!\", rugió Weiss. \"Responde, venga\"."}
 {"key": "story/talk_c#R0170", "es": "<NIER> apretó los dientes intentando no estrangular a su acompañante. <FONT=ITALIC>Odio admitirlo, pero tiene razón. Esta es muy fácil.</FONT>"}
 {"key": "story/talk_c#R0171", "es": "<FONT=ITALIC>Entro por las ventanas sin romper el cristal.\nCuando cae la noche, desaparezco. ¿Qué soy?</FONT>\n"}
+{"key": "story/talk_c#R0172", "es": "<LIST=1051>\"¿Será... 'un pájaro'?\"</LIST>\n<LIST=1052>\"¿Será... 'una carta'?\"</LIST>\n<LIST=1053>\"¿Será... 'la luz del sol'?\"</LIST>"}
 {"key": "story/talk_c#R0173", "es": "\"¡Un pájaro!\"."}
 {"key": "story/talk_c#R0174", "es": "Weiss gritó y se dejó caer de un golpetazo."}
 {"key": "story/talk_c#R0175", "es": "\"¡Ni siquiera <FONT=ITALIC>tu</FONT> estupidez puede llegar tan lejos!\"."}
@@ -190,6 +194,7 @@
 {"key": "story/talk_c#R0193", "es": "\"Creo que, si queremos hablar con este tipo, antes tenemos que resolver su acertijo\", dijo Weiss."}
 {"key": "story/talk_c#R0194", "es": "\"Sí, supongo. Al menos este es fácil\", respondió <NIER>."}
 {"key": "story/talk_c#R0195", "es": "<FONT=ITALIC>Tengo cuatro patas por la mañana y dos al mediodía, pero cuando cae la noche, tengo tres. ¿Qué soy?</FONT>\n"}
+{"key": "story/talk_c#R0196", "es": "<LIST=1059>\"¿Será... 'un humano'?\"</LIST>\n<LIST=1057>\"¿Será... 'un demonio'?\"</LIST>\n<LIST=1058>\"¿Será... 'un ángel'?\"</LIST>"}
 {"key": "story/talk_c#R0197", "es": "\"Un demonio\"."}
 {"key": "story/talk_c#R0198", "es": "Tan pronto como pronunció esas palabras, el bosque empezó a dar vueltas a su alrededor. <STOP>Las hojas se volvieron marrones y cayeron de los árboles. Las ramas se marchitaron y perecieron. El alto follaje verde se convirtió en ceniza ondulada y oscura."}
 {"key": "story/talk_c#R0199", "es": "De repente, un inmenso demonio apareció ante <NIER> y soltó un aterrador alarido. "}
@@ -316,6 +321,14 @@
 {"key": "story/talk_c#R0320", "es": "Un humo negro inunda el castillo abandonado, otorgando al sinfín de almas condenadas su mortaja final."}
 {"key": "story/talk_c#R0321", "es": "Al cabo de un momento, las ventanas del castillo se hacen añicos con un estruendo atronador. Una brisa fresca sopla por pasillos y corredores, despejando al fin el humo. <STOP>Sorprendidos, contemplamos como incontables sombras negras cobran vida lentamente y deambulan frente las ventanas rotas. "}
 {"key": "story/talk_c#R0322", "es": "Los muertos del castillo han despertado en una nueva vida... como Sombras."}
+{"key": "story/talk_c#R0323", "es": "Por el laberinto en penumbra...\n<LIST=1105>Avanzar hacia el este.</LIST>\n<LIST=1106>Avanzar hacia el sur.</LIST>\n<LIST=1107>Avanzar hacia el oeste.</LIST>\n<LIST=1108>Avanzar hacia el norte.</LIST>"}
+{"key": "story/talk_c#R0324", "es": "Por el laberinto en penumbra...\n<LIST=1108>Avanzar hacia el norte.</LIST>"}
+{"key": "story/talk_c#R0325", "es": "Por el laberinto en penumbra...\n<LIST=1105>Avanzar hacia el este.</LIST>\n<LIST=1108>Avanzar hacia el oeste.</LIST>"}
+{"key": "story/talk_c#R0326", "es": "Por el laberinto en penumbra...\n<LIST=1105>Avanzar hacia el este.</LIST>"}
+{"key": "story/talk_c#R0327", "es": "Por el laberinto en penumbra...\n<LIST=1105>Avanzar hacia el este.</LIST>\n<LIST=1106>Avanzar hacia el sur.</LIST>\n<LIST=1107>Avanzar hacia el oeste.</LIST>"}
+{"key": "story/talk_c#R0328", "es": "Por el laberinto en penumbra...\n<LIST=1107>Avanzar hacia el oeste.</LIST>\n<LIST=1108>Avanzar hacia el norte.</LIST>"}
+{"key": "story/talk_c#R0329", "es": "Por el laberinto en penumbra...\n<LIST=1106>Avanzar hacia el sur.</LIST>"}
+{"key": "story/talk_c#R0330", "es": "Por el laberinto en penumbra...\n<LIST=1105>Avanzar hacia el este.</LIST>\n<LIST=1106>Avanzar hacia el sur.</LIST>"}
 {"key": "story/talk_c#R0335", "es": "En la lejanía, podía observarse un conjunto de enormes esculturas cuyas altas siluetas rozaban el cielo. <STOP>Ni Weiss ni <NIER> habían visto nunca algo así, y abrieron los ojos intentando asimilar dicha visión. "}
 {"key": "story/talk_c#R0336", "es": "\"Esos edificios tienen que ser enormes si podemos verlos desde esta distancia, ¿no, Weiss?\"."}
 {"key": "story/talk_c#R0337", "es": "Mientras Weiss consideraba su respuesta, un sol de justicia cayó sobre ellos con una ferocidad renovada."}
@@ -375,6 +388,7 @@
 {"key": "story/talk_c#R0391", "es": "\"Teniendo en cuenta lo que han dicho, solo uno puede ser el real\", dijo Weiss."}
 {"key": "story/talk_c#R0392", "es": "<NIER> frunció el ceño y evaluó la respuesta."}
 {"key": "story/talk_c#R0393", "es": "\"Solo una forma es real. Las demás son falsas\".\n\"La forma real dirá siempre la verdad\".\n\"Las falsas no contarán más que mentiras\".\n"}
+{"key": "story/talk_c#R0394", "es": "<LIST=1124>\"¿La real es... Alfa?\"</LIST>\n<LIST=1127>\"¿La real es... Beta?\"</LIST>\n<LIST=1125>\"¿La real es... Gamma?\"</LIST>\n<LIST=1126>\"No tengo ni idea... de qué están hablando...\"</LIST>"}
 {"key": "story/talk_c#R0395", "es": "\"La real es Alfa\"."}
 {"key": "story/talk_c#R0396", "es": "Los ojos de las figuras comenzaron a refulgir con un brillo aterrador."}
 {"key": "story/talk_c#R0397", "es": "La luz se hizo más y más fuerte, obligando a <NIER> y a Weiss a apartar la mirada."}
@@ -431,6 +445,10 @@
 {"key": "story/talk_c#R0448", "es": "<NIER> y Weiss se alejaron antes de que el aldeano les pudiese entregar una copia de su panfleto \"Diez formas sencillas de salvar el mundo\"."}
 {"key": "story/talk_c#R0449", "es": "Mientras caminaban, Weiss expresó abiertamente su opinión sobre el hombre."}
 {"key": "story/talk_c#R0450", "es": "\"Supongo que eso es a lo que llaman un 'general de sofá'\"."}
+{"key": "story/talk_c#R0451", "es": "<LIST=1152>Hablar.</LIST>\n<LIST=1153>Dejarlo para otro momento.</LIST>"}
+{"key": "story/talk_c#R0454", "es": "<LIST=1155>Hablar.</LIST>\n<LIST=1156>Dejarlo para otro momento.</LIST>"}
+{"key": "story/talk_c#R0457", "es": "<LIST=1158>Hablar.</LIST>\n<LIST=1159>Dejarlo para otro momento.</LIST>"}
+{"key": "story/talk_c#R0460", "es": "Y luego, aquellos esqueletos enterrados tras los retratos. ¿No habrían posado para el cuadro sabiendo que iban a matarlos? Por algún motivo, no puedo quitarme esa idea de la cabeza. Todos los modelos iban vestidos de gala, pero ¿y si en realidad llevaban sus mortajas...? ¿Eh? ¿Adónde han ido las vecinas?"}
 {"key": "story/talk_c#R0461", "es": "Para ser un Verso sellado, no ha costado mucho esfuerzo."}
 {"key": "story/talk_c#R0462", "es": "Sí, demasiado sencillo, me parece a mí."}
 {"key": "story/talk_c#R0463", "es": "Casi como si alguien nos estuviese guiando hasta esta aldea..."}
