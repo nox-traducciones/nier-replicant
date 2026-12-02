@@ -2,7 +2,7 @@
  "updated": "2026-12-02",
  "status": "beta",
  "stage": "Prueba en el juego",
- "version": "0.9.2",
+ "version": "0.9.3",
  "lines": 14615,
  "done": 14615,
  "sections": [
@@ -94,6 +94,14 @@
   }
  ],
  "changes": [
+  {
+   "version": "0.9.3",
+   "date": "2026-12-02",
+   "title": "Instalador más limpio, sin archivos auxiliares.",
+   "items": [
+    "El instalador ya no crea el archivo temporal `install.json` junto al ejecutable."
+   ]
+  },
   {
    "version": "0.9.2",
    "date": "2026-12-02",

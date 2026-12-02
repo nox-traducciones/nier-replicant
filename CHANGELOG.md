@@ -2,6 +2,12 @@
 
 Una entrada por versión, de la más nueva a la más vieja (REPO.md del kit, «Versiones»). La web de las traducciones la muestra en «Cambios»: el título es la primera línea, y cada viñeta, un cambio. Sin spoilers.
 
+## 0.9.3 — 2026-12-02
+
+Instalador más limpio, sin archivos auxiliares.
+
+- El instalador ya no crea el archivo temporal `install.json` junto al ejecutable.
+
 ## 0.9.2 — 2026-12-02
 
 Ajuste de nombre de salida para imágenes `.dec.iso` en el instalador.
