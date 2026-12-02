@@ -2,7 +2,7 @@
  "updated": "2026-12-02",
  "status": "beta",
  "stage": "Prueba en el juego",
- "version": "0.9.0",
+ "version": "0.9.1",
  "lines": 14615,
  "done": 14615,
  "sections": [
@@ -94,6 +94,15 @@
   }
  ],
  "changes": [
+  {
+   "version": "0.9.1",
+   "date": "2026-12-02",
+   "title": "Soporte directo para imágenes `.iso` descifradas de PS3 en el instalador.",
+   "items": [
+    "El instalador (`nier-replicant-esp-install.exe` e `install.py`) ahora parchea directamente imágenes `.iso` descifradas (`*.iso` / `*.desc.iso`) creando al lado `NOMBRE (Español).iso` sin modificar la original, además de seguir aceptando carpetas descomprimidas y `STABLE.SDAT`.",
+    "Compactación local en `STABLE.SDAT` para mantener exactamente el mismo tamaño original byte a byte (0 archivos reubicados), compatible con ISO 9660 nivel 3 (multi-extent >4 GiB), RPCS3 y PS3 con CFW/HEN."
+   ]
+  },
   {
    "version": "0.9.0",
    "date": "2026-12-02",

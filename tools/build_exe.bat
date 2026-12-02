@@ -16,6 +16,7 @@ if not exist "%VENV%\Scripts\python.exe" (
     --paths "%ROOT%\tools" ^
     --hidden-import adapter ^
     --hidden-import cpk ^
+    --hidden-import iso ^
     --hidden-import sdat ^
     --add-data "%ROOT%\translation;translation" ^
     --distpath "%ROOT%\build\exe" ^

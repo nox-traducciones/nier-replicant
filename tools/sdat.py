@@ -92,11 +92,13 @@ class SdatHeader:
 
 
 class SdatReader:
-    """Random-access reader over an encrypted PS3 SDAT file."""
+    """Random-access reader over an encrypted PS3 SDAT file (standalone or inside an ISO)."""
 
-    def __init__(self, path: str | Path):
+    def __init__(self, path: str | Path, base_offset: int = 0):
         self.path = Path(path)
+        self.base_offset = base_offset
         self._f = self.path.open("rb")
+        self._f.seek(base_offset)
         self.header = SdatHeader(self._f.read(0x100))
 
     def close(self):
@@ -111,7 +113,7 @@ class SdatReader:
     def verify_header(self) -> tuple[bool, bool]:
         """Verify header CMAC (0xA0) and metadata table CMAC (0x90)."""
         hdr_ok = _aes_cmac(self.header.header_cmac_key, bytes(self.header.raw[:0xA0])) == self.header.header_hash
-        self._f.seek(self.header.metadata_offset)
+        self._f.seek(self.base_offset + self.header.metadata_offset)
         meta = self._f.read(self.header.block_num * 0x10)
         meta_ok = _aes_cmac(self.header.header_cmac_key, meta) == self.header.metadata_hash
         return hdr_ok, meta_ok
@@ -125,12 +127,12 @@ class SdatReader:
         else:
             plain_len = h.block_size
         enc_len = (plain_len + 0xF) & ~0xF
-        off = h.data_offset + block_idx * h.block_size
+        off = self.base_offset + h.data_offset + block_idx * h.block_size
         self._f.seek(off)
         enc = self._f.read(enc_len)
         bkey = h.block_key(block_idx)
         if verify:
-            self._f.seek(h.metadata_offset + block_idx * 0x10)
+            self._f.seek(self.base_offset + h.metadata_offset + block_idx * 0x10)
             expected = self._f.read(0x10)
             actual = _aes_cmac(bkey, enc)
             if actual != expected:
@@ -231,6 +233,149 @@ def encrypt_sdat(dat_path: Path, out_sdat_path: Path, template_sdat_path: Path) 
         out.write(meta)
 
 
+def _copy_raw_range(src_f, dst_f, start: int, length: int, on_bytes=None) -> None:
+    src_f.seek(start)
+    rem = length
+    while rem > 0:
+        chunk = src_f.read(min(rem, 4 * 1024 * 1024))
+        if not chunk:
+            raise IOError("Lectura incompleta al copiar datos del archivo")
+        dst_f.write(chunk)
+        rem -= len(chunk)
+        if on_bytes:
+            on_bytes(len(chunk))
+
+
+def _write_patched_sdat_stream(
+    r: SdatReader,
+    out,
+    out_base_offset: int,
+    sdat_orig_total: int,
+    patches: list[tuple[int, bytes]],
+    new_file_size: int | None = None,
+    on_bytes=None,
+) -> dict:
+    oh = r.header
+    bs = oh.block_size
+    final_size = oh.file_size if new_file_size is None else new_file_size
+    hdr_buf = bytearray(oh.raw)
+    struct.pack_into(">Q", hdr_buf, 0x88, final_size)
+    nh = SdatHeader(bytes(hdr_buf))
+
+    # Index patches per 16 KiB block
+    blk_patches: dict[int, list[tuple[int, bytes]]] = {}
+    for off, data in patches:
+        if not data:
+            continue
+        pos = off
+        end = off + len(data)
+        dpos = 0
+        while pos < end:
+            bidx = pos // bs
+            boff = pos % bs
+            take = min(bs - boff, end - pos)
+            blk_patches.setdefault(bidx, []).append((boff, data[dpos : dpos + take]))
+            pos += take
+            dpos += take
+
+    if final_size != oh.file_size:
+        if oh.block_num > 0:
+            blk_patches.setdefault(oh.block_num - 1, [])
+        if nh.block_num > 0:
+            blk_patches.setdefault(nh.block_num - 1, [])
+        for bidx in range(oh.block_num, nh.block_num):
+            blk_patches.setdefault(bidx, [])
+
+    r._f.seek(r.base_offset + oh.metadata_offset)
+    orig_meta = r._f.read(oh.block_num * 0x10)
+    new_meta = bytearray(nh.block_num * 0x10)
+    copy_meta_blocks = min(oh.block_num, nh.block_num)
+    new_meta[: copy_meta_blocks * 0x10] = orig_meta[: copy_meta_blocks * 0x10]
+
+    reencrypted = 0
+    out.seek(out_base_offset)
+    out.write(b"\x00" * nh.data_offset)
+    if on_bytes:
+        on_bytes(nh.data_offset)
+
+    i = 0
+    while i < nh.block_num:
+        if i not in blk_patches and i < oh.block_num:
+            run_start = i
+            while i < nh.block_num and i < oh.block_num and i not in blk_patches:
+                if i == oh.block_num - 1 or i == nh.block_num - 1:
+                    if i == run_start:
+                        i += 1
+                    break
+                i += 1
+            run_count = i - run_start
+            if run_count == 1 and run_start == oh.block_num - 1 and run_start == nh.block_num - 1:
+                plain_len = (oh.file_size % bs) or bs
+                enc_len = (plain_len + 0xF) & ~0xF
+                r._f.seek(r.base_offset + oh.data_offset + run_start * bs)
+                raw_last = r._f.read(enc_len)
+                out.write(raw_last)
+                if on_bytes:
+                    on_bytes(len(raw_last))
+            else:
+                _copy_raw_range(
+                    r._f,
+                    out,
+                    r.base_offset + oh.data_offset + run_start * bs,
+                    run_count * bs,
+                    on_bytes=on_bytes,
+                )
+        else:
+            plain_len = (final_size % bs) if (i == nh.block_num - 1 and final_size % bs) else bs
+            buf = bytearray(plain_len)
+            if i < oh.block_num:
+                orig_blk = r.read_block(i, verify=False)
+                take = min(len(orig_blk), plain_len)
+                buf[:take] = orig_blk[:take]
+            for boff, pdata in blk_patches.get(i, ()):
+                buf[boff : boff + len(pdata)] = pdata
+            pad_len = (plain_len + 0xF) & ~0xF
+            if pad_len != plain_len:
+                buf.extend(b"\x00" * (pad_len - plain_len))
+            bkey = nh.block_key(i)
+            enc = _aes_cbc_encrypt(bkey, nh.iv, bytes(buf))
+            out.write(enc)
+            if on_bytes:
+                on_bytes(len(enc))
+            new_meta[i * 0x10 : (i + 1) * 0x10] = _aes_cmac(bkey, enc)
+            reencrypted += 1
+            i += 1
+
+    # Preserve any Sony SDAT footer/trailer bytes (e.g. b"SDATA 2.7.0.W\x00\x00\x00")
+    orig_data_end = oh.data_offset + ((oh.file_size + 0xF) & ~0xF)
+    if sdat_orig_total > orig_data_end:
+        _copy_raw_range(
+            r._f,
+            out,
+            r.base_offset + orig_data_end,
+            sdat_orig_total - orig_data_end,
+            on_bytes=on_bytes,
+        )
+
+    # Update header CMACs (0x90 metadata hash, 0xA0 header hash)
+    meta_hash = _aes_cmac(nh.header_cmac_key, bytes(new_meta))
+    hdr_buf[0x90:0xA0] = meta_hash
+    hdr_hash = _aes_cmac(nh.header_cmac_key, bytes(hdr_buf[:0xA0]))
+    hdr_buf[0xA0:0xB0] = hdr_hash
+    end_pos = out.tell()
+    out.seek(out_base_offset)
+    out.write(hdr_buf)
+    out.write(new_meta)
+    out.seek(end_pos)
+
+    return {
+        "total_blocks": nh.block_num,
+        "reencrypted_blocks": reencrypted,
+        "orig_size": oh.file_size,
+        "new_size": final_size,
+    }
+
+
 def patch_sdat_ranges(
     orig_sdat_path: Path,
     out_sdat_path: Path,
@@ -238,129 +383,69 @@ def patch_sdat_ranges(
     new_file_size: int | None = None,
     progress=None,
 ) -> dict:
-    """Create a patched SDAT copying untouched encrypted blocks raw and re-encrypting only modified blocks.
+    """Create a patched SDAT copying untouched encrypted blocks raw and re-encrypting only modified blocks."""
+    orig_total = orig_sdat_path.stat().st_size
+    written = 0
 
-    `patches` is a list of `(decrypted_offset, replacement_bytes)` applied in order.
-    If `patches` is empty and `new_file_size` equals the original size, `out_sdat_path`
-    is byte-for-byte identical to `orig_sdat_path`.
-    """
+    def on_bytes(n: int):
+        nonlocal written
+        written += n
+        if progress:
+            progress(min(written, orig_total), orig_total)
+
     with SdatReader(orig_sdat_path) as r:
-        oh = r.header
-        bs = oh.block_size
-        final_size = oh.file_size if new_file_size is None else new_file_size
-        hdr_buf = bytearray(oh.raw)
-        struct.pack_into(">Q", hdr_buf, 0x88, final_size)
-        nh = SdatHeader(bytes(hdr_buf))
-
-        # Index patches per 16 KiB block
-        blk_patches: dict[int, list[tuple[int, bytes]]] = {}
-        for off, data in patches:
-            if not data:
-                continue
-            pos = off
-            end = off + len(data)
-            dpos = 0
-            while pos < end:
-                bidx = pos // bs
-                boff = pos % bs
-                take = min(bs - boff, end - pos)
-                blk_patches.setdefault(bidx, []).append((boff, data[dpos : dpos + take]))
-                pos += take
-                dpos += take
-
-        # If size changed, old last block and new last block must be re-encrypted
-        if final_size != oh.file_size:
-            if oh.block_num > 0:
-                blk_patches.setdefault(oh.block_num - 1, [])
-            if nh.block_num > 0:
-                blk_patches.setdefault(nh.block_num - 1, [])
-            for bidx in range(oh.block_num, nh.block_num):
-                blk_patches.setdefault(bidx, [])
-
-        # Read original metadata table
-        r._f.seek(oh.metadata_offset)
-        orig_meta = r._f.read(oh.block_num * 0x10)
-        new_meta = bytearray(nh.block_num * 0x10)
-        copy_meta_blocks = min(oh.block_num, nh.block_num)
-        new_meta[: copy_meta_blocks * 0x10] = orig_meta[: copy_meta_blocks * 0x10]
-
-        reencrypted = 0
         out_sdat_path.parent.mkdir(parents=True, exist_ok=True)
         with out_sdat_path.open("wb") as out:
-            out.write(b"\x00" * nh.data_offset)
-            # Process in contiguous runs of untouched blocks for fast I/O
-            i = 0
-            while i < nh.block_num:
-                if i not in blk_patches and i < oh.block_num:
-                    # Find run of consecutive untouched full blocks
-                    run_start = i
-                    while i < nh.block_num and i < oh.block_num and i not in blk_patches:
-                        if i == oh.block_num - 1 or i == nh.block_num - 1:
-                            # Handle last block individually
-                            if i == run_start:
-                                i += 1
-                            break
-                        i += 1
-                    run_count = i - run_start
-                    if run_count == 1 and run_start == oh.block_num - 1 and run_start == nh.block_num - 1:
-                        plain_len = (oh.file_size % bs) or bs
-                        enc_len = (plain_len + 0xF) & ~0xF
-                        r._f.seek(oh.data_offset + run_start * bs)
-                        out.write(r._f.read(enc_len))
-                    else:
-                        r._f.seek(oh.data_offset + run_start * bs)
-                        rem = run_count * bs
-                        done_blk = run_start
-                        while rem > 0:
-                            chunk = r._f.read(min(rem, 4 * 1024 * 1024))
-                            out.write(chunk)
-                            rem -= len(chunk)
-                            done_blk += len(chunk) // bs
-                            if progress:
-                                progress(min(done_blk, nh.block_num), nh.block_num)
-                else:
-                    plain_len = (final_size % bs) if (i == nh.block_num - 1 and final_size % bs) else bs
-                    buf = bytearray(plain_len)
-                    if i < oh.block_num:
-                        orig_blk = r.read_block(i, verify=False)
-                        take = min(len(orig_blk), plain_len)
-                        buf[:take] = orig_blk[:take]
-                    for boff, pdata in blk_patches.get(i, ()):
-                        buf[boff : boff + len(pdata)] = pdata
-                    pad_len = (plain_len + 0xF) & ~0xF
-                    if pad_len != plain_len:
-                        buf.extend(b"\x00" * (pad_len - plain_len))
-                    bkey = nh.block_key(i)
-                    enc = _aes_cbc_encrypt(bkey, nh.iv, bytes(buf))
-                    out.write(enc)
-                    new_meta[i * 0x10 : (i + 1) * 0x10] = _aes_cmac(bkey, enc)
-                    reencrypted += 1
-                    i += 1
-                    if progress and (i % 256 == 0 or i == nh.block_num):
-                        progress(i, nh.block_num)
+            stats = _write_patched_sdat_stream(
+                r, out, 0, orig_total, patches, new_file_size=new_file_size, on_bytes=on_bytes
+            )
+    if progress:
+        progress(orig_total, orig_total)
+    return stats
 
-            # Preserve any Sony SDAT footer/trailer bytes (e.g. b"SDATA 2.7.0.W\x00\x00\x00")
-            orig_data_end = oh.data_offset + ((oh.file_size + 0xF) & ~0xF)
-            orig_total = orig_sdat_path.stat().st_size
-            if orig_total > orig_data_end:
-                r._f.seek(orig_data_end)
-                out.write(r._f.read(orig_total - orig_data_end))
 
-            # Update header CMACs (0x90 metadata hash, 0xA0 header hash)
-            meta_hash = _aes_cmac(nh.header_cmac_key, bytes(new_meta))
-            hdr_buf[0x90:0xA0] = meta_hash
-            hdr_hash = _aes_cmac(nh.header_cmac_key, bytes(hdr_buf[:0xA0]))
-            hdr_buf[0xA0:0xB0] = hdr_hash
-            out.seek(0)
-            out.write(hdr_buf)
-            out.write(new_meta)
+def patch_sdat_in_iso(
+    orig_iso_path: Path,
+    out_iso_path: Path,
+    sdat_offset: int,
+    sdat_size: int,
+    patches: list[tuple[int, bytes]],
+    new_file_size: int | None = None,
+    progress=None,
+) -> dict:
+    """Create a patched PS3 decrypted ISO replacing STABLE.SDAT in-place at its exact LBA/size."""
+    iso_total = orig_iso_path.stat().st_size
+    written = 0
 
-        return {
-            "total_blocks": nh.block_num,
-            "reencrypted_blocks": reencrypted,
-            "orig_size": oh.file_size,
-            "new_size": final_size,
-        }
+    def on_bytes(n: int):
+        nonlocal written
+        written += n
+        if progress:
+            progress(min(written, iso_total), iso_total)
+
+    with SdatReader(orig_iso_path, base_offset=sdat_offset) as r:
+        if new_file_size is not None and new_file_size != r.header.file_size:
+            raise ValueError(
+                f"El STABLE.SDAT parcheado cambió de tamaño ({r.header.file_size} -> {new_file_size}), "
+                "no se puede incrustar sin reconstruir el sistema de archivos ISO."
+            )
+        out_iso_path.parent.mkdir(parents=True, exist_ok=True)
+        with out_iso_path.open("wb") as out:
+            if sdat_offset > 0:
+                _copy_raw_range(r._f, out, 0, sdat_offset, on_bytes=on_bytes)
+            stats = _write_patched_sdat_stream(
+                r, out, sdat_offset, sdat_size, patches, new_file_size=r.header.file_size, on_bytes=on_bytes
+            )
+            tail_start = sdat_offset + sdat_size
+            if out.tell() != tail_start:
+                raise IOError(
+                    f"Tamaño escrito de STABLE.SDAT inesperado ({out.tell() - sdat_offset} != {sdat_size})"
+                )
+            if iso_total > tail_start:
+                _copy_raw_range(r._f, out, tail_start, iso_total - tail_start, on_bytes=on_bytes)
+    if progress:
+        progress(iso_total, iso_total)
+    return stats
 
 
 def main():
