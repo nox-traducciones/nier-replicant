@@ -438,11 +438,13 @@
 {"key": "story/radio_b#R0448", "es": "Oh, claro, qué tranquilizador..."}
 {"key": "story/radio_b#R0449", "es": "Ese era el último. Ahora, a por las raíces del árbol."}
 {"key": "story/radio_b#R0450", "es": "Ha muerto. Volvamos con el cliente."}
+{"key": "story/radio_b#R0451", "es": "Ahora todo tiene sentido: se ocultaba en la tormenta para atacar a la gente. Una táctica bastante inteligente para una Sombra..."}
 {"key": "story/radio_b#R0452", "es": "Puede que haya más al acecho entre la polvareda."}
 {"key": "story/radio_b#R0453", "es": "Será mejor que informemos al cliente sobre esta Sombra."}
 {"key": "story/radio_b#R0454", "es": "¡Así que esta es la Sombra que se ha instalado en las llanuras del sur...!"}
 {"key": "story/radio_b#R0455", "es": "Hemos vengado a los carteros. Hora de volver e informar al respecto."}
 {"key": "story/radio_b#R0456", "es": "¡Así que esta es la Sombra que estaba sellada en el templo...!"}
+{"key": "story/radio_b#R0457", "es": "Las Sombras de este templo son mucho más poderosas de lo que me imaginaba."}
 {"key": "story/radio_b#R0458", "es": "En fin, no tenemos nada más que hacer aquí. Volvamos e informemos al rey."}
 {"key": "story/radio_b#R0459", "es": "Esas Sombras son un hueso duro de roer cuando trabajan en equipo."}
 {"key": "story/radio_b#R0460", "es": "Seguro que volvemos a ver este tipo de tácticas. Será mejor que andemos con cuidado en adelante"}
@@ -732,6 +734,7 @@
 {"key": "story/radio_b#R0744", "es": "Seguro que hay una razón. Los adultos <FONT=ITALIC>siempre</FONT> tienen alguna para cosas así."}
 {"key": "story/radio_b#R0745", "es": "Un análisis un tanto simplista, pero puede que cierto, después de todo."}
 {"key": "story/radio_b#R0746", "es": "Nuestro grupo está lleno de chalados, así que no podemos dar muchos consejos."}
+{"key": "story/radio_b#R0747", "es": "No anda lejos de la aldea ahora."}
 {"key": "story/radio_b#R0748", "es": "¿Seguro que no es fruto de tu imaginación?"}
 {"key": "story/radio_b#R0749", "es": "No, está más cerca."}
 {"key": "story/radio_b#R0750", "es": "Pero temo que no sea una razón de peso como para retenerla."}
@@ -1163,6 +1166,7 @@
 {"key": "story/radio_b#R1176", "es": "Seguro que hay una razón. Los adultos <FONT=ITALIC>siempre</FONT> tienen alguna para cosas así."}
 {"key": "story/radio_b#R1177", "es": "Un análisis un tanto simplista, pero puede que cierto, después de todo."}
 {"key": "story/radio_b#R1178", "es": "Nuestro grupo está lleno de chalados, así que no podemos dar muchos consejos."}
+{"key": "story/radio_b#R1179", "es": "No anda lejos de la aldea ahora."}
 {"key": "story/radio_b#R1180", "es": "¿Seguro que no es fruto de tu imaginación?"}
 {"key": "story/radio_b#R1181", "es": "No, es evidente que se está acercando."}
 {"key": "story/radio_b#R1182", "es": "Pero temo que no sea una razón de peso como para retenerla."}

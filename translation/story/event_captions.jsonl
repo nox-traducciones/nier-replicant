@@ -14,6 +14,7 @@
 {"key": "story/event_captions#EID_0050_A0020_R0009", "es": "Entendido."}
 {"key": "story/event_captions#EID_0050_A0032_R0001", "es": "Necesito... más... poder..."}
 {"key": "story/event_captions#EID_0050_A0032_R0002", "es": "Tengo... que... proteger... a Yonah..."}
+{"key": "story/event_captions#EID_0050_A0032_R0003", "es": "¡Alejaos de mi hermana!"}
 {"key": "story/event_captions#EID_0050_A0050_R0000", "es": "¿Yonah? ¡Dime algo!"}
 {"key": "story/event_captions#EID_0050_A0050_R0001", "es": "No te preocupes, estoy bien... ¿Cómo estás tú?"}
 {"key": "story/event_captions#EID_0050_A0050_R0002", "es": "Ahh, esos tipos eran poca cosa."}
@@ -109,6 +110,7 @@
 {"key": "story/event_captions#EID_1100_A0075_R0000", "es": "Es aquí. Deberíamos encontrar la cura por aquí cerca."}
 {"key": "story/event_captions#EID_1100_A0075_R0001", "es": "Bah. Este lugar no me gusta nada."}
 {"key": "story/event_captions#EID_1100_A0090_R0000", "es": "¡Weiss! ¡Aquí está!"}
+{"key": "story/event_captions#EID_1100_A0090_R0001", "es": "\"Método para revertir la petrificación\"... ¡Oh!"}
 {"key": "story/event_captions#EID_1100_A0105_R0000", "es": "¿Emil? Escúchame."}
 {"key": "story/event_captions#EID_1100_A0105_R0001", "es": "¿Qué sucede, Kainé?"}
 {"key": "story/event_captions#EID_1100_A0105_R0002", "es": "Tus ojos no son ningún pecado. Ni se te ocurra avergonzarte de ellos."}
@@ -123,6 +125,7 @@
 {"key": "story/event_captions#EID_1100_A0105_R0011", "es": "¿Qué sucede, Kainé?"}
 {"key": "story/event_captions#EID_1100_A0105_R0012", "es": "Presta atención. Si esta Sombra hubiera..."}
 {"key": "story/event_captions#EID_1100_A0105_R0013", "es": "No..."}
+{"key": "story/event_captions#EID_1270_A0030_R0000", "es": "¿Eh?"}
 {"key": "story/event_captions#EID_1270_A0030_R0001", "es": "Mmm... Esto pinta mal."}
 {"key": "story/event_captions#EID_1270_A0030_R0002", "es": "Parece ser que solo quedan máquinas en este sitio infernal..."}
 {"key": "story/event_captions#EID_1270_A0030_R0003", "es": "¿Qué ocurre?"}
@@ -403,6 +406,7 @@
 {"key": "story/event_captions#EID_3100_A0050_R0007", "es": "Esa arma se llamaba Número 6."}
 {"key": "story/event_captions#EID_3100_A0050_R0008", "es": "Pero no tardaron en perder el control sobre Número 6 y el experimento fue catalogado como un fracaso."}
 {"key": "story/event_captions#EID_3100_A0050_R0009", "es": "Tuvieron que crear un arma capaz de convertir en piedra a Número 6 para dejarlo encerrado."}
+{"key": "story/event_captions#EID_3100_A0050_R0010", "es": "Eso era Número 7... Soy yo. Yo era un arma."}
 {"key": "story/event_captions#EID_3100_A0050_R0011", "es": "Ya, pero para nosotros solo sigues siendo Emil."}
 {"key": "story/event_captions#EID_3100_A0050_R0012", "es": "Gracias."}
 {"key": "story/event_captions#EID_3100_A0058_R0000", "es": "Esta es Número 6."}
@@ -686,6 +690,7 @@
 {"key": "story/event_captions#EID_6000_A0120_R0016", "es": "¡Popola, espera! No tiene por qué..."}
 {"key": "story/event_captions#EID_6000_A0120_R0017", "es": "¡Aquí no va a parar nadie! ¡Es muy tarde para parar!"}
 {"key": "story/event_captions#EID_6000_A0120_R0018", "es": "¡Aquí no va a parar... nadieeeee!"}
+{"key": "story/event_captions#EID_6000_A0125_R0000", "es": "Has arrebatado la vida a nuestra familia..."}
 {"key": "story/event_captions#EID_6000_A0125_R0001", "es": "(Vaya... No te mueres así como así, ¿verdad?)."}
 {"key": "story/event_captions#EID_6000_A0125_R0002", "es": "¡Demonio! ¡Has robado el futuro de nuestros niños!"}
 {"key": "story/event_captions#EID_6000_A0125_R0003", "es": "(Deja de hablar... y ven aquí)."}

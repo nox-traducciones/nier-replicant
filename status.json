@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-02",
- "status": "translation",
- "stage": "Traducción (Historia)",
+ "status": "beta",
+ "stage": "Prueba en el juego",
  "version": null,
  "lines": 14615,
- "done": 13691,
+ "done": 14615,
  "sections": [
   {
    "name": "Interfaz",
@@ -27,7 +27,7 @@
   {
    "name": "Historia",
    "lines": 11428,
-   "done": 10504,
+   "done": 11428,
    "common": true
   },
   {
@@ -77,8 +77,8 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "in_progress",
-   "note": "93,7 %"
+   "state": "done",
+   "note": "100,0 %"
   },
   {
    "n": 7,

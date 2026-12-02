@@ -121,6 +121,7 @@
 {"key": "story/talk_d#R0120", "es": "\"Yo te imploro\"."}
 {"key": "story/talk_d#R0121", "es": "<FONT=ITALIC>Eso es.</FONT>"}
 {"key": "story/talk_d#R0122", "es": "\"¿De qué color es la envidia perdida?\""}
+{"key": "story/talk_d#R0123", "es": "<LIST=1035>Marrón</LIST>\n<LIST=1036>Verde oscuro</LIST>\n<LIST=1037>Azul ultramar</LIST>"}
 {"key": "story/talk_d#R0127", "es": "Weiss: ¡Ha hablado! ¡Esta Sombra es inteligente! ¡Y tiene sentimientos!"}
 {"key": "story/talk_d#R0128", "es": "<NIER>: ¿Y qué más da?"}
 {"key": "story/talk_d#R0129", "es": "<NIER> desdeñó el comentario de Weiss mientras su espada cortaba el brazo derecho de la Sombra."}
@@ -134,6 +135,7 @@
 {"key": "story/talk_d#R0137", "es": "El estómago del árbol empezó a palpitar de dolor, una nueva y desagradable sensación. "}
 {"key": "story/talk_d#R0138", "es": "Pero el momento no había llegado aún."}
 {"key": "story/talk_d#R0139", "es": "\"Yo te imploro: ¿cuántos perdieron la vida ante la guerrera que se enfrentó a las bestias de ojos rojos?\""}
+{"key": "story/talk_d#R0140", "es": "<LIST=1042>Su hija y 23 compañeros</LIST>\n<LIST=1043>Su hija y 33 compañeros</LIST>\n<LIST=1044>Su hija y 63 compañeros</LIST>"}
 {"key": "story/talk_d#R0144", "es": "<NIER>: Bueno, ya está bien de acertijos. Voy a acabar con esta Sombra de una vez por todas."}
 {"key": "story/talk_d#R0145", "es": "Un objeto redondo y brillante cayó del estómago rajado y se estrelló contra el suelo."}
 {"key": "story/talk_d#R0146", "es": "\"¡La llave!\", gritó el libro. \"¡Protege la llave!\"."}
@@ -141,6 +143,7 @@
 {"key": "story/talk_d#R0148", "es": "El tiempo comenzó a dilatarse a su alrededor, estirándose y frenándose. El tiempo es esencial. La siguiente palabra ha de ser oída."}
 {"key": "story/talk_d#R0149", "es": "Las palabras explotaron. Parecía difí <WAIT=0.1>cil discernir su  s<WAIT=0.1>ignificado. La f <WAIT=0.15>uente de <WAIT=0.05>recu <WAIT=0.2>erdos comenzó <WAIT=0.05>a agri <WAIT=0.1>etarse mientras  una infinita neg <WAIT=0.15>rura se abría <WAIT=0.05>paso por  la pared. <WAIT=0.5>Wei <WAIT=0.1>ss: \"¡Est <WAIT=0.2>e mundo se vi  <WAIT=0.2>ene abajo!\" <WAIT=0.5><NIER>: \"¿Cómo puede  <WAIT=0.2>un mun  <WAIT=0.1>do de  le     <WAIT=0.35>t    <WAIT=0.25>ras"}
 {"key": "story/talk_d#R0150", "es": "\"Yo te imploro...    <STOP>lo más <WAIT=0.2>importante     <STOP>mu <WAIT=0.2>ndo\""}
+{"key": "story/talk_d#R0151", "es": "<LIST=1048>  Y o n a h</LIST>\n<LIST=1048>Y   o   n   a   h</LIST>\n<LIST=1048>     Y o n a h</LIST>"}
 {"key": "story/talk_d#R0152", "es": "... ... "}
 {"key": "story/talk_d#R0153", "es": "... ... ... ... "}
 {"key": "story/talk_d#R0154", "es": "... ... ... ... ... ... ... ... "}
@@ -150,24 +153,108 @@
 {"key": "story/talk_d#R0158", "es": "A medida que las letras se borraban lentamente, <NIER> volvió al mundo real."}
 {"key": "story/talk_d#R0159", "es": "Y el árbol quedó satisfecho."}
 {"key": "story/talk_d#R0160", "es": "Por todo ello, ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0161", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0162", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0163", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0164", "es": "Así pues, ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0165", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0166", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0167", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0168", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0169", "es": "como excusa para ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0170", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0171", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0172", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0173", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0174", "es": "De hecho, ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... <STOP>\n... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0175", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0176", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0177", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0178", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0179", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0180", "es": "Además, ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0181", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0182", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0183", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0184", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0185", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0186", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0187", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... y así acabó aquello."}
 {"key": "story/talk_d#R0188", "es": "Weiss: Una historia fascinante."}
 {"key": "story/talk_d#R0189", "es": "<NIER>: ¿Lo dices en serio?"}
 {"key": "story/talk_d#R0190", "es": "Weiss: Claro que no."}
 {"key": "story/talk_d#R0191", "es": "Fue ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0192", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0193", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0194", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0195", "es": "Sin embargo, ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0196", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0197", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0198", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0199", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0200", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0201", "es": "Mientras tanto, mi esposa ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0202", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0203", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0204", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0205", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0206", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0207", "es": "Y el cadáver desmembrado presentaba ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... "}
+{"key": "story/talk_d#R0208", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0209", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0210", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0211", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0212", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0213", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0214", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0215", "es": "El verdadero culpable fue ... ... ... ... ... ... ... ... ... ...<STOP>\n... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0216", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0217", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0218", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0219", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0220", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0221", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0222", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0223", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0224", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0225", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0226", "es": "¡.....................! ¡¿Te lo puedes creer?!"}
 {"key": "story/talk_d#R0227", "es": "<NIER>: Menuda historia. ¿Cómo terminará?"}
 {"key": "story/talk_d#R0228", "es": "Weiss: ¡Me quedo de piedra! Aunque se nos ha ocultado gran parte de la historia, veo que le pillas el hilo."}
 {"key": "story/talk_d#R0229", "es": "<NIER>: Sí, pero sigo sin saber cómo acabará."}
 {"key": "story/talk_d#R0230", "es": "Aquel mismo día, ... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0231", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0232", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0233", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0234", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0235", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0236", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0237", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0238", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0239", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0240", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0241", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0242", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0243", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0244", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0245", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0246", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0247", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0248", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0249", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0250", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0251", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0252", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0253", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0254", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0255", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0256", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0257", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0258", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0259", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0260", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0261", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
+{"key": "story/talk_d#R0262", "es": "... ... ... ... ... ... ... ... ... ... ... ... ... ..."}
 {"key": "story/talk_d#R0263", "es": "... ... ... ... ... ... ... ... ... ... ... para siempre."}
 {"key": "story/talk_d#R0264", "es": "<NIER>: ... ..."}
 {"key": "story/talk_d#R0265", "es": "Weiss: ... ... "}
@@ -241,6 +328,7 @@
 {"key": "story/talk_d#R0335", "es": "No me hace falta. ¡Pero qué buenas estaban las bayas, por favor!"}
 {"key": "story/talk_d#R0336", "es": "Lo más sorprendente es que tu estómago es incluso peor que tu gusto al vestir..."}
 {"key": "story/talk_d#R0337", "es": "Si tuvieras genitales, te los cortaba ahora mismo."}
+{"key": "story/talk_d#R0338", "es": "<LIST=1087>Léeme el futuro.</LIST>\n<LIST=1069>Espera un momento.</LIST>"}
 {"key": "story/talk_d#R0340", "es": "Últimamente no he tenido ningún sueño."}
 {"key": "story/talk_d#R0341", "es": "¿Conoces el Árbol Divino? Es un árbol enorme que tenemos en la aldea."}
 {"key": "story/talk_d#R0342", "es": "¿Cómo te va? ¿A mí? A mí me va de maravilla."}
