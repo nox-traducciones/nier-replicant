@@ -19,7 +19,6 @@ Por defecto, la copia original nunca se modifica: se crea al lado una copia
 traducida («NOMBRE (Español).iso», «NOMBRE (Español)» o «STABLE (Español).SDAT»).
 """
 import argparse
-import json
 import os
 import shutil
 import sys
@@ -52,7 +51,6 @@ from cpk import patch_cpk_in_iso, patch_cpk_in_sdat  # noqa: E402
 from iso import find_sdat_in_iso  # noqa: E402
 
 TRANSLATION_DIR = BASE_DIR / "translation"
-CONFIG = (Path(sys.executable).parent if FROZEN else Path(__file__).resolve().parent) / "install.json"
 SDAT_REL_FROM_ROOT = Path("PS3_GAME") / "USRDIR" / "MEDIA" / "STABLE.SDAT"
 SDAT_REL_FROM_PS3_GAME = Path("USRDIR") / "MEDIA" / "STABLE.SDAT"
 
@@ -255,38 +253,18 @@ def patch_game(
     return result_path
 
 
-def load_config() -> dict:
-    try:
-        return json.loads(CONFIG.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
-
-
-def save_config(cfg: dict) -> None:
-    try:
-        CONFIG.write_text(json.dumps(cfg, ensure_ascii=False, indent=1), encoding="utf-8")
-    except OSError:
-        pass
-
-
-def ask_path(question: str, previous: str | None = None) -> str | None:
-    extra = f" [Enter: {previous}]" if previous else ""
-    r = input(f"{question}{extra}\n> ").strip().strip('"').strip("'")
-    return r or previous
+def ask_path(question: str) -> str:
+    return input(f"{question}\n> ").strip().strip('"').strip("'")
 
 
 def menu(in_place: bool = False, western_font: bool = False) -> None:
     print("Traducción al español de NieR Replicant (PS3, BLJM60223)\n")
     print("Crea una copia traducida de tu juego al lado de la original (la original no se toca).\n")
-    cfg = load_config()
     rom = ask_path(
-        "Arrastra aquí tu .iso descifrado, la carpeta del juego (PS3_GAME) o STABLE.SDAT y presiona Enter:",
-        cfg.get("rom"),
+        "Arrastra aquí tu .iso descifrado, la carpeta del juego (PS3_GAME) o STABLE.SDAT y presiona Enter:"
     )
     if not rom:
         raise Error("falta la ruta del juego")
-    cfg["rom"] = rom
-    save_config(cfg)
     patch_game(rom, in_place=in_place, western_font=western_font)
 
 
