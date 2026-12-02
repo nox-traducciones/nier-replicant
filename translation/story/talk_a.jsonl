@@ -2501,56 +2501,165 @@
 {"key": "story/talk_a#R2645", "es": "[En desarrollo] Escena M\nAquí va una escena de cámara para mostrar Ciudad Costera."}
 {"key": "story/talk_a#R2646", "es": "Ya le he entregado la carta; mejor voy a avisar al cartero."}
 {"key": "story/talk_a#R2647", "es": "Primero tengo que informar."}
+{"key": "story/talk_a#R2648", "es": "¡Ah, es una carta del cartero!"}
+{"key": "story/talk_a#R2649", "es": "¡No la leas!\nSeguro que es otro encargo absurdo."}
+{"key": "story/talk_a#R2650", "es": "A mis amables benefactores:\nHa llegado otra carta dirigida a la anciana del faro."}
+{"key": "story/talk_a#R2651", "es": "La recuperación de mi pierna avanza despacio.\nDisculpen las molestias, pero ¿podrían entregar esta carta también?"}
+{"key": "story/talk_a#R2652", "es": "Le ha cogido el gusto... ¡Menudo caradura!"}
+{"key": "story/talk_a#R2653", "es": "Está herido, no tiene más remedio."}
+{"key": "story/talk_a#R2654", "es": "Ah, ¿sois vosotros?\n¿Traéis una carta por casualidad?"}
+{"key": "story/talk_a#R2655", "es": "¡Sí, te la hemos traído!"}
+{"key": "story/talk_a#R2656", "es": "Deberías dar las gracias."}
 {"key": "story/talk_a#R2657", "es": "Bueno, ya que estás aquí, creo que debería darte alguna cosita."}
 {"key": "story/talk_a#R2658", "es": "Ya le he entregado la carta; mejor voy a avisar al cartero."}
 {"key": "story/talk_a#R2659", "es": "Primero tengo que informar."}
 {"key": "story/talk_a#R2660", "es": "Ya le he entregado la carta; mejor voy a avisar al cartero."}
+{"key": "story/talk_a#R2661", "es": "Vaya, vaya.\nParece que ese mozalbete sí conoce el significado de la cortesía."}
+{"key": "story/talk_a#R2662", "es": "Vaya.\n¿Así que te importa la recompensa, Weiss?"}
+{"key": "story/talk_a#R2663", "es": "¡N-No!\n¡Yo no soy ningún interesado!"}
+{"key": "story/talk_a#R2664", "es": "Estoy en la taberna.\n\nEl cartero."}
 {"key": "story/talk_a#R2665", "es": "Buenas."}
 {"key": "story/talk_a#R2666", "es": "Buenas."}
+{"key": "story/talk_a#R2667", "es": "Yendo al grano, sobre la carta..."}
+{"key": "story/talk_a#R2668", "es": "¿La recompensa?\nNo hace falta que os apresuréis, ya la tengo preparada."}
+{"key": "story/talk_a#R2669", "es": "Además, como me habéis ayudado con el reparto,\nos concedo el derecho a usar el buzón."}
+{"key": "story/talk_a#R2670", "es": "El buzón ya lo puedo usar ahora, ¿no?..."}
+{"key": "story/talk_a#R2671", "es": "No, no es eso. Te dejo los detalles por escrito en este papel,\npero es una forma práctica de ir a muchos sitios."}
+{"key": "story/talk_a#R2672", "es": "Usadlo cuando queráis."}
 {"key": "story/talk_a#R2673", "es": "¡Eh! ¡¿Qué estáis haciendo aquí?!"}
+{"key": "story/talk_a#R2674", "es": "El cartero no está por aquí."}
+{"key": "story/talk_a#R2675", "es": "<LIST=EID_1350_a0034_060_Select>Contar al cartero que la anciana tiene la necrosis rúnica.</LIST>\n<LIST=EID_1350_a0034_070_Select>Cumplir la promesa hecha a la anciana y guardar silencio.</LIST>"}
 {"key": "story/talk_a#R2676", "es": "¿Vais a seguir engañándola?"}
 {"key": "story/talk_a#R2677", "es": "Sí. La verdad solo puede causarle dolor."}
 {"key": "story/talk_a#R2678", "es": "¿Estás <FONT=ITALIC>seguro</FONT> de que es lo mejor para ella?"}
 {"key": "story/talk_a#R2679", "es": "Es una verdad dolorosa, ¿no os parece?"}
 {"key": "story/talk_a#R2680", "es": "¿Y qué pasa con su última voluntad?"}
 {"key": "story/talk_a#R2681", "es": "¡No lo sé! ¡¿Cómo voy a saberlo?! Solo soy un simple cartero."}
+{"key": "story/talk_a#R2682", "es": "¿Seguro que quieres hacer eso?"}
+{"key": "story/talk_a#R2683", "es": "<LIST=EID_1350_a0038g_050_Select>Sí</LIST>\n<LIST=EID_1350_a0038g_020_Select>No</LIST>"}
+{"key": "story/talk_a#R2684", "es": "¿Seguro que quieres hacer eso?"}
+{"key": "story/talk_a#R2685", "es": "<LIST=EID_1350_a0038g_060_Select>Sí</LIST>\n<LIST=EID_1350_a0038g_020_Select>No</LIST>"}
 {"key": "story/talk_a#R2688", "es": "Buf, menudo berenjenal. ¿Y ahora qué hacemos, Weiss? ¡¿Y ahora qué hacemos?!"}
 {"key": "story/talk_a#R2689", "es": "¡Calma, muchacho! ¡No hace falta desesperarse por un problema ajeno!"}
 {"key": "story/talk_a#R2690", "es": "Resulta difícil creer que toda la ciudad la tuviera engañada..."}
 {"key": "story/talk_a#R2691", "es": "Debían tener buena intención o no habrían podido hacerlo durante tantos años."}
 {"key": "story/talk_a#R2692", "es": "Y, al endosarle el faro, no podía enterarse de la noticia del fallecimiento. "}
 {"key": "story/talk_a#R2693", "es": "Tal vez eso era lo que había que hacer, ¿no?"}
+{"key": "story/talk_a#R2694", "es": "<LIST=EID_1350_a0050_030_Select>Le he contado la verdad a la anciana.</LIST>\n<LIST=EID_1350_a0050_030_Select>No le he contado la verdad a la anciana.</LIST>"}
 {"key": "story/talk_a#R2695", "es": "¿Hicimos lo correcto?"}
 {"key": "story/talk_a#R2696", "es": "¿Era feliz?"}
 {"key": "story/talk_a#R2697", "es": "No lo sé."}
 {"key": "story/talk_a#R2699", "es": "Los humanos y los tomos mágicos son criaturas más inciertas de lo que creemos."}
 {"key": "story/talk_a#R2700", "es": "Sí, supongo."}
+{"key": "story/talk_a#R2701", "es": "[En desarrollo] Escena B\nAquí irá la escena en la que llevan a Kainé a la ciudad para que la acepten."}
+{"key": "story/talk_a#R2702", "es": "[En desarrollo] Escena M\nAquí irá una escena de cámara para mostrar Fachada.\nEsta es una escena provisional.<WAIT=8>"}
+{"key": "story/talk_a#R2703", "es": "[En desarrollo] Juego\nAquí irá un minijuego de recoger la fruta que se le cae a Fyra."}
+{"key": "story/talk_a#R2704", "es": "[En desarrollo] Juego\nAquí irá un minijuego para intentar comunicarse con Fyra."}
+{"key": "story/talk_a#R2705", "es": "[En desarrollo] Juego\nAquí irá una misión en la que Fyra te guía para conocer el funcionamiento de Fachada."}
+{"key": "story/talk_a#R2706", "es": "Aquí va la explicación de la mansión del rey."}
 {"key": "story/talk_a#R2707", "es": "(¡Madre mía!)."}
+{"key": "story/talk_a#R2708", "es": "[En desarrollo] Juego\nAquí irán varios minijuegos."}
+{"key": "story/talk_a#R2709", "es": "El filtro de agua ya está listo.\nOs espero en Fachada.\n\nEl tendero enmascarado."}
+{"key": "story/talk_a#R2710", "es": "[En desarrollo] Escena M\nAquí irá una escena de cámara para explicar el Templo Árido."}
+{"key": "story/talk_a#R2711", "es": "[En desarrollo] Juego\nAquí irá una escena en la que \"Grimoire Weiss\" se queja en la gran galería (el lugar donde cae la arena)."}
+{"key": "story/talk_a#R2712", "es": "[En desarrollo] Escena B\nAquí irá la escena del primer encuentro con el rey de Fachada y el secuestro del niño."}
+{"key": "story/talk_a#R2713", "es": "[En desarrollo] Juego\nAquí irá un minijuego para superar las reglas."}
+{"key": "story/talk_a#R2714", "es": "[En desarrollo] Escena B\nAquí irá una escena en la que Kainé pierde los estribos y es secuestrada."}
+{"key": "story/talk_a#R2715", "es": "[En desarrollo] Escena A\nAquí irá la escena de aparición de Shahriyar."}
+{"key": "story/talk_a#R2716", "es": "[En desarrollo] Juego\nAquí irá el combate contra Shahriyar."}
+{"key": "story/talk_a#R2717", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que irrumpe Kainé."}
+{"key": "story/talk_a#R2718", "es": "¡Esa criatura insolente está en su interior!"}
+{"key": "story/talk_a#R2719", "es": "[En desarrollo] Juego\nAquí irá la continuación del combate contra Shahriyar."}
+{"key": "story/talk_a#R2720", "es": "[En desarrollo] Escena A\nAquí irá la escena de derrota de Shahriyar."}
+{"key": "story/talk_a#R2721", "es": "[En desarrollo] Escena M\nAquí irá una escena que muestra la aldea de Nier."}
+{"key": "story/talk_a#R2722", "es": "[En desarrollo] Escena B\nAquí irá una escena en la que Nier calma a Yonah, preocupada por su enfermedad.\nDespués, va a la biblioteca para que Popola le dé medicinas."}
+{"key": "story/talk_a#R2723", "es": "[En desarrollo] Escena A\nAquí irá una escena en la que las Sombras atraviesan la puerta este e invaden la aldea.\nAl entrar en la aldea, está plagada de Sombras."}
+{"key": "story/talk_a#R2724", "es": "[En desarrollo] Escena A\nAquí irá la escena de aparición de Jack.\nLos aldeanos vuelven a sujetar la puerta del fortín, pero Jack la destruye."}
+{"key": "story/talk_a#R2725", "es": "[En desarrollo] Juego\nAquí irá el combate contra Jack.\nAtacas su mano al aterrizar para activar el CA."}
+{"key": "story/talk_a#R2726", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que le cortan el brazo a Jack y se desplaza.\nSe traslada a la entrada de la aldea."}
+{"key": "story/talk_a#R2727", "es": "[En desarrollo] Juego\nAquí irá el combate contra Jack.\nJack se mueve a la posición B → CA → Jack va a la posición C."}
+{"key": "story/talk_a#R2728", "es": "[En desarrollo] Juego\nAquí irá el combate contra Jack.\nEs la batalla contra Jack en la posición C, cerca de la fuente."}
+{"key": "story/talk_a#R2729", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que Kainé irrumpe contra Jack.\nJack se mueve frente a la biblioteca."}
+{"key": "story/talk_a#R2730", "es": "[En desarrollo] Escena A\nAquí irá la escena 1 del ataque final contra Jack."}
+{"key": "story/talk_a#R2731", "es": "[En desarrollo] Juego\nAquí irá la parte jugable del ataque final contra Jack.\nEl CA se activa enseguida.\nSi fallas, repites desde la escena anterior.\nSi fallas varias veces, salta la escena de fallo."}
+{"key": "story/talk_a#R2732", "es": "[En desarrollo] Escena A\nAquí irá la escena de muerte de Jack."}
+{"key": "story/talk_a#R2733", "es": "[En desarrollo] Juego\nAquí irá un combate contra Sombras menores dentro de la biblioteca.\nAl eliminarlas a todas, Emil se acerca a la puerta y salta una escena."}
+{"key": "story/talk_a#R2734", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que Jack (cabeza) irrumpe en la biblioteca.\nSe combate contra Jack (cabeza) dentro de la biblioteca."}
+{"key": "story/talk_a#R2735", "es": "[En desarrollo] Juego\nAquí irá el combate contra Jack (cabeza) en la biblioteca.\nAl acercarse al sótano se activa el CA."}
+{"key": "story/talk_a#R2736", "es": "[En desarrollo] Escena A\nAquí irá la escena del sellado de Jack y la aparición del Señor de las sombras."}
+{"key": "story/talk_a#R2737", "es": "[En desarrollo] Escena A\nAquí irá la escena de conversación con \"Grimoire Noir\"."}
+{"key": "story/talk_a#R2738", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que Kainé llama de vuelta a Weiss cuando está a punto de ser absorbido por \"Grimoire Noir\"."}
+{"key": "story/talk_a#R2739", "es": "[En desarrollo] Escena A\nAquí irá de nuevo una escena de conversación con \"Grimoire Noir\"."}
+{"key": "story/talk_a#R2740", "es": "[En desarrollo] Escena ?\nAquí irá la escena en la que Emil llama de vuelta a Weiss cuando está a punto de ser absorbido por \"Grimoire Noir\"."}
+{"key": "story/talk_a#R2741", "es": "[En desarrollo] Escena A\nAquí irá la escena de conversación con \"Grimoire Noir\"."}
+{"key": "story/talk_a#R2742", "es": "[En desarrollo] Escena ?\nAquí irá la escena en la que Nier llama de vuelta a Weiss cuando está a punto de ser absorbido por \"Grimoire Noir\"."}
+{"key": "story/talk_a#R2743", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que una luz se extiende desde \"Grimoire Weiss\"."}
+{"key": "story/talk_a#R2744", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que todos se enfrentan a Grimoire Noir."}
+{"key": "story/talk_a#R2745", "es": "[En desarrollo] Juego\nAquí irá el combate contra Grimoire Noir."}
+{"key": "story/talk_a#R2746", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que Nier queda moribundo y el Señor de las sombras huye."}
+{"key": "story/talk_a#R2747", "es": "[En desarrollo] Escena A\nAquí irá la escena en la que Kainé suplica que la petrifiquen."}
+{"key": "story/talk_a#R2748", "es": "[En desarrollo] Cinemática\nAquí irá la escena desde la petrificación de Kainé hasta los créditos finales."}
+{"key": "story/talk_a#R2749", "es": "Primero me gustaría que recogieras unos documentos.\nLos tienen los guardas de las puertas norte, este y sur."}
+{"key": "story/talk_a#R2750", "es": "Con los guardas, ¿no?\n¡Voy a por ellos!"}
+{"key": "story/talk_a#R2751", "es": "Gracias, me haces un gran favor."}
+{"key": "story/talk_a#R2752", "es": "Tienen que entregar un informe mensual con lo que ocurre\nfuera de la aldea."}
+{"key": "story/talk_a#R2753", "es": "Recoge los documentos de las puertas norte, este y sur, por favor."}
+{"key": "story/talk_a#R2754", "es": "Vengo a recoger los informes de parte de Popola..."}
+{"key": "story/talk_a#R2755", "es": "Ah, ¿eres tú?\nEl informe mensual ya está listo."}
+{"key": "story/talk_a#R2756", "es": "¿Qué tal van las cosas por las llanuras?"}
+{"key": "story/talk_a#R2757", "es": "No han aparecido Sombras, pero como el puente está roto,\ncasi no pasan comerciantes. Qué aburrimiento."}
 {"key": "story/talk_a#R2758", "es": "¡Vaya, gracias! ¡Estupendo!"}
+{"key": "story/talk_a#R2759", "es": "Vengo a recoger los informes de parte de Popola..."}
+{"key": "story/talk_a#R2760", "es": "Ah, vienes a recoger los informes.\n¿Cuál necesitas?"}
+{"key": "story/talk_a#R2761", "es": "El informe sobre la flora de las llanuras."}
+{"key": "story/talk_a#R2762", "es": "Creo que... es este.\nBueno, te dejo el resto a ti."}
+{"key": "story/talk_a#R2763", "es": "Dale recuerdos a Popola."}
+{"key": "story/talk_a#R2764", "es": "Vengo a recoger los informes de parte de Popola..."}
+{"key": "story/talk_a#R2765", "es": "¿Vienes a recoger los informes?\n¿Cuál dijo que necesitaba?"}
+{"key": "story/talk_a#R2766", "es": "El informe sobre los minerales de las llanuras."}
+{"key": "story/talk_a#R2767", "es": "Aquí tienes.\nDale recuerdos a Popola de mi parte."}
+{"key": "story/talk_a#R2768", "es": "Dale recuerdos a Popola de mi parte."}
+{"key": "story/talk_a#R2769", "es": "A ver... Sí, están todos los documentos.\nBuen trabajo. Toma, esto es por las molestias."}
 {"key": "story/talk_a#R2770", "es": "¿Mmm? ¿La Sombra llevaba una flor?"}
 {"key": "story/talk_a#R2771", "es": "Es una fresia... La misma flor que fuimos a entregarle a la mujer."}
 {"key": "story/talk_a#R2772", "es": "Oh, oh. Puede que una Sombra haya atacado a su novia..."}
+{"key": "story/talk_a#R2773", "es": "¡Está buenísimo!\n¡Ojalá pudiera dárselo a probar a Yonah!"}
+{"key": "story/talk_a#R2774", "es": "Mmm..."}
 {"key": "story/talk_a#R2775", "es": "¿Ay, madre?"}
+{"key": "story/talk_a#R2776", "es": "Nada, es que pones una cara de satisfacción al comerlo...\nResulta un tanto triste no poder probar bocado."}
+{"key": "story/talk_a#R2777", "es": "(Disculpe, tengo un encargo urgente para usted)."}
 {"key": "story/talk_a#R2778", "es": "¿Algún problema?"}
+{"key": "story/talk_a#R2779", "es": "(Nos han informado de que unos bandidos pretenden entrar en el Templo Árido,\npero nuestras reglas nos prohíben acceder al interior)."}
+{"key": "story/talk_a#R2780", "es": "(Por eso queremos pedirle que acabe con esos bandidos)."}
 {"key": "story/talk_a#R2782", "es": "(Mucho cuidado. Ya tenemos bastante con que hayan profanado nuestro lugar más sagrado, pero como encima toquen el sello...)."}
 {"key": "story/talk_a#R2783", "es": "Disculpa, ¿el sello?"}
 {"key": "story/talk_a#R2785", "es": "(Como se topen con ella mientras buscan tesoros...)."}
+{"key": "story/talk_a#R2787", "es": "Habrá que atraparlos antes de que pase eso.\n¡Vamos ahora mismo!"}
 {"key": "story/talk_a#R2788", "es": "(Por favor, ¡acabe con esos bandidos en nuestro nombre!)."}
+{"key": "story/talk_a#R2789", "es": "¿Mmm? ¿Hay alguien delante del templo?"}
+{"key": "story/talk_a#R2790", "es": "Me duele todo el cuerpo, no me puedo ni mover..."}
+{"key": "story/talk_a#R2791", "es": "Te lo has buscado.\nNo te muevas de ahí hasta que volvamos."}
+{"key": "story/talk_a#R2792", "es": "Con razón estaba sellada; ha sido una enemiga temible."}
 {"key": "story/talk_a#R2793", "es": "¡Pero no hay quien pueda con nosotros dos!"}
 {"key": "story/talk_a#R2794", "es": "Ya te digo. Ahora, llevémonos al bandido superviviente a Fachada."}
 {"key": "story/talk_a#R2795", "es": "Ya me estoy yo quitando de en med..."}
 {"key": "story/talk_a#R2796", "es": "¡Ja! ¡Me temo que te ha salido el tiro por la culata!"}
 {"key": "story/talk_a#R2797", "es": "¡Ayyy!"}
+{"key": "story/talk_a#R2798", "es": "Déjalo estar, con tu nivel no tienes nada que hacer contra mí."}
 {"key": "story/talk_a#R2799", "es": "¡Cierra el pico!"}
 {"key": "story/talk_a#R2800", "es": "¡Deja que te atrape! ¡Esta me la vas a pagar!"}
+{"key": "story/talk_a#R2801", "es": "He oído que habéis metido en el calabozo al ladrón que se coló en el templo."}
+{"key": "story/talk_a#R2802", "es": "Aunque el sello acabó rompiéndose, ya me he encargado de las Sombras que salieron."}
 {"key": "story/talk_a#R2803", "es": "(Gracias. Sabía que podía contar con vosotros)."}
 {"key": "story/talk_a#R2804", "es": "(El rey os hace llegar esta recompensa con sus felicitaciones)."}
+{"key": "story/talk_a#R2805", "es": "Buen trabajo.\n¿Alguna novedad por aquí?"}
 {"key": "story/talk_a#R2806", "es": "Esta vez voy a necesitar tres peces de arena. Son unos diablillos de lo más traicionero que viven en los mares de arena, cerca del embarcadero."}
 {"key": "story/talk_a#R2807", "es": "Aquí tiene el pescado."}
 {"key": "story/talk_a#R2809", "es": "Pues menos mal. No sé si podría soportar mucho más sus locas enseñanzas."}
 {"key": "story/talk_a#R2810", "es": "¿Esto te parece loco? ¡Bah! La juventud de ahora, con vuestros espadones, vuestros pantalones holgados y esos tonitos de superioridad que os gastáis. ¡No habéis visto la guerra! ¡No sabéis lo que es pasarlo mal!"}
 {"key": "story/talk_a#R2811", "es": "......"}
 {"key": "story/talk_a#R2812", "es": "Ay, madre."}
+{"key": "story/talk_a#R2813", "es": "... ¿Qué ha sido ese movimiento del anciano?"}
 {"key": "story/talk_a#R2814", "es": "Esa no ha sido una maniobra de pescador, sino una de asesino consumado. Este hombre me empieza a dar más miedo que cualquier Sombra."}
 {"key": "story/talk_a#R2815", "es": "¡Mucha suerte con los tres peces de arena!"}
 {"key": "story/talk_a#R2816", "es": "¡En esta ocasión necesito tres peces reales! ¡Venga, ¿a qué estás esperando?!"}
@@ -2583,6 +2692,7 @@
 {"key": "story/talk_a#R2846", "es": "Te vas a poner bien."}
 {"key": "story/talk_a#R2847", "es": "Tengo un barco mercante al que no le vendría mal alguna que otra reparación. ¿Me conseguirías algunos materiales?"}
 {"key": "story/talk_a#R2848", "es": "Necesito cinco troncos, veinte láminas dentadas de metal y diez tornillos de rosca. Te preguntaría si te interesa, pero ¡ya sé que sí! ¡Ja, ja!"}
+{"key": "story/talk_a#R2849", "es": "Me encargo yo."}
 {"key": "story/talk_a#R2850", "es": "Aquí tiene lo que me pidió."}
 {"key": "story/talk_a#R2851", "es": "¡Te lo agradezco mucho! ¡Ahora ya puedo ponerme manos a la obra!"}
 {"key": "story/talk_a#R2852", "es": "Aquí tienes algo de oro. Ya te llamaré cuando necesite a alguien que me barra el suelo o me friegue el baño. ¡Ja, ja, ja!"}
@@ -2623,6 +2733,7 @@
 {"key": "story/talk_a#R2888", "es": "(Enviaré las piezas terminadas directamente al lugar donde las necesitan. Dile a la clienta que sea paciente)."}
 {"key": "story/talk_a#R2890", "es": "(Me harán falta diez trozos de hierro y diez troncos)."}
 {"key": "story/talk_a#R2891", "es": "(Enviaré las piezas terminadas directamente al lugar donde las necesitan. Dile a la clienta que sea paciente)."}
+{"key": "story/talk_a#R2892", "es": "No quedaban piezas de repuesto para el molino de agua, así que las he encargado.\nDe hecho, tampoco había materiales y me ha tocado conseguirlos."}
 {"key": "story/talk_a#R2893", "es": "¡Eso es genial! Yo he encontrado ya a alguien que se encargue de la reparación, así que todo controlado."}
 {"key": "story/talk_a#R2894", "es": "Tengo una recompensa por tu duro trabajo. Acéptala, por favor."}
 {"key": "story/talk_a#R2895", "es": "La fuente de la aldea está empezando a fallar. A veces ni siquiera echa agua."}
@@ -2677,9 +2788,18 @@
 {"key": "story/talk_a#R2950", "es": "Es una máscara bastante específica."}
 {"key": "story/talk_a#R2951", "es": "(El rey la llevará cuando tenga que sopesar una nueva regla)."}
 {"key": "story/talk_a#R2952", "es": "(Voy a necesitar una aleación de titanio y un cristal)."}
+{"key": "story/talk_a#R2953", "es": "¡Si quieres aprender la siguiente técnica, tendrás que pescar más peces!"}
+{"key": "story/talk_a#R2954", "es": "¡¿Hay más?!\n¿No me las puedes enseñar todas desde el principio...?"}
+{"key": "story/talk_a#R2955", "es": "¡Faltaría más!\n¡Hay que entrenar paso a paso para perfeccionar la técnica!"}
+{"key": "story/talk_a#R2956", "es": "¡Esta vez el reto son diez carpas!\n¡Venga, sal a pescar enseguida!"}
 {"key": "story/talk_a#R2957", "es": "He conseguido los peces."}
+{"key": "story/talk_a#R2958", "es": "¡Oh, sin duda son carpas!\nNo se te da nada mal, muchacho."}
+{"key": "story/talk_a#R2959", "es": "¡Pues empecemos a practicar la técnica de inmediato!"}
 {"key": "story/talk_a#R2960", "es": "......"}
 {"key": "story/talk_a#R2961", "es": "Ay, madre."}
+{"key": "story/talk_a#R2962", "es": "¿Qué me dices? ¡¿A que has mejorado aún más con la caña?!"}
+{"key": "story/talk_a#R2963", "es": "Es verdad que ahora se pesca más fácil, pero...\n¡¿No podríamos acortar estas sesiones interminables?!"}
+{"key": "story/talk_a#R2964", "es": "¡Venga, ve a pescar diez carpas!"}
 {"key": "story/talk_a#R2965", "es": "¡S-socorro! ¡Socorroooo!"}
 {"key": "story/talk_a#R2966", "es": "Tú debes de ser uno de los bandidos. ¿Qué ha ocurrido?"}
 {"key": "story/talk_a#R2969", "es": "Parece que estamos ante una situación bastante peliaguda."}
@@ -2692,18 +2812,69 @@
 {"key": "story/talk_a#R2976", "es": "¡Que hayas sido capaz de mantener a raya a ese vándalo solo con palabras, es evidencia de tu vulgar vocabulario y de tu cruel carácter!"}
 {"key": "story/talk_a#R2977", "es": "Arráncate las páginas, folleto."}
 {"key": "story/talk_a#R2978", "es": "Si ya habéis terminado de ladraros, atemos a este tipo y regresemos de una vez."}
+{"key": "story/talk_a#R2979", "es": "[En desarrollo] Juego\nRecoger lo que hay en la habitación del fondo de la oficina de correos."}
+{"key": "story/talk_a#R2980", "es": "Ya le he entregado la carta a la anciana."}
+{"key": "story/talk_a#R2981", "es": "Gracias. Si no llega a recibir la carta, luego esa vieja\nme habría soltado una buena retahíla de quejas..."}
+{"key": "story/talk_a#R2982", "es": "Aunque quienes tuvimos que aguantar las quejas de esa vieja fuimos nosotros."}
+{"key": "story/talk_a#R2983", "es": "¡Yo me encargo de la carta para Nido del Águila!"}
 {"key": "story/talk_a#R2984", "es": "Ay, madre."}
 {"key": "story/talk_a#R2985", "es": "¡Gracias!"}
+{"key": "story/talk_a#R2986", "es": "Para llegar a Nido del Águila, ve hacia el oeste por las llanuras del norte, cruza el puente\ny sigue en dirección oeste."}
+{"key": "story/talk_a#R2987", "es": "Entrégale la carta a [Nombre del PNJ], que está allí.\nCuento contigo."}
+{"key": "story/talk_a#R2988", "es": "¡Yo me encargo de la carta para la chatarrería!"}
 {"key": "story/talk_a#R2989", "es": "Ay, madre."}
 {"key": "story/talk_a#R2990", "es": "¡Gracias!"}
+{"key": "story/talk_a#R2991", "es": "Para llegar a la chatarrería, ve hacia el norte por las llanuras del norte."}
+{"key": "story/talk_a#R2992", "es": "Entrégale la carta al hermano mayor que está allí.\nCuento contigo."}
+{"key": "story/talk_a#R2993", "es": "¿[Nombre del PNJ]? Traigo una carta desde Ciudad Costera."}
+{"key": "story/talk_a#R2994", "es": "¿Una carta?...\nGracias..."}
+{"key": "story/talk_a#R2995", "es": "Ah, sí, traigo una carta desde Ciudad Costera."}
+{"key": "story/talk_a#R2996", "es": "¿Una carta para mí?\nMuchas gracias por las molestias."}
+{"key": "story/talk_a#R2997", "es": "Ya le he entregado la carta a la anciana."}
+{"key": "story/talk_a#R2998", "es": "Encasquetándonos trabajo una y otra vez."}
+{"key": "story/talk_a#R2999", "es": "Lo siento, es que la herida no termina de curarse..."}
+{"key": "story/talk_a#R3000", "es": "No te preocupes.\nEspero que te recuperes pronto."}
+{"key": "story/talk_a#R3001", "es": "Hasta que te cures, yo te echaré una mano."}
 {"key": "story/talk_a#R3002", "es": "Ay, madre."}
+{"key": "story/talk_a#R3003", "es": "Gracias.\nSiento abusar de tu amabilidad, pero..."}
+{"key": "story/talk_a#R3004", "es": "Popola, traigo una carta para ti."}
+{"key": "story/talk_a#R3005", "es": "¿Una carta para mí?\nEsto es..."}
 {"key": "story/talk_a#R3006", "es": "¿Ay, madre?"}
+{"key": "story/talk_a#R3007", "es": "Ah, sí.\nPerdona, ¿podrías entregar otra carta?"}
+{"key": "story/talk_a#R3008", "es": "Ha llegado una carta para Nido del Águila y otra para la chatarrería,\npero ahora mismo solo hay una persona disponible para los envíos de larga distancia..."}
+{"key": "story/talk_a#R3009", "es": "¡Alto ahí, ni se te ocurra responder!\nYa van demasiadas..."}
+{"key": "story/talk_a#R3010", "es": "<LIST=2320>Entregar en Nido del Águila</LIST>\n<LIST=2321>Entregar en la chatarrería</LIST>"}
+{"key": "story/talk_a#R3011", "es": "Entrégale la carta a [Nombre del PNJ], que está allí.\nCuento contigo."}
+{"key": "story/talk_a#R3012", "es": "Entrégale la carta al hermano mayor que está allí.\nCuento contigo."}
+{"key": "story/talk_a#R3013", "es": "¿Podrías entregar esta carta en [Aldea de Nier]\na una mujer llamada Popola?"}
+{"key": "story/talk_a#R3014", "es": "¿Una carta para Popola?\n¡Voy a llevársela!"}
 {"key": "story/talk_a#R3015", "es": "¡Gracias!"}
+{"key": "story/talk_a#R3016", "es": "Ay, madre, eres demasiado buenazo."}
 {"key": "story/talk_a#R3017", "es": "¡Gracias!"}
+{"key": "story/talk_a#R3018", "es": "Administrar una aldea tan pequeña también tiene lo suyo..."}
 {"key": "story/talk_a#R3019", "es": "Con todos estos utensilios nuevos, me entran ganas de lanzarme a preparar mis recetas favoritas."}
+{"key": "story/talk_a#R3020", "es": "Buenas.\n¿Trabajando hoy también?"}
 {"key": "story/talk_a#R3021", "es": "Recuerda llevar todo lo necesario antes de salir de caza."}
+{"key": "story/talk_a#R3022", "es": "¡Eh! ¿Sales a trabajar fuera hoy?"}
+{"key": "story/talk_a#R3023", "es": "¡Bienvenido!\n¡Espero que hoy también te lleves un buen surtido!"}
+{"key": "story/talk_a#R3024", "es": "Hola.\nQué buen día hace hoy también, ¿verdad?"}
 {"key": "story/talk_a#R3025", "es": "Ah, ¿no has salido a cazar hoy?"}
+{"key": "story/talk_a#R3026", "es": "En el distrito comercial hay mucha gente, así que no vayas corriendo ni hagas daño a nadie."}
+{"key": "story/talk_a#R3027", "es": "Buenas, parece que te estás esforzando con el trabajo."}
+{"key": "story/talk_a#R3028", "es": "Hoy también tengo buen género.\n¿No te pasas a coger algo para la cena de esta noche?"}
+{"key": "story/talk_a#R3029", "es": "Jo, jo, jo.\nLos jóvenes siempre con tanta energía."}
+{"key": "story/talk_a#R3030", "es": "Hola.\n¿Qué tal está Yonah?"}
+{"key": "story/talk_a#R3031", "es": "Buenas, últimamente vienes todos los días a la biblioteca."}
+{"key": "story/talk_a#R3032", "es": "Si vas a salir, ten cuidado.\nÚltimamente hasta los animales están muy agresivos."}
+{"key": "story/talk_a#R3033", "es": "¿Vas a salir?\nLos animales de ahí fuera son tan peligrosos como las Sombras, ¿sabes? Mucho ojo."}
+{"key": "story/talk_a#R3034", "es": "¿No te parece un desperdicio dejar esta plaza tal como está?"}
+{"key": "story/talk_a#R3035", "es": "(Prohibido el paso a partir de aquí)."}
+{"key": "story/talk_a#R3036", "es": "(Está prohibido pasar de aquí)."}
 {"key": "story/talk_a#R3037", "es": "Algunos dicen que el puente de metal en medio del agua solía llevar enormes cajas metálicas cargadas de gente y mercancías. Paparruchas, en mi opinión."}
+{"key": "story/talk_a#R3038", "es": "¿Quieres saber algo sobre esta ciudad?"}
+{"key": "story/talk_a#R3039", "es": "¡Chist, señor, por aquí no se puede pasar!"}
+{"key": "story/talk_a#R3040", "es": "¡Eh, tú!\n¿Te vienes a tomar una copa a la taberna?"}
+{"key": "story/talk_a#R3041", "es": "Este barco está en revisión ahora, así que no se puede usar."}
 {"key": "story/talk_a#R3042", "es": "Aquí vive mucha gente maleducada y con temperamento. Supongo que, cuando se tiene la barriga llena y hace bueno, siempre hay tiempo para enfadarse por tonterías."}
 {"key": "story/talk_a#R3043", "es": "¿Ya no están?"}
 {"key": "story/talk_a#R3044", "es": "Eh, ¿estás bien?"}
@@ -2723,20 +2894,34 @@
 {"key": "story/talk_a#R3058", "es": "Vale. Para mí la parte más pequeña."}
 {"key": "story/talk_a#R3059", "es": "No. Vamos, tienes que mantener las fuer..."}
 {"key": "story/talk_a#R3060", "es": "Debería ir a la biblioteca para ver qué está haciendo Popola."}
+{"key": "story/talk_a#R3061", "es": "Vuelve a casa dentro de un rato, ¿vale?"}
 {"key": "story/talk_a#R3062", "es": "¡Sí!"}
+{"key": "story/talk_a#R3063", "es": "¿Hoy también se queda Yonah sola en casa?"}
 {"key": "story/talk_a#R3064", "es": "Ya."}
+{"key": "story/talk_a#R3065", "es": "Qué niña tan buena.\nA ver, luego me paso a echarle un vistazo."}
+{"key": "story/talk_a#R3066", "es": "¡Gracias! Te lo agradezco."}
 {"key": "story/talk_a#R3067", "es": "Date prisa, quizá te dé tiempo a alcanzarla antes de que se marche."}
+{"key": "story/talk_a#R3068", "es": "Esto... son huellas de algo que ha pasado por aquí..."}
+{"key": "story/talk_a#R3069", "es": "¿Habrá pasado Yonah por este hueco?..."}
 {"key": "story/talk_a#R3070", "es": "Quizá haya encontrado otra forma de entrar."}
 {"key": "story/talk_a#R3071", "es": "¿Hay... algo ahí?"}
 {"key": "story/talk_a#R3072", "es": "¡Ya voy, Yonah!"}
 {"key": "story/talk_a#R3073", "es": "Antes tengo que ayudar a Yonah."}
+{"key": "story/talk_a#R3074", "es": "Uf, ¿qué pasa?... ¡No puedo avanzar!"}
 {"key": "story/talk_a#R3075", "es": "¡Estás en presencia de una sabiduría antigua!"}
 {"key": "story/talk_a#R3076", "es": "Soy un tomo de lo más misterioso y arcano. Podría ser de gran ayuda para ti."}
+{"key": "story/talk_a#R3077", "es": "P-Perdón. Esto... yo solo quería salvar a mi hermana..."}
+{"key": "story/talk_a#R3078", "es": "... ¿Hermana?"}
+{"key": "story/talk_a#R3079", "es": "¿Acaso te refieres a esa persona que corre grave peligro allí delante?"}
 {"key": "story/talk_a#R3080", "es": "¡Yonah!"}
 {"key": "story/talk_a#R3081", "es": "Una última oportunidad: agacha la cabeza y acepta mi poder o fracasa a solas."}
 {"key": "story/talk_a#R3082", "es": "¡Soy Grimoire Weiss! ¡Los reinos se arrodillan ante mi nombre!"}
+{"key": "story/talk_a#R3083", "es": "¿Eh?... ¿Vas a ayudarme?"}
+{"key": "story/talk_a#R3084", "es": "¿En serio? ¡Qué bien! Pues venga, cuento contigo, ¡Weiss!"}
 {"key": "story/talk_a#R3085", "es": "¡Bah! ¡Te dirigirás a mí por mi verdadero nombre completo!"}
 {"key": "story/talk_a#R3086", "es": "¡Estás en presencia de una sabiduría antigua!"}
+{"key": "story/talk_a#R3087", "es": "☆ @ # * (  @"}
+{"key": "story/talk_a#R3088", "es": "¿Q-Qué?"}
 {"key": "story/talk_a#R3089", "es": "...Esa canción... Tiene algo..."}
 {"key": "story/talk_a#R3090", "es": "Cuando el gran libro negro, Grimoire Noir, traiga la desgracia al mundo..."}
 {"key": "story/talk_a#R3091", "es": "el libro blanco, Grimoire Weiss, aparecerá con sus Versos sellados."}
@@ -2744,6 +2929,8 @@
 {"key": "story/talk_a#R3093", "es": "¿Qué es un \"Verso sellado\"?"}
 {"key": "story/talk_a#R3094", "es": "No queda ningún registro donde se especifique, así que no lo sé con seguridad,"}
 {"key": "story/talk_a#R3095", "es": "pero supongo que se trata de algún tipo de magia."}
+{"key": "story/talk_a#R3096", "es": "Sé que es por Yonah, pero procura no excederte, ¿vale?"}
+{"key": "story/talk_a#R3097", "es": "Popola ya me ha puesto al corriente.\nEntiendo cómo te sientes, pero no te mates a trabajar, ¿vale?"}
 {"key": "story/talk_a#R3098", "es": "¿Hay alguien aquí?"}
 {"key": "story/talk_a#R3099", "es": "No confiamos en los de tu especie..."}
 {"key": "story/talk_a#R3100", "es": "Eh, busco a alguien que conoce los Versos sellados."}
@@ -2775,6 +2962,8 @@
 {"key": "story/talk_a#R3126", "es": "¡Maldición! ¡También puede usar magia!"}
 {"key": "story/talk_a#R3127", "es": "¡Es inútil! ¡Los ataques mágicos no le afectan!"}
 {"key": "story/talk_a#R3128", "es": "¡Venga ya! ¡¿En serio?!"}
+{"key": "story/talk_a#R3129", "es": "¡¿Es de los suyos?!"}
+{"key": "story/talk_a#R3130", "es": "¡Aaaah!"}
 {"key": "story/talk_a#R3131", "es": "¿Qué demonios está pasando aquí?"}
 {"key": "story/talk_a#R3132", "es": "¡Fuera de mi camino!"}
 {"key": "story/talk_a#R3133", "es": "¡Él es mío, idiotas!"}
@@ -2784,16 +2973,33 @@
 {"key": "story/talk_a#R3137", "es": "La ha poseído una Sombra.\nEs mitad humana y mitad otra cosa."}
 {"key": "story/talk_a#R3138", "es": "Uff... Me siento mal por tratarla como a una de esas criaturas."}
 {"key": "story/talk_a#R3139", "es": "Debemos ayudarla."}
+{"key": "story/talk_a#R3140", "es": "Bueno, ¿qué hago ahora?..."}
+{"key": "story/talk_a#R3141", "es": "Bueno, ¿qué hago ahora?...\n<LIST=2417>Ir a la chatarrería para mejorar mi arma</LIST>\n<LIST=2418>Recabar información sobre trabajos en la taberna</LIST>"}
 {"key": "story/talk_a#R3144", "es": "Entendido."}
+{"key": "story/talk_a#R3145", "es": "Vale. No te mates a currar."}
+{"key": "story/talk_a#R3146", "es": "Papá... me duele... el cuerpo..."}
+{"key": "story/talk_a#R3147", "es": "Yonah...\nAguanta. ¡Enseguida te conseguiré la medicina!"}
+{"key": "story/talk_a#R3148", "es": "El pez chamán se pesca en Ciudad Costera.\nPregunta a la gente de la ciudad cómo conseguirlo."}
+{"key": "story/talk_a#R3149", "es": "Conoces Nido del Águila, ¿verdad?"}
 {"key": "story/talk_a#R3150", "es": "Ya."}
+{"key": "story/talk_a#R3151", "es": "Una aldea habitada por gente de lo más hosca."}
+{"key": "story/talk_a#R3152", "es": "Por lo visto están apareciendo montones de Sombras en esa aldea."}
+{"key": "story/talk_a#R3153", "es": "Entendido. Iré a echar un vistazo. Además, me preocupa Kainé."}
+{"key": "story/talk_a#R3154", "es": "En fin. No estás en situación de andar preocupándote por los demás."}
+{"key": "story/talk_a#R3155", "es": "Parece que ha llegado una carta."}
+{"key": "story/talk_a#R3156", "es": "Ha llegado una carta."}
+{"key": "story/talk_a#R3157", "es": "¡Resulta de lo más sospechoso!"}
+{"key": "story/talk_a#R3158", "es": "Pero si hay una pista, ¡tengo que ir!"}
 {"key": "story/talk_a#R3159", "es": "Bueno, ahora que hemos llegado tan lejos, ya no podemos dar marcha atrás."}
 {"key": "story/talk_a#R3160", "es": "Bueno, ahora que hemos llegado tan lejos, ya no podemos dar marcha atrás."}
 {"key": "story/talk_a#R3161", "es": "Sí, debemos encontrar a ese amigo de Yonah."}
 {"key": "story/talk_a#R3162", "es": "¡Esto no me gusta ni un pelo!"}
 {"key": "story/talk_a#R3163", "es": "¿Qué te pasa, Weiss? ¿Tienes miedo?"}
+{"key": "story/talk_a#R3164", "es": "¡Necio! ¡N-No es posible semejante cosa!"}
 {"key": "story/talk_a#R3165", "es": "¡Esto no me gusta ni un pelo!"}
 {"key": "story/talk_a#R3166", "es": "¿Qué te pasa, Weiss? ¿Tienes miedo?"}
 {"key": "story/talk_a#R3167", "es": "¡¿Pero qué...?! El cuadro ha cambiado."}
+{"key": "story/talk_a#R3168", "es": "¿Quién eres?"}
 {"key": "story/talk_a#R3169", "es": "Weiss, ¿qué deberíamos hacer con Kainé?"}
 {"key": "story/talk_a#R3170", "es": "¡Olvídate de ella! Esa mujer sabe cuidar de sí misma."}
 {"key": "story/talk_a#R3171", "es": "Madre mía. Recuérdame que nunca te ponga de mala leche..."}
@@ -2810,6 +3016,7 @@
 {"key": "story/talk_a#R3182", "es": "¡Oh, no! ¡No puedo petrificarlo!"}
 {"key": "story/talk_a#R3183", "es": "¡Parece que no funciona!"}
 {"key": "story/talk_a#R3184", "es": "¿Hemos agotado todos nuestros recursos?..."}
+{"key": "story/talk_a#R3185", "es": "Maldita sea, ¡¿dónde está la salida?!"}
 {"key": "story/talk_a#R3186", "es": "¡Kainé!"}
 {"key": "story/talk_a#R3188", "es": "Me perdí. ¿Dónde estabais?"}
 {"key": "story/talk_a#R3189", "es": "¡Llevándonos una paliza de esta cosa! ¡Ayúdanos!"}
@@ -2840,7 +3047,10 @@
 {"key": "story/talk_a#R3214", "es": "Ay, madre."}
 {"key": "story/talk_a#R3215", "es": "¡Confiesa, descocada!"}
 {"key": "story/talk_a#R3216", "es": "Cierra el pico, libro."}
+{"key": "story/talk_a#R3217", "es": "¿No deberías pasarte de vez en cuando por esa mansión tan lúgubre?"}
 {"key": "story/talk_a#R3218", "es": "¡Y mucho ojo, por favor! Es un lugar bastante inhóspito."}
+{"key": "story/talk_a#R3219", "es": "Qué admirables, cuidando de todo mientras su madre no está..."}
+{"key": "story/talk_a#R3220", "es": "Más que admirables, resultan dignos de lástima."}
 {"key": "story/talk_a#R3221", "es": "Esto es muy duro."}
 {"key": "story/talk_a#R3222", "es": "Sí, no es el mejor trabajo para un niño."}
 {"key": "story/talk_a#R3223", "es": "Y, además, parecían muy delgaduchos."}
@@ -2860,13 +3070,25 @@
 {"key": "story/talk_a#R3237", "es": "Estoy preocupado por Yonah. Regresemos."}
 {"key": "story/talk_a#R3238", "es": "Vayamos a Nido del Águila. Allí hay Sombras."}
 {"key": "story/talk_a#R3239", "es": "Sí. Y quizá encontremos un Verso sellado."}
+{"key": "story/talk_a#R3240", "es": "Bienvenido.\n¿En qué puedo ayudarte hoy?"}
 {"key": "story/talk_a#R3241", "es": "¡Vuelve pronto!"}
+{"key": "story/talk_a#R3242", "es": "Tengo hambreee.\nJakob, ¿falta mucho para comer?"}
+{"key": "story/talk_a#R3243", "es": "Esta vez necesito que consigas cierto pez."}
+{"key": "story/talk_a#R3244", "es": "¿Un pez?"}
+{"key": "story/talk_a#R3245", "es": "En la aldea andamos escasos de medicinas y quiero preparar una panacea,"}
+{"key": "story/talk_a#R3246", "es": "pero para ello necesito el hígado de un pez chamán."}
+{"key": "story/talk_a#R3247", "es": "Entendido. ¿Adónde tengo que ir?"}
+{"key": "story/talk_a#R3248", "es": "Por lo visto se pesca cerca de Ciudad Costera."}
+{"key": "story/talk_a#R3249", "es": "¿Puedo pedírtelo?"}
 {"key": "story/talk_a#R3250", "es": "Cuesta subir... las escaleras con estos huesos tan débiles..."}
 {"key": "story/talk_a#R3251", "es": "Pero... ¿y si volviera hoy?"}
 {"key": "story/talk_a#R3252", "es": "No puedo dejar el faro a oscuras..."}
+{"key": "story/talk_a#R3253", "es": "¿Un pez chamán? Pues de esos se pescan por la playa."}
+{"key": "story/talk_a#R3254", "es": "¿Un pez chamán? Me imagino que tierra adentro no es fácil hacerse con uno, ¿verdad?"}
 {"key": "story/talk_a#R3255", "es": "*suspiro* Podría pasarme todo el día mirando el mar."}
 {"key": "story/talk_a#R3256", "es": "La gente de por aquí es bastante amable."}
 {"key": "story/talk_a#R3257", "es": "¡Puede que las propiedades curativas de este pez chamán les levante el ánimo!"}
+{"key": "story/talk_a#R3258", "es": "Parece que hay que subir por estas escaleras."}
 {"key": "story/talk_a#R3259", "es": "Aquí no tenemos nada que hacer."}
 {"key": "story/talk_a#R3261", "es": "Tengo arena en lugares de mi cuerpo que no sabía ni que existían."}
 {"key": "story/talk_a#R3262", "es": "¡He dicho que aquí no tenemos nada que hacer! ¡Deberíamos dar media vuelta!"}
@@ -2874,6 +3096,13 @@
 {"key": "story/talk_a#R3265", "es": "Los lobos han debido de diezmar la población. Qué destino tan cruel."}
 {"key": "story/talk_a#R3266", "es": "*suspiro*"}
 {"key": "story/talk_a#R3267", "es": "¿Qué tal, Popola?"}
+{"key": "story/talk_a#R3268", "es": "Necesitamos un filtro para purificar el agua de la aldea, pero..."}
+{"key": "story/talk_a#R3269", "es": "¿Pero qué?"}
+{"key": "story/talk_a#R3270", "es": "Se ha cortado el comercio con la ciudad del desierto donde los fabrican."}
+{"key": "story/talk_a#R3271", "es": "¿Y por qué ha ocurrido tal cosa?"}
+{"key": "story/talk_a#R3272", "es": "No lo sé... Su idioma y sus costumbres son demasiado complejos."}
+{"key": "story/talk_a#R3273", "es": "Es una ciudad de un pueblo con un sistema cultural bastante complejo, y nuestro comercio con ellos se ha interrumpido."}
+{"key": "story/talk_a#R3274", "es": "Si te enteras de algo, ¿me avisas?"}
 {"key": "story/talk_a#R3275", "es": "¿Cómo serán una lengua y unas costumbres tan complicadas?"}
 {"key": "story/talk_a#R3276", "es": "En todas las épocas resulta difícil que una sola ciudad cubra la oferta y la demanda."}
 {"key": "story/talk_a#R3277", "es": "Como sea, me gustaría ayudar a Popola."}
@@ -2881,8 +3110,13 @@
 {"key": "story/talk_a#R3279", "es": "Una ciudad en el desierto..."}
 {"key": "story/talk_a#R3280", "es": "Si no podemos entrar en la ciudad, no podremos comprar el filtro..."}
 {"key": "story/talk_a#R3281", "es": "Sí."}
+{"key": "story/talk_a#R3282", "es": "¿Eh? ¿Qué pasa?"}
 {"key": "story/talk_a#R3283", "es": "Sí."}
+{"key": "story/talk_a#R3284", "es": "Sí. En Fachada sí que podemos entrar."}
 {"key": "story/talk_a#R3285", "es": "Fachada"}
+{"key": "story/talk_a#R3286", "es": "Es la ciudad que está en el desierto."}
+{"key": "story/talk_a#R3287", "es": "¿Cómo es eso? ¿Acaso no tienen cerradas sus puertas?"}
+{"key": "story/talk_a#R3288", "es": "Da igual, se puede entrar. ¡En marcha!"}
 {"key": "story/talk_a#R3289", "es": "¡Su falta de explicaciones es inadmisible! ¡¿Para qué sabe hablar entonces?!"}
 {"key": "story/talk_a#R3290", "es": "Venga, no es para tanto."}
 {"key": "story/talk_a#R3291", "es": "¿Y cómo es Fachada?"}
@@ -2907,7 +3141,17 @@
 {"key": "story/talk_a#R3310", "es": "(\"Las reglas no existen para atarnos. Existen para que podamos conocer nuestras libertades\")."}
 {"key": "story/talk_a#R3311", "es": "(Cuando las veo de esa manera, no me molestan)."}
 {"key": "story/talk_a#R3312", "es": "Eres una buena ciudadana, Fyra."}
+{"key": "story/talk_a#R3313", "es": "(Esta es la tienda donde venden objetos)."}
+{"key": "story/talk_a#R3314", "es": "(Anda, pero si es Fyra. ¿Traes clientes?)"}
+{"key": "story/talk_a#R3315", "es": "Buscamos un filtro de agua. ¿Tienes alguno?"}
+{"key": "story/talk_a#R3316", "es": "(Haber, hay uno, pero hace falta ajustarlo)."}
+{"key": "story/talk_a#R3317", "es": "(Creo que estará listo para mañana, así que pásate a recogerlo entonces)."}
+{"key": "story/talk_a#R3318", "es": "No habrá más remedio. Volveremos en otro momento."}
+{"key": "story/talk_a#R3319", "es": "¡Gracias por traernos hasta aquí, Fyra!"}
 {"key": "story/talk_a#R3320", "es": "¡De nada!"}
+{"key": "story/talk_a#R3321", "es": "Gracias a eso, ya voy entendiendo bastante bien su idioma."}
+{"key": "story/talk_a#R3322", "es": "(¡Cuánto me alegro! Bueno, os acompaño hasta la salida)."}
+{"key": "story/talk_a#R3323", "es": "Hasta yo entiendo ese gesto. Dice: \"Volved a visitarnos pronto, por favor\"."}
 {"key": "story/talk_a#R3324", "es": "Ay, madre."}
 {"key": "story/talk_a#R3325", "es": "¿Para qué elaborar un montón de normas que se contradicen entre ellas?"}
 {"key": "story/talk_a#R3326", "es": "Es su sistema jurídico. No somos de aquí, ni pinchamos ni cortamos. Vámonos."}
@@ -2936,6 +3180,7 @@
 {"key": "story/talk_a#R3349", "es": "Descubrimos una vieja canción que dice que, si los encontramos todos, podemos curar la necrosis rúnica."}
 {"key": "story/talk_a#R3350", "es": "Y sí, somos conscientes de que las cancioncillas escritas por juglares beodos no son una fuente de información muy fiable."}
 {"key": "story/talk_a#R3351", "es": "Eh, creeré en lo que sea siempre que haya una mínima esperanza de salvar a Yonah."}
+{"key": "story/talk_a#R3352", "es": "Si reunimos todas las palabras, seguro que la enfermedad se curará..."}
 {"key": "story/talk_a#R3353", "es": "Yonah parece cada vez más débil."}
 {"key": "story/talk_a#R3354", "es": "Sí, pero no te vengas abajo; eres la última esperanza de esa chica."}
 {"key": "story/talk_a#R3355", "es": "¡Yo derrotaré a las Sombras!"}
@@ -2963,6 +3208,8 @@
 {"key": "story/talk_a#R3377", "es": "¡Ya casi está! ¡Sigue así!"}
 {"key": "story/talk_a#R3378", "es": "¡Tú sí que sabes repartir, Kainé!"}
 {"key": "story/talk_a#R3379", "es": "¡Muere, maldita cabrona!"}
+{"key": "story/talk_a#R3380", "es": "(Respiración jadeante: ah, ah)."}
+{"key": "story/talk_a#R3381", "es": "(Respiración entrecortada: ah, ah)."}
 {"key": "story/talk_a#R3382", "es": "¡Emil! ¿Estás bien? No puedes seguir luchando en ese estado."}
 {"key": "story/talk_a#R3383", "es": "Tengo que hacerlo... ¡No queda alternativa!"}
 {"key": "story/talk_a#R3384", "es": "¿Para qué he venido si no?"}
@@ -3023,11 +3270,13 @@
 {"key": "story/talk_a#R3439", "es": "Y con esta ya son diez. Es hora de llevárselas a la clienta."}
 {"key": "story/talk_a#R3440", "es": "¡Qué preciosidad! Me recuerda a cuando era bastante más joven, ya lo creo, y más guapa."}
 {"key": "story/talk_a#R3441", "es": "No sé de dónde proviene esa canción, pero me resulta extrañamente familiar..."}
+{"key": "story/talk_a#R3442", "es": "¿Puedo dejar de cantar?\n<LIST=2560>Sí</LIST>\n<LIST=2562>No</LIST>"}
 {"key": "story/talk_a#R3444", "es": "¡Lo hemos pasado genial! Espero que lo repitamos pronto."}
 {"key": "story/talk_a#R3446", "es": "¡Madre mía, qué emoción! No sabía que esas dos tenían tanto talento."}
 {"key": "story/talk_a#R3447", "es": "¡Yo tampoco!"}
 {"key": "story/talk_a#R3448", "es": "Todavía tengo fastidiada la pierna, así que dudo que pueda retomar mis caminatas durante un tiempo."}
 {"key": "story/talk_a#R3449", "es": "Espero que tengas mejor suerte razonando con ella que yo..."}
+{"key": "story/talk_a#R3450", "es": "<LIST=2693>\"Le he dicho la verdad...\"</LIST>\n<LIST=2693>\"No he podido decírsela. La verdad...\"</LIST>"}
 {"key": "story/talk_a#R3451", "es": "Parece que tenemos todo lo que pedía el chico huido. Vamos con la entrega."}
 {"key": "story/talk_a#R3452", "es": "Mejor no hablamos de vuestras familias desestructuradas... Psss."}
 {"key": "story/talk_a#R3453", "es": "¿Otra Sombra? ¡Estas criaturas no se rinden!"}
@@ -3088,10 +3337,12 @@
 {"key": "story/talk_a#R3508", "es": "¿Es la última anotación del diario?"}
 {"key": "story/talk_a#R3509", "es": "¡Yo tampoco!"}
 {"key": "story/talk_a#R3510", "es": "Interesante."}
+{"key": "story/talk_a#R3511", "es": "¿Has averiguado algo?"}
 {"key": "story/talk_a#R3512", "es": "Me temo que no."}
 {"key": "story/talk_a#R3513", "es": "No era de extrañar."}
 {"key": "story/talk_a#R3514", "es": "Hay un aldeano en las llanuras del norte que quiere encargarte algo."}
 {"key": "story/talk_a#R3515", "es": "A mí me da que está un poco tarumba. Trátalo con tacto, ¿vale?"}
+{"key": "story/talk_a#R3516", "es": "Ah, <NIER>."}
 {"key": "story/talk_a#R3517", "es": "Me han dicho que querías pedirme una cosa, ¿no?"}
 {"key": "story/talk_a#R3518", "es": "¡Quiero clamar venganza!"}
 {"key": "story/talk_a#R3519", "es": "El mes pasado, mi mujer se topó con unas ovejas en las llanuras y aquellos malditos bichos acabaron con su vida."}
@@ -3107,6 +3358,7 @@
 {"key": "story/talk_a#R3529", "es": "¡Guárdate los miramientos para quienes no hayan sufrido mi dolor!"}
 {"key": "story/talk_a#R3530", "es": "¡Esos bichos merecen sufrir! ¡Tienen que pagar por lo que le han hecho a mi amada!"}
 {"key": "story/talk_a#R3531", "es": "Me han arrebatado lo único que me importaba. ¡Que sufran! ¡Que lo paguen!"}
+{"key": "story/talk_a#R3532", "es": "¡¿Has acabado con <NUM>?!"}
 {"key": "story/talk_a#R3533", "es": "Gracias, hombre. Seguro que mi mujer descansa ahora en paz."}
 {"key": "story/talk_a#R3534", "es": "Toma, tu recompensa."}
 {"key": "story/talk_a#R3535", "es": "Vuelve cuando quieras. Aquí estaré."}

@@ -2,6 +2,7 @@
 {"key": "story/talk_b#R0001", "es": "Maldita sea. ¡¿Cuándo va a terminar esto?!"}
 {"key": "story/talk_b#R0002", "es": "¿De verdad piensas abandonarles?"}
 {"key": "story/talk_b#R0003", "es": "Este sitio es peligroso. Deberías volver."}
+{"key": "story/talk_b#R0004", "es": "Ah, pero mi padre... ¡cariño!"}
 {"key": "story/talk_b#R0005", "es": "Ahora, las malditas Sombras también están atacando la aldea."}
 {"key": "story/talk_b#R0006", "es": "Y, para colmo, van blindadas."}
 {"key": "story/talk_b#R0007", "es": "Esta aldea tuya parece que va de mal en peor."}
@@ -38,6 +39,8 @@
 {"key": "story/talk_b#R0038", "es": "Sean bienvenidos, señores. El señorito Emil les espera en sus aposentos."}
 {"key": "story/talk_b#R0039", "es": "Vayamos a hablar con Emil."}
 {"key": "story/talk_b#R0040", "es": "¡Ah! ¡Hola, chicos!"}
+{"key": "story/talk_b#R0041", "es": "Eso que querías contarme sobre la petrificación... ¿Has encontrado la forma de revertirla?"}
+{"key": "story/talk_b#R0042", "es": "No, todavía no, pero... mirad esto."}
 {"key": "story/talk_b#R0043", "es": "En esta mansión hay una zona, la Sala de proyectos, y creo que..."}
 {"key": "story/talk_b#R0044", "es": "Y crees que en esa sala podrás aprender a controlar todas las formas de magia.\n¿No es así?"}
 {"key": "story/talk_b#R0045", "es": "La verdad es que sí. O, al menos, quizá haya algo que nos coloque en la dirección adecuada."}
@@ -45,6 +48,7 @@
 {"key": "story/talk_b#R0047", "es": "Se accede por una puerta del patio. No queda lejos."}
 {"key": "story/talk_b#R0048", "es": "Genial. Vamos a buscarla."}
 {"key": "story/talk_b#R0049", "es": "¿Es aquí?"}
+{"key": "story/talk_b#R0050", "es": "Advertencia: El sello... de la instalación... No consigo leerlo..."}
 {"key": "story/talk_b#R0051", "es": "Si alguien se ha molestado en colgar un aviso en esta sala, será porque no querrán que nos colemos dentro."}
 {"key": "story/talk_b#R0052", "es": "Arg..."}
 {"key": "story/talk_b#R0053", "es": "¿Emil? ¿Qué ocurre? ¿Estás bien?"}
@@ -54,6 +58,7 @@
 {"key": "story/talk_b#R0057", "es": "Aquí sería donde me... ¡Arggh!"}
 {"key": "story/talk_b#R0058", "es": "Uf..."}
 {"key": "story/talk_b#R0059", "es": "¿Emil?"}
+{"key": "story/talk_b#R0060", "es": "Emil está sufriendo...\n<LIST=1037>Avanzar</LIST>\n<LIST=1038>Dar media vuelta</LIST>"}
 {"key": "story/talk_b#R0061", "es": "Estoy... Estoy bien. Debemos seguir adelante."}
 {"key": "story/talk_b#R0062", "es": "Siento las molestias..."}
 {"key": "story/talk_b#R0067", "es": "Proyecto Número 6... ¿Sería un laboratorio armamentístico quizá?"}
@@ -1182,8 +1187,10 @@
 {"key": "story/talk_b#R1227", "es": "Sí, sí que he mejorado. Aun así, pienso que estoy siendo sometido a un entrenamiento innecesariamente duro."}
 {"key": "story/talk_b#R1228", "es": "¡En la vida no hay atajos, hijo mío!"}
 {"key": "story/talk_b#R1229", "es": "¿Me has traído las cinco lubinas?"}
+{"key": "story/talk_b#R1230", "es": "(Disculpe, tengo un encargo urgente para usted)."}
 {"key": "story/talk_b#R1231", "es": "¿De qué se trata?"}
 {"key": "story/talk_b#R1232", "es": "(Nos han dicho que los bandidos están irrumpiendo en el Templo Árido. Sin embargo, las normas nos impiden el acceso y no podemos encargarnos de los intrusos)."}
+{"key": "story/talk_b#R1233", "es": "(Por eso queremos pedirle que acabe con esos bandidos)."}
 {"key": "story/talk_b#R1234", "es": "El tipo de trabajo que me gusta."}
 {"key": "story/talk_b#R1235", "es": "(Mucho cuidado. Ya tenemos bastante con que hayan profanado nuestro lugar más sagrado, pero como encima toquen el sello...)."}
 {"key": "story/talk_b#R1236", "es": "Disculpa, ¿el sello?"}
@@ -1489,6 +1496,7 @@
 {"key": "story/talk_b#R1559", "es": "¿Esto te parece loco? ¡Bah! La juventud de ahora, con vuestros espadones, vuestros pantalones holgados y esos tonitos de superioridad que os gastáis. ¡No habéis visto la guerra! ¡No sabéis lo que es pasarlo mal!"}
 {"key": "story/talk_b#R1560", "es": "......"}
 {"key": "story/talk_b#R1561", "es": "Ay, madre."}
+{"key": "story/talk_b#R1562", "es": "... ¿Qué ha sido ese movimiento del anciano?"}
 {"key": "story/talk_b#R1563", "es": "Esa no ha sido una maniobra de pescador, sino una de asesino consumado. Este hombre me empieza a dar más miedo que cualquier Sombra."}
 {"key": "story/talk_b#R1564", "es": "¡Mucha suerte con los tres peces de arena!"}
 {"key": "story/talk_b#R1565", "es": "¡En esta ocasión necesito tres peces reales! ¡Venga, ¿a qué estás esperando?!"}
@@ -1524,6 +1532,7 @@
 {"key": "story/talk_b#R1595", "es": "No es así como yo me definiría, pero... ¿supongo?"}
 {"key": "story/talk_b#R1596", "es": "Tengo un barco mercante al que no le vendría mal alguna que otra reparación. ¿Me conseguirías algunos materiales?"}
 {"key": "story/talk_b#R1597", "es": "Necesito cinco troncos, veinte láminas dentadas de metal y diez tornillos de rosca. Te preguntaría si te interesa, pero ¡ya sé que sí! ¡Ja, ja!"}
+{"key": "story/talk_b#R1598", "es": "Me encargo yo."}
 {"key": "story/talk_b#R1599", "es": "Aquí tiene lo que me pidió."}
 {"key": "story/talk_b#R1600", "es": "¡Te lo agradezco mucho! ¡Ahora ya puedo ponerme manos a la obra!"}
 {"key": "story/talk_b#R1601", "es": "Aquí tienes algo de oro. Ya te llamaré cuando necesite a alguien que me barra el suelo o me friegue el baño. ¡Ja, ja, ja!"}
@@ -1567,6 +1576,7 @@
 {"key": "story/talk_b#R1639", "es": "Eso haré."}
 {"key": "story/talk_b#R1640", "es": "(Me harán falta diez trozos de hierro y diez troncos)."}
 {"key": "story/talk_b#R1641", "es": "(Enviaré las piezas terminadas directamente al lugar donde las necesitan. Dile a la clienta que sea paciente)."}
+{"key": "story/talk_b#R1642", "es": "No quedaban piezas de repuesto para el molino de agua, así que las he encargado.\nDe hecho, tampoco había materiales y me ha tocado conseguirlos."}
 {"key": "story/talk_b#R1643", "es": "Dice que te las traerá en cuanto las tenga listas."}
 {"key": "story/talk_b#R1644", "es": "¡Eso es genial! Yo he encontrado ya a alguien que se encargue de la reparación, así que todo controlado."}
 {"key": "story/talk_b#R1645", "es": "Tengo una recompensa por tu duro trabajo. Acéptala, por favor."}
@@ -2235,6 +2245,7 @@
 {"key": "story/talk_b#R2353", "es": "Hace un tiempo, un barco regresó al puerto cargado de Sombras. Desde entonces hemos asignado una guarda al muelle, por si acaso."}
 {"key": "story/talk_b#R2354", "es": "Las Sombras se están volviendo más astutas. No sé cuánto tiempo más podremos resistir."}
 {"key": "story/talk_b#R2355", "es": "¡Ahora las muy cabronas llevan armadura y todo! Me da miedo pensar qué será lo siguiente."}
+{"key": "story/talk_b#R2358", "es": "Este barco está en revisión ahora, así que no se puede usar."}
 {"key": "story/talk_b#R2361", "es": "(Te damos la bienvenida, benefactor del rey)."}
 {"key": "story/talk_b#R2362", "es": "(Valoramos las deudas contraídas, y no olvidaremos todo lo que has hecho por nosotros)."}
 {"key": "story/talk_b#R2363", "es": "(Fachada se está preparando para un festival que se va a extender por toda la aldea)."}
@@ -2425,6 +2436,8 @@
 {"key": "story/talk_b#R3038", "es": "Me pidió que no mirara. Todo irá mejor si sigo sus pautas."}
 {"key": "story/talk_b#R3039", "es": "Que la dama me perdone, pero no pienso transportar caja alguna sin saber qué contiene."}
 {"key": "story/talk_b#R3040", "es": "¿Quieres expiar tu culpa con esa burda excusa? Pues te recomiendo que... ¡Anda! Pero ¿qué tenemos aquí?"}
+{"key": "story/talk_b#R3043", "es": "(Prohibido el paso a partir de aquí)."}
+{"key": "story/talk_b#R3044", "es": "(Está prohibido pasar de aquí)."}
 {"key": "story/talk_b#R3046", "es": "Gracias por sus esfuerzos. Quizá pase algún tiempo en la aldea antes de emprender el regreso a casa."}
 {"key": "story/talk_b#R3047", "es": "No, lo siento. La búsqueda no ha llevado a ninguna parte."}
 {"key": "story/talk_b#R3048", "es": "Maldita sea. ¡Estaba tan segura! Por desgracia, me temo que el recuerdo de mi abuelo no llegará a completarse jamás sin ella."}
@@ -2531,6 +2544,7 @@
 {"key": "story/talk_b#R3160", "es": "No era de extrañar."}
 {"key": "story/talk_b#R3161", "es": "Hay un aldeano en las llanuras del norte que quiere encargarte algo."}
 {"key": "story/talk_b#R3162", "es": "A mí me da que está un poco tarumba. Trátalo con tacto, ¿vale?"}
+{"key": "story/talk_b#R3163", "es": "Ah, <NIER>."}
 {"key": "story/talk_b#R3164", "es": "Me han dicho que querías pedirme una cosa, ¿no?"}
 {"key": "story/talk_b#R3165", "es": "¡Quiero clamar venganza!"}
 {"key": "story/talk_b#R3166", "es": "El mes pasado, mi mujer se topó con unas ovejas en las llanuras y aquellos malditos bichos acabaron con su vida."}
@@ -2546,6 +2560,7 @@
 {"key": "story/talk_b#R3176", "es": "¡Guárdate los miramientos para quienes no hayan sufrido mi dolor!"}
 {"key": "story/talk_b#R3177", "es": "¡Esos bichos merecen sufrir! ¡Tienen que pagar por lo que le han hecho a mi amada!"}
 {"key": "story/talk_b#R3178", "es": "Me han arrebatado lo único que me importaba. ¡Que sufran! ¡Que lo paguen!"}
+{"key": "story/talk_b#R3179", "es": "¡¿Has acabado con <NUM>?!"}
 {"key": "story/talk_b#R3180", "es": "Gracias, hombre. Seguro que mi mujer descansa ahora en paz."}
 {"key": "story/talk_b#R3181", "es": "Toma, tu recompensa."}
 {"key": "story/talk_b#R3182", "es": "Vuelve cuando quieras. Aquí estaré."}
