@@ -95,7 +95,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
 ### Fase 8. Entrega
 
-- [ ] Instalador o parche, probado con una copia limpia del juego.
-- [ ] `project.json` completo: plataforma, requisitos, pasos de instalación y descargas (REPO.md).
-- [ ] CHANGELOG.md y versión: `0.x` mientras sea de prueba (beta), `1.0` cuando esté lista (REPO.md, «Versiones»).
+- [x] Instalador o parche, probado con una copia limpia del juego.
+- [x] `project.json` completo: plataforma, requisitos, pasos de instalación y descargas (REPO.md).
+- [x] CHANGELOG.md y versión: `0.x` mientras sea de prueba (beta), `1.0` cuando esté lista (REPO.md, «Versiones»).
 - [ ] Publicación en GitHub (release con la etiqueta `vX.Y.Z`).

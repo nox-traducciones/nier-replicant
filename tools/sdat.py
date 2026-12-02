@@ -236,6 +236,7 @@ def patch_sdat_ranges(
     out_sdat_path: Path,
     patches: list[tuple[int, bytes]],
     new_file_size: int | None = None,
+    progress=None,
 ) -> dict:
     """Create a patched SDAT copying untouched encrypted blocks raw and re-encrypting only modified blocks.
 
@@ -309,10 +310,14 @@ def patch_sdat_ranges(
                     else:
                         r._f.seek(oh.data_offset + run_start * bs)
                         rem = run_count * bs
+                        done_blk = run_start
                         while rem > 0:
                             chunk = r._f.read(min(rem, 4 * 1024 * 1024))
                             out.write(chunk)
                             rem -= len(chunk)
+                            done_blk += len(chunk) // bs
+                            if progress:
+                                progress(min(done_blk, nh.block_num), nh.block_num)
                 else:
                     plain_len = (final_size % bs) if (i == nh.block_num - 1 and final_size % bs) else bs
                     buf = bytearray(plain_len)
@@ -331,6 +336,8 @@ def patch_sdat_ranges(
                     new_meta[i * 0x10 : (i + 1) * 0x10] = _aes_cmac(bkey, enc)
                     reencrypted += 1
                     i += 1
+                    if progress and (i % 256 == 0 or i == nh.block_num):
+                        progress(i, nh.block_num)
 
             # Preserve any Sony SDAT footer/trailer bytes (e.g. b"SDATA 2.7.0.W\x00\x00\x00")
             orig_data_end = oh.data_offset + ((oh.file_size + 0xF) & ~0xF)

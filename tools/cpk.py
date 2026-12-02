@@ -251,6 +251,7 @@ def patch_cpk_in_sdat(
     orig_sdat: Path,
     out_sdat: Path,
     replacements: dict[str, bytes],
+    progress=None,
 ) -> dict:
     """Patch one or more CPK files inside a PS3 SDAT container.
 
@@ -343,7 +344,7 @@ def patch_cpk_in_sdat(
             new_toc = decrypt_utf(bytes(toc_buf)) if toc_obf else bytes(toc_buf)
             patches.append((cpk.toc_offset + 16, new_toc))
 
-    sdat_stats = patch_sdat_ranges(orig_sdat, out_sdat, patches, new_file_size=new_total_size)
+    sdat_stats = patch_sdat_ranges(orig_sdat, out_sdat, patches, new_file_size=new_total_size, progress=progress)
     return {
         "in_place": in_place,
         "relocated": relocated,

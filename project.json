@@ -2,13 +2,35 @@
   "title": "NieR Replicant",
   "platform": "PS3",
   "platform_long": "PlayStation 3 (RPCS3)",
-  "game_version": "Japón (BLJM-60223)",
+  "game_version": "Japón (BLJM-60223), carpeta descomprimida",
   "translated_from": "Japonés",
-  "untranslated": "",
+  "untranslated": "Gráficos con texto integrado y créditos",
   "owner": "Square Enix",
   "tagline": "Un RPG de acción en el que un joven recorre un mundo en ruinas buscando una cura para la enfermedad de su hermana.",
-  "requirements": "",
-  "install": [],
-  "downloads": [],
+  "requirements": "Necesitas tu propia copia de la versión japonesa de NieR Replicant para PlayStation 3 (BLJM-60223), descomprimida en una carpeta con PS3_GAME/USRDIR/MEDIA/STABLE.SDAT (no en .iso). En RPCS3, activa Write Color Buffers en la configuración de GPU.",
+  "install": [
+    {
+      "system": "Windows",
+      "steps": [
+        "Descarga **nier-replicant-esp-install.exe** de la [última versión](https://github.com/nox-traducciones/nier-replicant/releases/latest). No hace falta Python.",
+        "Ábrelo con doble clic, arrastra la carpeta del juego (la que contiene `PS3_GAME`) o el archivo `STABLE.SDAT` a la ventana y presiona Enter.",
+        "Al lado de tu copia aparece otra, traducida: «NOMBRE (Español)». Ábrela en RPCS3 con **Write Color Buffers** activado en GPU. La original no se toca."
+      ]
+    },
+    {
+      "system": "Linux o macOS",
+      "steps": [
+        "Descarga el repositorio, instala `cryptography` (`pip install cryptography`) y ejecuta el instalador. Te pide la ruta de tu carpeta del juego o de `STABLE.SDAT` y crea al lado la copia traducida:"
+      ],
+      "code": "python3 install.py"
+    }
+  ],
+  "downloads": [
+    {
+      "asset": "nier-replicant-esp-install.exe",
+      "label": "Descargar para Windows",
+      "primary": true
+    }
+  ],
   "igdb": 80468
 }
