@@ -8,17 +8,43 @@
   "sections": [
     {
       "name": "Interfaz",
-      "prefixes": []
+      "prefixes": [
+        "ui/"
+      ]
+    },
+    {
+      "name": "Objetos y equipo",
+      "prefixes": [
+        "items/"
+      ]
+    },
+    {
+      "name": "Lugares",
+      "prefixes": [
+        "places/"
+      ]
+    },
+    {
+      "name": "Secundarias",
+      "prefixes": [
+        "quests/"
+      ]
+    },
+    {
+      "name": "Historia",
+      "prefixes": [
+        "story/"
+      ]
     }
   ],
   "excluded": [],
   "codes": [
-    "\\{[^{}]*\\}",
-    "%[-+0-9.]*[sdifxXu]"
+    "<[^>\\r\\n\\t]+>",
+    "%%"
   ],
   "fixed_break": null,
-  "encoding": "cp932",
+  "encoding": "utf-8",
   "spanish_checks": false,
-  "hooks": null,
+  "hooks": "tools/hooks.py",
   "support": null
 }

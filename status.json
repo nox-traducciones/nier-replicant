@@ -1,11 +1,42 @@
 {
  "updated": "2026-12-02",
  "status": "preparation",
- "stage": "Prueba técnica",
+ "stage": "Inventario y costo",
  "version": null,
- "lines": 0,
+ "lines": 14777,
  "done": 0,
- "sections": [],
+ "sections": [
+  {
+   "name": "Interfaz",
+   "lines": 1429,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Objetos y equipo",
+   "lines": 894,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Lugares",
+   "lines": 54,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Historia",
+   "lines": 11590,
+   "done": 0,
+   "common": true
+  },
+  {
+   "name": "Secundarias",
+   "lines": 810,
+   "done": 0,
+   "common": true
+  }
+ ],
  "phases": [
   {
    "n": 0,
@@ -16,14 +47,14 @@
   {
    "n": 1,
    "name": "Prueba técnica",
-   "state": "pending",
+   "state": "done",
    "note": null
   },
   {
    "n": 2,
    "name": "Inventario y costo",
    "state": "pending",
-   "note": "0 líneas"
+   "note": "14.777 líneas"
   },
   {
    "n": 3,
