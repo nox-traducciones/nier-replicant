@@ -58,9 +58,11 @@ Desglose de las 1.627 líneas (1.459 únicas) que no empatan 1:1 con español en
 
 ### Fase 3. Glosario y fichas
 
-- [ ] Glosario: el terminólogo propone las filas.
-- [ ] Fichas de personajes: el perfilador, antes de cada sección.
-- [ ] DECISIONS.md y PENDING.md al día.
+> 123 términos verificados en `GLOSSARY.md` y 20 fichas aprobadas en `characters/`; se adopta siempre *ver. 1.22* cuando difiere.
+
+- [x] Glosario: el terminólogo propone las filas.
+- [x] Fichas de personajes: el perfilador, antes de cada sección.
+- [x] DECISIONS.md y PENDING.md al día.
 
 ### Fase 4. Set de oro
 

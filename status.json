@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-02",
  "status": "preparation",
- "stage": "Glosario y fichas",
+ "stage": "Set de oro",
  "version": null,
  "lines": 14777,
  "done": 0,
@@ -59,8 +59,8 @@
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "pending",
-   "note": null
+   "state": "done",
+   "note": "123 términos verificados en `GLOSSARY.md` y 20 fichas aprobadas en `characters/`; se adopta siempre *ver. 1.22* cuando difiere."
   },
   {
    "n": 4,

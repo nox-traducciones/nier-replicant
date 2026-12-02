@@ -1,0 +1,14 @@
+# Emil
+
+- **Género:** masculino (en japonés usa constantemente el pronombre masculino `ぼく` / `僕`, por ejemplo en `story/radio_a#R0345`, `R0361`, `R0542`, `R1339`; en `story/radio_a#R0362` Kainé lo nombra en masculino: «¿Y este crío quién es?»).
+- **Trato:** **tú** en singular con `<NIER>` (`story/radio_a#R0542`, `R1339`–`R1341`), Kainé (`R1344`), Grimoire Weiss (`story/radio_b#R0005`) e interlocutores individuales (`R0075`, `R0078`, `R0080`), y **vosotros** en plural cuando habla al grupo (`story/radio_a#R0345`, `R0361`, `R0367`, `story/radio_b#R0018`). Aunque el japonés use `です/ます`, `みなさんが` o el sufijo `-san` (`カイネさん`, `シロさん`), en `es_122` tutea con cercanía educada y omite `-san` (E-31). **Pendiente:** comprobar si emplea *usted* con algún personaje mayor o desconocido.
+- **Registro:** cálido, educado, respetuoso y juvenil (es-ES). En japonés habla en estilo formal cortés (`です`/`ます`), con disculpas frecuentes (`申し訳ありません`, `ごめんなさい`) y tono modesto/emotivo. En `es_122` suena natural, amable y cercano, incluso con giros juveniles espontáneos («¡Mola!» en `story/radio_b#R0075`, «¿De qué va todo eso?» en `R0038`, «¡Que bese el suelo!» en `R0046`), sin resultar rígido ni ceremonioso.
+- **Muletillas y tics:** en japonés intercala disculpas frecuentes (`story/radio_a#R0344`, `R0541`), tartamudeo cuando está agitado (`こ……こんな時に` en `R1335`, `こ、これ以上…う、うわぁぁぁ…` en `story/radio_b#R0473`), repeticiones enfáticas (`絶対に！絶対に絶対に絶対に` en `R1338`) y el sufijo `-san` con compañeros (`R1344`, `story/radio_b#R0005`). En `es_122` conserva la expresividad emotiva y las disculpas sencillas («Lo siento» en `R0344`, `R0541`), omitiendo los honoríficos (E-31).
+- **Groserías:** muy escasas y de intensidad baja/media, limitadas a tensión extrema o expresiones entrecomilladas en japonés: `あの『クソッタレ』` (`story/radio_a#R1344`) pasa en `es_122` a «esos bastardos». Habitualmente mantiene un vocabulario limpio y amable.
+- **Ejemplos:**
+  - `story/radio_a#R0361`: «もういいです！\nぼくが抑えているうちに、逃げてください！» → «¡Corred! ¡Os cubriré mientras escapáis!»
+  - `story/radio_a#R0542`: «ぼく、みなさんについて行きます！» → «Bueno, que voy contigo. No puedo dejar que te encargues tú solo.»
+  - `story/radio_a#R1344`: «カイネさんも、気をつけてくださいね……あの『クソッタレ』を倒しましょう！» → «Descuida, Kainé. ¡Vamos a por esos bastardos!»
+  - `story/radio_b#R0005`: «シロさん……ずいぶん素直ですね……» → «Vaya, Weiss, pensaba que no te importaba.»
+  - `story/radio_b#R0075`: «抗議運動……というわけですね。» → «¿Lo vas a hacer a modo de protesta? ¡Mola!»
+- **Fuente:** las 40 muestras de `エミール` (`Emil`) en `speakers_main.json` (`story/radio_a#R0344`, `R0345`, `R0353`, `R0361`, `R0367`, `R0541`–`R0544`, `R1335`, `R1336`, `R1338`–`R1341`, `R1344`, `R1346`; `story/radio_b#R0003`, `R0005`, `R0007`, `R0018`, `R0038`, `R0046`, `R0073`, `R0075`, `R0078`, `R0080`, `R0472`, `R0473`, `R0531`, `R0604`, `R0606`, `R0608`, `R0616`, `R0632`, `R0635`, `R0650`, `R0651`, `R0654`, `R0656`) y referencia en `story/radio_a#R0362`.
