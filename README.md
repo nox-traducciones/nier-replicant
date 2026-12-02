@@ -13,7 +13,12 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| **Total** | **0** | **0** | **0 %** |
+| Interfaz | 1.429 | 0 | 0,0 % |
+| Objetos y equipo | 894 | 0 | 0,0 % |
+| Lugares | 54 | 0 | 0,0 % |
+| Historia | 11.590 | 0 | 0,0 % |
+| Secundarias | 810 | 0 | 0,0 % |
+| **Total** | **14.777** | **0** | **0,0 %** |
 <!-- /loc:progress -->
 
 ## Documentación
