@@ -2,6 +2,13 @@
 
 Una entrada por versión, de la más nueva a la más vieja (REPO.md del kit, «Versiones»). La web de las traducciones la muestra en «Cambios»: el título es la primera línea, y cada viñeta, un cambio. Sin spoilers.
 
+## 0.9.1 — 2026-12-02
+
+Soporte directo para imágenes `.iso` descifradas de PS3 en el instalador.
+
+- El instalador (`nier-replicant-esp-install.exe` e `install.py`) ahora parchea directamente imágenes `.iso` descifradas (`*.iso` / `*.desc.iso`) creando al lado `NOMBRE (Español).iso` sin modificar la original, además de seguir aceptando carpetas descomprimidas y `STABLE.SDAT`.
+- Compactación local en `STABLE.SDAT` para mantener exactamente el mismo tamaño original byte a byte (0 archivos reubicados), compatible con ISO 9660 nivel 3 (multi-extent >4 GiB), RPCS3 y PS3 con CFW/HEN.
+
 ## 0.9.0 — 2026-12-02
 
 Primera versión de prueba (beta).

@@ -6,7 +6,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from sdat import SdatReader, patch_sdat_ranges
+from sdat import SdatReader, patch_sdat_in_iso, patch_sdat_ranges
 
 # @UTF column storage/type flags
 FLAG_MASK = 0xF0
@@ -247,25 +247,54 @@ def _utf_column_offsets(buf: bytes) -> tuple[int, int, dict[str, tuple[int, int]
     return rows_off, row_len, cols
 
 
-def patch_cpk_in_sdat(
-    orig_sdat: Path,
-    out_sdat: Path,
-    replacements: dict[str, bytes],
-    progress=None,
-) -> dict:
-    """Patch one or more CPK files inside a PS3 SDAT container.
+def _align_up(size: int, align: int) -> int:
+    return ((size + align - 1) // align) * align
 
-    Files that fit within their original 2048-byte-aligned slot are overwritten in-place.
-    Larger files are appended (2048-byte aligned) before ETOC, relocating ETOC and updating
-    the CPK header and TOC. If `replacements` is empty or all bytes match the originals,
-    `out_sdat` is byte-for-byte identical to `orig_sdat`.
-    """
-    with SdatReader(orig_sdat) as sr:
+
+def _find_local_pack_window(
+    sorted_entries: list[tuple[int, dict]],
+    pos_idx: int,
+    new_sizes: dict[int, int],
+    align: int,
+    max_window: int = 32,
+) -> tuple[int, int] | None:
+    """Find the smallest contiguous window [lo..hi] containing pos_idx whose updated aligned
+    sizes fit within the original contiguous byte span of [lo..hi]."""
+    n = len(sorted_entries)
+    best: tuple[int, int, int] | None = None  # (span_bytes, lo, hi)
+    for lo in range(max(0, pos_idx - max_window), pos_idx + 1):
+        start_off = sorted_entries[lo][1]["offset"]
+        need_bytes = 0
+        for hi in range(lo, min(n, lo + max_window + 1)):
+            ridx, e = sorted_entries[hi]
+            cur_end = e["offset"] + _align_up(e["file_size"], align)
+            if hi > lo:
+                prev_e = sorted_entries[hi - 1][1]
+                prev_end = prev_e["offset"] + _align_up(prev_e["file_size"], align)
+                if e["offset"] < prev_end:
+                    break  # overlapping entries (unexpected)
+            sz = new_sizes.get(ridx, e["file_size"])
+            need_bytes += _align_up(sz, align)
+            if hi >= pos_idx:
+                avail_bytes = cur_end - start_off
+                if need_bytes <= avail_bytes:
+                    cand = (avail_bytes, lo, hi)
+                    if best is None or cand[0] < best[0]:
+                        best = cand
+                    break
+    return (best[1], best[2]) if best else None
+
+
+def _compute_cpk_patches(
+    orig_path: Path,
+    replacements: dict[str, bytes],
+    base_offset: int = 0,
+) -> tuple[list[tuple[int, bytes]], int, dict]:
+    with SdatReader(orig_path, base_offset=base_offset) as sr:
         cpk = CpkArchive(sr)
         align = cpk.align
         base = min(cpk.toc_offset, cpk.content_offset) if cpk.content_offset else cpk.toc_offset
 
-        # Read raw CPK header @UTF and TOC @UTF
         _, _, hdr_utf_sz = struct.unpack("<4sIQ", sr.read(0, 16))
         hdr_raw = sr.read(16, hdr_utf_sz)
         hdr_obf = hdr_raw[:4] != b"@UTF"
@@ -278,21 +307,15 @@ def patch_cpk_in_sdat(
         toc_buf = bytearray(decrypt_utf(toc_raw))
         toc_rows_off, toc_rlen, toc_cols = _utf_column_offsets(bytes(toc_buf))
 
-        # Index entries by uppercase path for case-insensitive lookup
         by_path = {e["path"].upper(): (idx, e) for idx, e in enumerate(cpk.entries)}
 
         etoc_off = cpk.header.get("EtocOffset") or 0
-        etoc_sz = cpk.header.get("EtocSize") or 0
         orig_file_size = sr.header.file_size
         etoc_bytes = sr.read(etoc_off, orig_file_size - etoc_off) if etoc_off else b""
 
-        patches: list[tuple[int, bytes]] = []
-        append_cursor = etoc_off if etoc_off else orig_file_size
-        append_cursor = (append_cursor + align - 1) & ~(align - 1)
-        relocated = 0
-        in_place = 0
+        # Filter to entries that actually changed
+        changed: dict[int, bytes] = {}
         unchanged = 0
-
         for path_key, new_data in replacements.items():
             key_u = path_key.upper()
             if key_u not in by_path:
@@ -301,32 +324,86 @@ def patch_cpk_in_sdat(
             orig_data = sr.read(entry["offset"], entry["file_size"])
             if new_data == orig_data:
                 unchanged += 1
-                continue
+            else:
+                changed[row_idx] = new_data
 
+        # First try local contiguous window packing for any entry exceeding its original slot
+        sorted_entries = sorted(enumerate(cpk.entries), key=lambda pair: pair[1]["offset"])
+        pos_by_row = {ridx: pos for pos, (ridx, _) in enumerate(sorted_entries)}
+        new_sizes = {ridx: len(data) for ridx, data in changed.items()}
+        packed_windows: list[tuple[int, int]] = []
+        packed_rows: set[int] = set()
+
+        for ridx, new_data in changed.items():
+            if ridx in packed_rows:
+                continue
+            entry = cpk.entries[ridx]
+            if len(new_data) > _align_up(entry["file_size"], align):
+                win = _find_local_pack_window(sorted_entries, pos_by_row[ridx], new_sizes, align)
+                if win is not None:
+                    lo, hi = win
+                    if not any(sorted_entries[k][0] in packed_rows for k in range(lo, hi + 1)):
+                        packed_windows.append((lo, hi))
+                        for k in range(lo, hi + 1):
+                            packed_rows.add(sorted_entries[k][0])
+
+        patches: list[tuple[int, bytes]] = []
+        append_cursor = _align_up(etoc_off if etoc_off else orig_file_size, align)
+        relocated = 0
+        in_place = 0
+
+        # Apply local packed windows (preserves exact SDAT size!)
+        for lo, hi in packed_windows:
+            start_off = sorted_entries[lo][1]["offset"]
+            end_off = sorted_entries[hi][1]["offset"] + _align_up(sorted_entries[hi][1]["file_size"], align)
+            cursor = start_off
+            win_buf = bytearray()
+            for k in range(lo, hi + 1):
+                ridx, entry = sorted_entries[k]
+                if ridx in changed:
+                    data = changed[ridx]
+                    in_place += 1
+                else:
+                    data = sr.read(entry["offset"], entry["file_size"])
+                slot = _align_up(len(data), align)
+                win_buf.extend(data)
+                win_buf.extend(b"\x00" * (slot - len(data)))
+                row_pos = toc_rows_off + ridx * toc_rlen
+                struct.pack_into(">I", toc_buf, row_pos + toc_cols["FileSize"][0], len(data))
+                struct.pack_into(">I", toc_buf, row_pos + toc_cols["ExtractSize"][0], len(data))
+                struct.pack_into(">Q", toc_buf, row_pos + toc_cols["FileOffset"][0], cursor - base)
+                cursor += slot
+            if cursor < end_off:
+                win_buf.extend(b"\x00" * (end_off - cursor))
+            patches.append((start_off, bytes(win_buf)))
+
+        # Apply remaining changed entries
+        for ridx, new_data in changed.items():
+            if ridx in packed_rows:
+                continue
+            entry = cpk.entries[ridx]
             new_sz = len(new_data)
-            orig_slot = ((entry["file_size"] + align - 1) // align) * align
+            orig_slot = _align_up(entry["file_size"], align)
             if new_sz <= orig_slot:
                 padded = new_data + b"\x00" * (orig_slot - new_sz)
                 new_off = entry["offset"]
                 patches.append((new_off, padded))
                 in_place += 1
             else:
-                new_slot = ((new_sz + align - 1) // align) * align
+                new_slot = _align_up(new_sz, align)
                 padded = new_data + b"\x00" * (new_slot - new_sz)
                 new_off = append_cursor
                 patches.append((new_off, padded))
                 append_cursor += new_slot
                 relocated += 1
 
-            # Update TOC row: FileSize, ExtractSize, FileOffset
-            row_pos = toc_rows_off + row_idx * toc_rlen
+            row_pos = toc_rows_off + ridx * toc_rlen
             struct.pack_into(">I", toc_buf, row_pos + toc_cols["FileSize"][0], new_sz)
             struct.pack_into(">I", toc_buf, row_pos + toc_cols["ExtractSize"][0], new_sz)
             struct.pack_into(">Q", toc_buf, row_pos + toc_cols["FileOffset"][0], new_off - base)
 
         new_total_size = orig_file_size
         if relocated > 0:
-            # Place ETOC after appended files and update CPK header
             new_etoc_off = append_cursor
             if etoc_bytes:
                 patches.append((new_etoc_off, etoc_bytes))
@@ -344,13 +421,41 @@ def patch_cpk_in_sdat(
             new_toc = decrypt_utf(bytes(toc_buf)) if toc_obf else bytes(toc_buf)
             patches.append((cpk.toc_offset + 16, new_toc))
 
+    return patches, new_total_size, {"in_place": in_place, "relocated": relocated, "unchanged": unchanged}
+
+
+def patch_cpk_in_sdat(
+    orig_sdat: Path,
+    out_sdat: Path,
+    replacements: dict[str, bytes],
+    progress=None,
+) -> dict:
+    """Patch one or more CPK files inside a standalone PS3 SDAT container."""
+    patches, new_total_size, cpk_stats = _compute_cpk_patches(orig_sdat, replacements, base_offset=0)
     sdat_stats = patch_sdat_ranges(orig_sdat, out_sdat, patches, new_file_size=new_total_size, progress=progress)
-    return {
-        "in_place": in_place,
-        "relocated": relocated,
-        "unchanged": unchanged,
-        **sdat_stats,
-    }
+    return {**cpk_stats, **sdat_stats}
+
+
+def patch_cpk_in_iso(
+    orig_iso: Path,
+    out_iso: Path,
+    sdat_offset: int,
+    sdat_size: int,
+    replacements: dict[str, bytes],
+    progress=None,
+) -> dict:
+    """Patch one or more CPK files inside STABLE.SDAT embedded in a decrypted PS3 ISO."""
+    patches, new_total_size, cpk_stats = _compute_cpk_patches(orig_iso, replacements, base_offset=sdat_offset)
+    sdat_stats = patch_sdat_in_iso(
+        orig_iso,
+        out_iso,
+        sdat_offset,
+        sdat_size,
+        patches,
+        new_file_size=new_total_size,
+        progress=progress,
+    )
+    return {**cpk_stats, **sdat_stats}
 
 
 def main():

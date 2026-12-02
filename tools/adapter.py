@@ -363,8 +363,9 @@ def build_ps3_files_from_sdat(
     translations: dict[str, str],
     use_western_font: bool = False,
     pseudo: bool = False,
+    base_offset: int = 0,
 ) -> dict[str, bytes]:
-    """Read original text files directly from STABLE.SDAT in memory and apply translations."""
+    """Read original text files directly from STABLE.SDAT (standalone or inside an ISO) and apply translations."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from cpk import CpkArchive
     from sdat import SdatReader
@@ -372,7 +373,7 @@ def build_ps3_files_from_sdat(
     needed_fixed = {p.upper() for p in FIXED_TEXT_FILES}
     blobs: dict[str, bytes] = {}
     western_fonts: dict[str, bytes] = {}
-    with SdatReader(sdat_path) as sr:
+    with SdatReader(sdat_path, base_offset=base_offset) as sr:
         cpk = CpkArchive(sr)
         for e in cpk.entries:
             up = e["path"].upper()

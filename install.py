@@ -6,16 +6,17 @@ o desde una terminal:
 
     python3 install.py                                        menú interactivo
     python3 install.py --rom RUTA [--output SALIDA]           crea copia traducida
-    python3 install.py --rom RUTA --in-place                  parchea STABLE.SDAT con respaldo .bak
+    python3 install.py --rom RUTA --in-place                  parchea en sitio con respaldo .bak
     python3 install.py --rom RUTA --western-font              usa la fuente latina compacta del disco
 
 RUTA puede ser:
+  - una imagen .iso descifrada de PS3 (p. ej. *.iso o *.desc.iso),
   - la carpeta descomprimida del juego (la que contiene PS3_GAME/),
   - la carpeta PS3_GAME, o
   - el archivo PS3_GAME/USRDIR/MEDIA/STABLE.SDAT directamente.
 
 Por defecto, la copia original nunca se modifica: se crea al lado una copia
-traducida («NOMBRE (Español)» o «STABLE (Español).SDAT»).
+traducida («NOMBRE (Español).iso», «NOMBRE (Español)» o «STABLE (Español).SDAT»).
 """
 import argparse
 import json
@@ -47,7 +48,8 @@ else:
     sys.path.insert(0, str(BASE_DIR))
 
 from adapter import build_ps3_files_from_sdat, load_translations  # noqa: E402
-from cpk import patch_cpk_in_sdat  # noqa: E402
+from cpk import patch_cpk_in_iso, patch_cpk_in_sdat  # noqa: E402
+from iso import find_sdat_in_iso  # noqa: E402
 
 TRANSLATION_DIR = BASE_DIR / "translation"
 CONFIG = (Path(sys.executable).parent if FROZEN else Path(__file__).resolve().parent) / "install.json"
@@ -60,9 +62,10 @@ class Error(Exception):
 
 
 def _resolve_input(raw_path: Path) -> tuple[str, Path, Path]:
-    """Devuelve (modo, raiz_o_archivo, ruta_sdat).
+    """Devuelve (modo, raiz_o_archivo, ruta_sdat_o_iso).
 
     modo:
+      - 'iso': imagen .iso descifrada de PS3
       - 'game_dir': carpeta que contiene PS3_GAME/USRDIR/MEDIA/STABLE.SDAT
       - 'ps3_game': carpeta PS3_GAME directamente
       - 'sdat': archivo STABLE.SDAT directamente
@@ -72,11 +75,7 @@ def _resolve_input(raw_path: Path) -> tuple[str, Path, Path]:
         raise Error(f"no existe la ruta: {p}")
     if p.is_file():
         if p.suffix.lower() == ".iso":
-            raise Error(
-                "este archivo es una imagen .iso. Descomprímela primero en una carpeta "
-                "(por ejemplo con 7-Zip o PS3 ISO Tools) y arrastra aquí la carpeta resultante "
-                "o el archivo PS3_GAME/USRDIR/MEDIA/STABLE.SDAT."
-            )
+            return "iso", p, p
         return "sdat", p, p
     if p.is_dir():
         cand_root = p / SDAT_REL_FROM_ROOT
@@ -90,13 +89,19 @@ def _resolve_input(raw_path: Path) -> tuple[str, Path, Path]:
             return "sdat", cand_direct, cand_direct
         raise Error(
             f"no encontré PS3_GAME/USRDIR/MEDIA/STABLE.SDAT dentro de {p}. "
-            "Arrastra la carpeta descomprimida de NieR Replicant (PS3, BLJM60223) "
-            "o directamente el archivo STABLE.SDAT."
+            "Arrastra tu imagen .iso descifrada, la carpeta del juego (PS3_GAME) "
+            "o el archivo STABLE.SDAT."
         )
     raise Error(f"ruta no válida: {p}")
 
 
 def _default_output(mode: str, src: Path) -> Path:
+    if mode == "iso":
+        low = src.name.lower()
+        if low.endswith(".desc.iso"):
+            base = src.name[:-len(".desc.iso")]
+            return src.with_name(f"{base} (Español).iso")
+        return src.with_name(f"{src.stem} (Español){src.suffix}")
     if mode == "sdat":
         return src.with_name(f"{src.stem} (Español){src.suffix}")
     return src.with_name(f"{src.name} (Español)")
@@ -150,54 +155,94 @@ def patch_game(
         raise Error("la carpeta translation/ no contiene archivos de traducción")
     log(f"  {len(translations):,} líneas cargadas.".replace(",", "."))
 
-    log(f"Leyendo y validando {sdat_src.name}...")
+    sdat_offset = 0
+    sdat_size = 0
+    if mode == "iso":
+        log(f"Analizando imagen ISO {sdat_src.name}...")
+        sdat_offset, sdat_size = find_sdat_in_iso(sdat_src)
+        log(f"  STABLE.SDAT localizado en el .iso (offset {sdat_offset:#x}, {sdat_size / (1024 ** 3):.2f} GiB).")
+
+    log("Leyendo y validando STABLE.SDAT...")
     replacements = build_ps3_files_from_sdat(
         sdat_src,
         translations=translations,
         use_western_font=western_font,
+        base_offset=sdat_offset,
     )
     font_note = " + fuente latina compacta" if western_font else ""
     log(f"  {len(replacements)} archivos preparados en memoria{font_note}.")
 
-    if in_place:
-        if output:
-            raise Error("no se puede combinar --in-place con --output")
-        backup = sdat_src.with_name(sdat_src.name + ".bak")
-        if not backup.exists():
-            log(f"Creando respaldo del original en {backup.name}...")
-            shutil.copy2(sdat_src, backup)
+    if mode == "iso":
+        if in_place:
+            if output:
+                raise Error("no se puede combinar --in-place con --output")
+            backup = sdat_src.with_name(sdat_src.name + ".bak")
+            if not backup.exists():
+                log(f"Creando respaldo del .iso original en {backup.name}...")
+                shutil.copy2(sdat_src, backup)
+            else:
+                log(f"Respaldo original ya existente: {backup.name} (se conserva intacto).")
+            out_iso = sdat_src
         else:
-            log(f"Respaldo original ya existente: {backup.name} (se conserva intacto).")
-        out_sdat = sdat_src
-        result_path = src_root
+            out_iso = Path(output).expanduser() if output else _default_output(mode, src_root)
+            if out_iso.resolve() == src_root.resolve():
+                raise Error("la salida no puede sobrescribir el .iso original (usa --in-place si quieres reemplazarlo)")
+        log(f"Generando {out_iso.name} (tarda 1-2 minutos)...")
+        tmp_iso = out_iso.with_name(out_iso.name + ".tmp")
+        try:
+            stats = patch_cpk_in_iso(
+                sdat_src,
+                tmp_iso,
+                sdat_offset,
+                sdat_size,
+                replacements,
+                progress=_make_progress_printer("Escribiendo ISO traducida", log=log),
+            )
+            tmp_iso.replace(out_iso)
+        except BaseException:
+            tmp_iso.unlink(missing_ok=True)
+            raise
+        result_path = out_iso
     else:
-        dst = Path(output).expanduser() if output else _default_output(mode, src_root)
-        if dst.resolve() == src_root.resolve():
-            raise Error("la salida no puede sobrescribir la original (usa --in-place si quieres reemplazarla)")
-        if mode == "sdat":
-            out_sdat = dst
-            result_path = dst
+        if in_place:
+            if output:
+                raise Error("no se puede combinar --in-place con --output")
+            backup = sdat_src.with_name(sdat_src.name + ".bak")
+            if not backup.exists():
+                log(f"Creando respaldo del original en {backup.name}...")
+                shutil.copy2(sdat_src, backup)
+            else:
+                log(f"Respaldo original ya existente: {backup.name} (se conserva intacto).")
+            out_sdat = sdat_src
+            result_path = src_root
         else:
-            if dst.exists() and any(dst.iterdir()):
-                raise Error(f"la carpeta de destino ya existe y no está vacía: {dst}")
-            _copy_game_tree_without_sdat(src_root, dst, sdat_src, log=log)
-            rel_sdat = sdat_src.resolve().relative_to(src_root.resolve())
-            out_sdat = dst / rel_sdat
-            result_path = dst
+            dst = Path(output).expanduser() if output else _default_output(mode, src_root)
+            if dst.resolve() == src_root.resolve():
+                raise Error("la salida no puede sobrescribir la original (usa --in-place si quieres reemplazarla)")
+            if mode == "sdat":
+                out_sdat = dst
+                result_path = dst
+            else:
+                if dst.exists() and any(dst.iterdir()):
+                    raise Error(f"la carpeta de destino ya existe y no está vacía: {dst}")
+                _copy_game_tree_without_sdat(src_root, dst, sdat_src, log=log)
+                rel_sdat = sdat_src.resolve().relative_to(src_root.resolve())
+                out_sdat = dst / rel_sdat
+                result_path = dst
 
-    log("Generando STABLE.SDAT traducido (~4,1 GB, tarda 1-2 minutos)...")
-    tmp_sdat = out_sdat.with_name(out_sdat.name + ".tmp")
-    try:
-        stats = patch_cpk_in_sdat(
-            sdat_src,
-            tmp_sdat,
-            replacements,
-            progress=_make_progress_printer("Escribiendo STABLE.SDAT", log=log),
-        )
-        tmp_sdat.replace(out_sdat)
-    except BaseException:
-        tmp_sdat.unlink(missing_ok=True)
-        raise
+        log("Generando STABLE.SDAT traducido (~4,1 GB, tarda 1-2 minutos)...")
+        tmp_sdat = out_sdat.with_name(out_sdat.name + ".tmp")
+        try:
+            stats = patch_cpk_in_sdat(
+                sdat_src,
+                tmp_sdat,
+                replacements,
+                progress=_make_progress_printer("Escribiendo STABLE.SDAT", log=log),
+            )
+            tmp_sdat.replace(out_sdat)
+        except BaseException:
+            tmp_sdat.unlink(missing_ok=True)
+            raise
 
     log(
         f"Listo: {result_path}\n"
@@ -233,7 +278,7 @@ def menu(in_place: bool = False, western_font: bool = False) -> None:
     print("Crea una copia traducida de tu juego al lado de la original (la original no se toca).\n")
     cfg = load_config()
     rom = ask_path(
-        "Arrastra aquí la carpeta de tu juego (la que tiene PS3_GAME) o el archivo STABLE.SDAT y presiona Enter:",
+        "Arrastra aquí tu .iso descifrado, la carpeta del juego (PS3_GAME) o STABLE.SDAT y presiona Enter:",
         cfg.get("rom"),
     )
     if not rom:
@@ -257,13 +302,13 @@ def main() -> None:
     )
     p.add_argument(
         "--rom",
-        help="carpeta descomprimida del juego (con PS3_GAME/), carpeta PS3_GAME o archivo STABLE.SDAT",
+        help="imagen .iso descifrada, carpeta descomprimida del juego (con PS3_GAME/) o archivo STABLE.SDAT",
     )
     p.add_argument("--output", help="ruta de salida para la copia traducida")
     p.add_argument(
         "--in-place",
         action="store_true",
-        help="parchea STABLE.SDAT directamente (crea respaldo STABLE.SDAT.bak antes)",
+        help="parchea el archivo original directamente (crea respaldo .bak antes)",
     )
     p.add_argument(
         "--western-font",
