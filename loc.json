@@ -1,0 +1,24 @@
+{
+  "name": "NieR Replicant",
+  "source_language": "ja",
+  "target_language": "es",
+  "source": "../local/nier-replicant/source.jsonl",
+  "translation": "translation",
+  "work": "build/work/batches",
+  "sections": [
+    {
+      "name": "Interfaz",
+      "prefixes": []
+    }
+  ],
+  "excluded": [],
+  "codes": [
+    "\\{[^{}]*\\}",
+    "%[-+0-9.]*[sdifxXu]"
+  ],
+  "fixed_break": null,
+  "encoding": "cp932",
+  "spanish_checks": false,
+  "hooks": null,
+  "support": null
+}

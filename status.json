@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-02",
+ "status": "preparation",
+ "stage": "Prueba técnica",
+ "version": null,
+ "lines": 0,
+ "done": 0,
+ "sections": [],
+ "phases": [
+  {
+   "n": 0,
+   "name": "Decisiones",
+   "state": "done",
+   "note": null
+  },
+  {
+   "n": 1,
+   "name": "Prueba técnica",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 2,
+   "name": "Inventario y costo",
+   "state": "pending",
+   "note": "0 líneas"
+  },
+  {
+   "n": 3,
+   "name": "Glosario y fichas",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 4,
+   "name": "Set de oro",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 5,
+   "name": "Piloto",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 6,
+   "name": "Traducción",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 7,
+   "name": "Prueba en el juego",
+   "state": "pending",
+   "note": null
+  },
+  {
+   "n": 8,
+   "name": "Entrega",
+   "state": "pending",
+   "note": null
+  }
+ ],
+ "changes": []
+}
