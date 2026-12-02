@@ -53,7 +53,7 @@ Aquí no se agrega ninguna regla sin fuente. Los números borrados de la base de
 - **E-55** Tartamudeo: `P-Por favor`, con la mayúscula repetida si la palabra la lleva. [THL]
 - **E-56** Gritos en MAYÚSCULAS, como el original. [THL]
 - **E-57** Porcentajes y formatos numéricos: siguen la convención de *ver. 1.22*. [DECISIONS 2026-12-02]
-- **E-58** Comillas donde el original las usa para una cita. El punto final va fuera de las comillas; `?`, `!` y `...` van dentro si son de lo citado. Qué comillas se usan depende de la fuente del juego (TECH.md, T-5). [THL]
+- **E-58** Comillas donde el original las usa para una cita: se usan comillas rectas ASCII (`"..."`), coherentes con *ver. 1.22* y la fuente del juego (TECH.md, T-5). El punto final va fuera de las comillas; `?`, `!` y `...` van dentro si son de lo citado. [THL] [DECISIONS 2026-12-02]
 - **E-59** Lugares y términos comunes del juego van en minúscula a media frase. Llevan mayúscula al inicio de la oración, en las etiquetas de menú y mapa, y en los nombres propios. [THL]
 
 ## Método
