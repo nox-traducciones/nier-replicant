@@ -1,0 +1,894 @@
+{"key": "items/nier_text#2000000", "es": "Planta medicinal"}
+{"key": "items/nier_text#2000100", "es": "Bálsamo curativo"}
+{"key": "items/nier_text#2000200", "es": "Poción recuperadora"}
+{"key": "items/nier_text#2000300", "es": "Bálsamo curativo (grande)"}
+{"key": "items/nier_text#2000400", "es": "Poción recuperadora (pequeña)"}
+{"key": "items/nier_text#2000500", "es": "Poción recuperadora (mediana)"}
+{"key": "items/nier_text#2000600", "es": "Poción recuperadora (grande)"}
+{"key": "items/nier_text#2000700", "es": "Poción recuperadora (máx.)"}
+{"key": "items/nier_text#2001100", "es": "Elixir de salud (pequeño)"}
+{"key": "items/nier_text#2001200", "es": "Elixir de salud (mediano)"}
+{"key": "items/nier_text#2001300", "es": "Elixir de salud (grande)"}
+{"key": "items/nier_text#2001600", "es": "Salvavidas"}
+{"key": "items/nier_text#2002100", "es": "Gota de fuerza"}
+{"key": "items/nier_text#2002200", "es": "Cápsula de fuerza"}
+{"key": "items/nier_text#2002300", "es": "Gota de magia"}
+{"key": "items/nier_text#2002400", "es": "Cápsula de magia"}
+{"key": "items/nier_text#2002500", "es": "Gota de defensa"}
+{"key": "items/nier_text#2002600", "es": "Cápsula de defensa"}
+{"key": "items/nier_text#2002700", "es": "Gota de espíritu"}
+{"key": "items/nier_text#2002800", "es": "Cápsula de espíritu"}
+{"key": "items/nier_text#2003100", "es": "Hierba antídoto"}
+{"key": "items/nier_text#2003200", "es": "Hierba del eco"}
+{"key": "items/nier_text#2003300", "es": "Sales olorosas"}
+{"key": "items/nier_text#2004100", "es": "Fertilizante veloz"}
+{"key": "items/nier_text#2004200", "es": "Fertilizante de floración"}
+{"key": "items/nier_text#2004300", "es": "Fertilizante de abundancia"}
+{"key": "items/nier_text#2004600", "es": "Semilla de calabaza"}
+{"key": "items/nier_text#2004700", "es": "Semilla de sandía"}
+{"key": "items/nier_text#2004800", "es": "Semilla de melón"}
+{"key": "items/nier_text#2004900", "es": "Semilla de calabacino"}
+{"key": "items/nier_text#2005000", "es": "Semilla de tomate"}
+{"key": "items/nier_text#2005100", "es": "Semilla de berenjena"}
+{"key": "items/nier_text#2005200", "es": "Semilla de pimiento morrón"}
+{"key": "items/nier_text#2005300", "es": "Semilla de alubia"}
+{"key": "items/nier_text#2005400", "es": "Plantón de trigo"}
+{"key": "items/nier_text#2005500", "es": "Plantón de planta de arroz"}
+{"key": "items/nier_text#2005600", "es": "Bulbo de dalia"}
+{"key": "items/nier_text#2005700", "es": "Bulbo de tulipán"}
+{"key": "items/nier_text#2005800", "es": "Bulbo de fresia"}
+{"key": "items/nier_text#2005900", "es": "Semilla de luna roja"}
+{"key": "items/nier_text#2006000", "es": "Semilla de luna dorada"}
+{"key": "items/nier_text#2006100", "es": "Semilla de luna naranja"}
+{"key": "items/nier_text#2006200", "es": "Semilla de luna rosa"}
+{"key": "items/nier_text#2006300", "es": "Semilla de luna azul"}
+{"key": "items/nier_text#2006400", "es": "Semilla de luna añil"}
+{"key": "items/nier_text#2006500", "es": "Semilla de luna blanca"}
+{"key": "items/nier_text#2007100", "es": "Calabaza"}
+{"key": "items/nier_text#2007200", "es": "Sandía"}
+{"key": "items/nier_text#2007300", "es": "Melón"}
+{"key": "items/nier_text#2007400", "es": "Calabacino"}
+{"key": "items/nier_text#2007500", "es": "Tomate"}
+{"key": "items/nier_text#2007600", "es": "Berenjena"}
+{"key": "items/nier_text#2007700", "es": "Pimiento morrón"}
+{"key": "items/nier_text#2007800", "es": "Alubias"}
+{"key": "items/nier_text#2007900", "es": "Trigo"}
+{"key": "items/nier_text#2008000", "es": "Arroz"}
+{"key": "items/nier_text#2008100", "es": "Dalia"}
+{"key": "items/nier_text#2008200", "es": "Tulipán"}
+{"key": "items/nier_text#2008300", "es": "Fresia"}
+{"key": "items/nier_text#2008400", "es": "Flor lunar roja"}
+{"key": "items/nier_text#2008500", "es": "Flor lunar dorada"}
+{"key": "items/nier_text#2008600", "es": "Flor lunar naranja"}
+{"key": "items/nier_text#2008700", "es": "Flor lunar rosa"}
+{"key": "items/nier_text#2008800", "es": "Flor lunar azul"}
+{"key": "items/nier_text#2008900", "es": "Flor lunar añil"}
+{"key": "items/nier_text#2009000", "es": "Flor lunar blanca"}
+{"key": "items/nier_text#2010100", "es": "Lombriz marina"}
+{"key": "items/nier_text#2010200", "es": "Lombriz de tierra"}
+{"key": "items/nier_text#2010300", "es": "Señuelo"}
+{"key": "items/nier_text#2011100", "es": "Sardina"}
+{"key": "items/nier_text#2011200", "es": "Carpa"}
+{"key": "items/nier_text#2011300", "es": "Pez globo"}
+{"key": "items/nier_text#2011400", "es": "Besugo"}
+{"key": "items/nier_text#2011500", "es": "Tiburón"}
+{"key": "items/nier_text#2011600", "es": "Aguja azul"}
+{"key": "items/nier_text#2011700", "es": "Dunkleosteus"}
+{"key": "items/nier_text#2011800", "es": "Trucha arcoíris"}
+{"key": "items/nier_text#2011900", "es": "Lubina"}
+{"key": "items/nier_text#2012000", "es": "Pez gato gigante"}
+{"key": "items/nier_text#2012100", "es": "Pez real"}
+{"key": "items/nier_text#2012200", "es": "Hyneria"}
+{"key": "items/nier_text#2012300", "es": "Pez de arena"}
+{"key": "items/nier_text#2012400", "es": "Rizodóntido"}
+{"key": "items/nier_text#2012500", "es": "Pez chamán"}
+{"key": "items/nier_text#2013100", "es": "Planta acuática"}
+{"key": "items/nier_text#2013200", "es": "Madera seca"}
+{"key": "items/nier_text#2013300", "es": "Cubo oxidado"}
+{"key": "items/nier_text#2013400", "es": "Lata vacía"}
+{"key": "items/nier_text#2013800", "es": "Mineral de oro"}
+{"key": "items/nier_text#2013900", "es": "Mineral de plata"}
+{"key": "items/nier_text#2014000", "es": "Mineral de cobre"}
+{"key": "items/nier_text#2014100", "es": "Mineral de hierro"}
+{"key": "items/nier_text#2014200", "es": "Cristal"}
+{"key": "items/nier_text#2014300", "es": "Pirita"}
+{"key": "items/nier_text#2014400", "es": "Moldavita"}
+{"key": "items/nier_text#2014500", "es": "Meteorito"}
+{"key": "items/nier_text#2014600", "es": "Ámbar"}
+{"key": "items/nier_text#2014700", "es": "Fluorita"}
+{"key": "items/nier_text#2014800", "es": "Arcilla"}
+{"key": "items/nier_text#2015300", "es": "Bayas"}
+{"key": "items/nier_text#2015400", "es": "Helecho real"}
+{"key": "items/nier_text#2015500", "es": "Rama de árbol"}
+{"key": "items/nier_text#2015600", "es": "Tronco"}
+{"key": "items/nier_text#2015700", "es": "Caucho"}
+{"key": "items/nier_text#2015800", "es": "Yedra"}
+{"key": "items/nier_text#2015900", "es": "Liquen"}
+{"key": "items/nier_text#2016000", "es": "Seta"}
+{"key": "items/nier_text#2016100", "es": "Savia"}
+{"key": "items/nier_text#2016700", "es": "Carnero"}
+{"key": "items/nier_text#2016800", "es": "Carne de jabalí"}
+{"key": "items/nier_text#2016900", "es": "Lana"}
+{"key": "items/nier_text#2017000", "es": "Piel de jabalí"}
+{"key": "items/nier_text#2017100", "es": "Piel de lobo"}
+{"key": "items/nier_text#2017200", "es": "Colmillo de lobo"}
+{"key": "items/nier_text#2017300", "es": "Seda de araña gigante"}
+{"key": "items/nier_text#2017400", "es": "Colmillo de murciélago"}
+{"key": "items/nier_text#2017500", "es": "Ala de murciélago"}
+{"key": "items/nier_text#2017600", "es": "Carne de cabra"}
+{"key": "items/nier_text#2017700", "es": "Piel de cabra"}
+{"key": "items/nier_text#2017800", "es": "Carne de venado"}
+{"key": "items/nier_text#2017900", "es": "Seda de araña arcoíris"}
+{"key": "items/nier_text#2018000", "es": "Hígado de jabalí"}
+{"key": "items/nier_text#2018100", "es": "Pinza de escorpión"}
+{"key": "items/nier_text#2018200", "es": "Cola de escorpión"}
+{"key": "items/nier_text#2018300", "es": "Tablero metálico dentado"}
+{"key": "items/nier_text#2018400", "es": "Tornillo pasado de rosca"}
+{"key": "items/nier_text#2018500", "es": "Lente rota"}
+{"key": "items/nier_text#2018600", "es": "Cable cortado"}
+{"key": "items/nier_text#2018700", "es": "Brazo roto"}
+{"key": "items/nier_text#2018800", "es": "Antena rota"}
+{"key": "items/nier_text#2018900", "es": "Motor estropeado"}
+{"key": "items/nier_text#2019000", "es": "Batería rota"}
+{"key": "items/nier_text#2019100", "es": "Interruptor misterioso"}
+{"key": "items/nier_text#2019200", "es": "Engranaje grande"}
+{"key": "items/nier_text#2019300", "es": "Aleación de titanio"}
+{"key": "items/nier_text#2019400", "es": "Aleación de memoria"}
+{"key": "items/nier_text#2019500", "es": "Pila de óxido"}
+{"key": "items/nier_text#2019600", "es": "Aceite de máquina"}
+{"key": "items/nier_text#2020100", "es": "Collar abandonado"}
+{"key": "items/nier_text#2020200", "es": "Anillo retorcido"}
+{"key": "items/nier_text#2020300", "es": "Pendiente roto"}
+{"key": "items/nier_text#2020400", "es": "Gargantilla hermosa"}
+{"key": "items/nier_text#2020500", "es": "Arete metálico"}
+{"key": "items/nier_text#2020600", "es": "Brazalete apagado"}
+{"key": "items/nier_text#2020700", "es": "Guía técnica"}
+{"key": "items/nier_text#2020800", "es": "Libro mugroso"}
+{"key": "items/nier_text#2020900", "es": "Diccionario gordo"}
+{"key": "items/nier_text#2021000", "es": "Libro cerrado"}
+{"key": "items/nier_text#2021100", "es": "Libro para colorear usado"}
+{"key": "items/nier_text#2021200", "es": "Libro de texto antiguo"}
+{"key": "items/nier_text#2021300", "es": "Bolsa sucia"}
+{"key": "items/nier_text#2021400", "es": "Sombrero llamativo"}
+{"key": "items/nier_text#2021500", "es": "Guantes de piel"}
+{"key": "items/nier_text#2021600", "es": "Pañuelo de seda"}
+{"key": "items/nier_text#2021700", "es": "Botas de piel"}
+{"key": "items/nier_text#2021800", "es": "Máquina compleja"}
+{"key": "items/nier_text#2021900", "es": "Máquina elaborada"}
+{"key": "items/nier_text#2022000", "es": "Máquina simple"}
+{"key": "items/nier_text#2022100", "es": "Reloj parado"}
+{"key": "items/nier_text#2022200", "es": "Reloj de pulsera roto"}
+{"key": "items/nier_text#2022300", "es": "Cuchillo de cocina oxidado"}
+{"key": "items/nier_text#2022400", "es": "Sierra rota"}
+{"key": "items/nier_text#2022500", "es": "Bate de metal dentado"}
+{"key": "items/nier_text#2022700", "es": "Concha"}
+{"key": "items/nier_text#2022800", "es": "Gasterópodo"}
+{"key": "items/nier_text#2022900", "es": "Bivalvo"}
+{"key": "items/nier_text#2023000", "es": "Alga"}
+{"key": "items/nier_text#2023100", "es": "Botella vacía"}
+{"key": "items/nier_text#2023200", "es": "Madera a la deriva"}
+{"key": "items/nier_text#2023300", "es": "Perla"}
+{"key": "items/nier_text#2023400", "es": "Perla negra"}
+{"key": "items/nier_text#2023500", "es": "Cangrejo"}
+{"key": "items/nier_text#2023600", "es": "Estrella de mar"}
+{"key": "items/nier_text#2024200", "es": "Huevo de tortuga marina"}
+{"key": "items/nier_text#2024300", "es": "Cerámica rota"}
+{"key": "items/nier_text#2024400", "es": "Rosa del desierto"}
+{"key": "items/nier_text#2024500", "es": "Huevo gigante"}
+{"key": "items/nier_text#2024600", "es": "Acero de Damasco"}
+{"key": "items/nier_text#2024700", "es": "Huevo de águila"}
+{"key": "items/nier_text#2024800", "es": "Huevo de gallina"}
+{"key": "items/nier_text#2025000", "es": "Cola de ratón"}
+{"key": "items/nier_text#2025100", "es": "Cola de lagarto"}
+{"key": "items/nier_text#2025501", "es": "Asta de ciervo"}
+{"key": "items/nier_text#2025502", "es": "Llave de luz"}
+{"key": "items/nier_text#2025503", "es": "Llave de oscuridad"}
+{"key": "items/nier_text#2025504", "es": "Fresia exprimida"}
+{"key": "items/nier_text#2025505", "es": "Maceta de fresia"}
+{"key": "items/nier_text#2025506", "es": "Fresia (entrega)"}
+{"key": "items/nier_text#2025507", "es": "Montón de chatarra"}
+{"key": "items/nier_text#2025508", "es": "Moneda de oro antigua"}
+{"key": "items/nier_text#2025509", "es": "Mapa marcado"}
+{"key": "items/nier_text#2025510", "es": "Llave de tarjeta AA"}
+{"key": "items/nier_text#2025511", "es": "Llave de tarjeta KA"}
+{"key": "items/nier_text#2025512", "es": "Llave de tarjeta SA"}
+{"key": "items/nier_text#2025513", "es": "Llave de tarjeta TA"}
+{"key": "items/nier_text#2025514", "es": "Llave de tarjeta NA"}
+{"key": "items/nier_text#2025515", "es": "Llave de tarjeta HA"}
+{"key": "items/nier_text#2025516", "es": "Llave de tarjeta MA"}
+{"key": "items/nier_text#2025517", "es": "Llave de tarjeta YA"}
+{"key": "items/nier_text#2025518", "es": "Llave de tarjeta RA"}
+{"key": "items/nier_text#2025519", "es": "Llave de tarjeta WA"}
+{"key": "items/nier_text#2025600", "es": "Llave de luna"}
+{"key": "items/nier_text#2025700", "es": "Llave de estrella"}
+{"key": "items/nier_text#2025800", "es": "Harina fina"}
+{"key": "items/nier_text#2025900", "es": "Harina gruesa"}
+{"key": "items/nier_text#2026000", "es": "Frasco de perfume"}
+{"key": "items/nier_text#2026100", "es": "Paquete de cartero"}
+{"key": "items/nier_text#2026200", "es": "Carta de amor"}
+{"key": "items/nier_text#2026300", "es": "Filtro de agua"}
+{"key": "items/nier_text#2026400", "es": "Brújula real"}
+{"key": "items/nier_text#2026500", "es": "Musgo de vapor"}
+{"key": "items/nier_text#2026600", "es": "Seda de araña del valle"}
+{"key": "items/nier_text#2026700", "es": "Guía de fauna"}
+{"key": "items/nier_text#2026800", "es": "Guía de minerales"}
+{"key": "items/nier_text#2026900", "es": "Guía botánica"}
+{"key": "items/nier_text#2027000", "es": "Libro rojo"}
+{"key": "items/nier_text#2027100", "es": "Libro azul"}
+{"key": "items/nier_text#2027200", "es": "Elixir de señora"}
+{"key": "items/nier_text#2027300", "es": "Elixir de señora+"}
+{"key": "items/nier_text#2027400", "es": "Paquete para Nido del Águila"}
+{"key": "items/nier_text#2027500", "es": "Paquete para Ciudad Costera"}
+{"key": "items/nier_text#2027600", "es": "Libro de cocina"}
+{"key": "items/nier_text#2027700", "es": "Paquete para Fachada"}
+{"key": "items/nier_text#2027800", "es": "Hierbas de Max"}
+{"key": "items/nier_text#2027900", "es": "Mercancía a la deriva"}
+{"key": "items/nier_text#2028000", "es": "Mercancía a la deriva 2"}
+{"key": "items/nier_text#2028100", "es": "Mercancía a la deriva 3"}
+{"key": "items/nier_text#2028200", "es": "Mercancía a la deriva 4"}
+{"key": "items/nier_text#2028300", "es": "Paquete antiguo"}
+{"key": "items/nier_text#2028400", "es": "Lágrima de sirena"}
+{"key": "items/nier_text#2028500", "es": "Hoja de mandrágora"}
+{"key": "items/nier_text#2028600", "es": "Estimulante"}
+{"key": "items/nier_text#2028700", "es": "Aceite de sapo"}
+{"key": "items/nier_text#2028800", "es": "Quitasueño"}
+{"key": "items/nier_text#2028900", "es": "Antídoto"}
+{"key": "items/nier_text#2029000", "es": "Brazalete de oro"}
+{"key": "items/nier_text#2029100", "es": "Cuchillo de cocina selecto"}
+{"key": "items/nier_text#2029200", "es": "Piezas de ascensor"}
+{"key": "items/nier_text#2029300", "es": "Mapa del tesoro sucio"}
+{"key": "items/nier_text#2029400", "es": "Mapa del tesoro restaurado"}
+{"key": "items/nier_text#2029500", "es": "Pasador de jade"}
+{"key": "items/nier_text#2029600", "es": "Lista de empleados"}
+{"key": "items/nier_text#2029700", "es": "Caja fuerte pequeña"}
+{"key": "items/nier_text#2029800", "es": "Llave de caja fuerte"}
+{"key": "items/nier_text#2029900", "es": "Raíz de árbol enorme"}
+{"key": "items/nier_text#2030000", "es": "Ojo de poder"}
+{"key": "items/nier_text#2030100", "es": "Lazo"}
+{"key": "items/nier_text#2030200", "es": "Lazo de Yonah"}
+{"key": "items/nier_text#2030300", "es": "Llave de bronce"}
+{"key": "items/nier_text#2030400", "es": "Llave de latón"}
+{"key": "items/nier_text#2030500", "es": "Colmillo de jabalí"}
+{"key": "items/nier_text#2030600", "es": "Guía del agricultor"}
+{"key": "items/nier_text#2032000", "es": "\"Mira al cielo\""}
+{"key": "items/nier_text#2032100", "es": "\"No te esfuerces tanto\""}
+{"key": "items/nier_text#2032200", "es": "\"¡Mi cumpleaños!\""}
+{"key": "items/nier_text#2032300", "es": "Carta de amor, 12/2/3340"}
+{"key": "items/nier_text#2032400", "es": "Carta de amor, 28/3/3340"}
+{"key": "items/nier_text#2032500", "es": "Carta de amor, 1/5/3340"}
+{"key": "items/nier_text#2032600", "es": "Carta del alcalde"}
+{"key": "items/nier_text#2032700", "es": "La petición del cartero"}
+{"key": "items/nier_text#2032800", "es": "El agradecimiento del cartero"}
+{"key": "items/nier_text#2032900", "es": "Invitación de un extraño"}
+{"key": "items/nier_text#2033000", "es": "Aviso de gran reapertura"}
+{"key": "items/nier_text#2033100", "es": "Invitación de boda"}
+{"key": "items/nier_text#2033200", "es": "Carta del rey"}
+{"key": "items/nier_text#2033300", "es": "Registro de investigación subterránea 1"}
+{"key": "items/nier_text#2033400", "es": "Registro de investigación subterránea 2"}
+{"key": "items/nier_text#2033500", "es": "Registro de investigación subterránea 3"}
+{"key": "items/nier_text#2033600", "es": "Registro de investigación subterránea 4"}
+{"key": "items/nier_text#2033700", "es": "Carta para el jefe"}
+{"key": "items/nier_text#2033800", "es": "Carta para la armería de los hermanos"}
+{"key": "items/nier_text#2033900", "es": "Carta a Popola"}
+{"key": "items/nier_text#2034000", "es": "Carta para un amante lejano"}
+{"key": "items/nier_text#2034100", "es": "Carta de Emil"}
+{"key": "items/nier_text#2034200", "es": "Notificación de mejora de arma"}
+{"key": "items/nier_text#2034300", "es": "Carta del jefe de Nido del Águila"}
+{"key": "items/nier_text#2035200", "es": "Informe del proyecto Gestalt 0923"}
+{"key": "items/nier_text#2035300", "es": "Informe del proyecto Gestalt 9182"}
+{"key": "items/nier_text#2035400", "es": "Informe del proyecto Gestalt 10432"}
+{"key": "items/nier_text#2035500", "es": "Informe del proyecto Gestalt 11242"}
+{"key": "items/nier_text#2051200", "es": "Mapamundi"}
+{"key": "items/nier_text#2051500", "es": "Mapa de la aldea de <NIER>"}
+{"key": "items/nier_text#2051600", "es": "Mapa de área de Santuario Perdido"}
+{"key": "items/nier_text#2051700", "es": "Mapa del Santuario Perdido"}
+{"key": "items/nier_text#2051800", "es": "Mapa del Nido del Águila"}
+{"key": "items/nier_text#2051900", "es": "Mapa de Ciudad Costera"}
+{"key": "items/nier_text#2052000", "es": "Mapa del desierto"}
+{"key": "items/nier_text#2052100", "es": "Mapa de Fachada"}
+{"key": "items/nier_text#2052200", "es": "Mapa del Templo Árido"}
+{"key": "items/nier_text#2052300", "es": "Mapa de área de la chatarrería"}
+{"key": "items/nier_text#2052400", "es": "Mapa de la chatarrería"}
+{"key": "items/nier_text#2052500", "es": "Mapa de la mansión"}
+{"key": "items/nier_text#2052600", "es": "Mapa del Bosque de las Leyendas"}
+{"key": "items/nier_text#2052700", "es": "Mapa de las instalaciones subterráneas"}
+{"key": "items/nier_text#2052900", "es": "Mapa del castillo del Señor de las sombras"}
+{"key": "items/nier_text#2053100", "es": "Mapa de las llanuras del norte"}
+{"key": "items/nier_text#2053200", "es": "Mapa de las llanuras del sur"}
+{"key": "items/nier_text#2053300", "es": "Mapa de la carretera del este"}
+{"key": "items/nier_text#2053500", "es": "Mapa de Tokio"}
+{"key": "items/nier_text#2200000", "es": "Recupera hasta el 30 % de los PV del usuario."}
+{"key": "items/nier_text#2200100", "es": "Recupera hasta el 60 % de los PV del usuario."}
+{"key": "items/nier_text#2200200", "es": "Recupera todos los PV del usuario."}
+{"key": "items/nier_text#2200300", "es": "Recupera hasta 200 PV del usuario."}
+{"key": "items/nier_text#2200400", "es": "Recupera hasta el 10 % de los PV del usuario."}
+{"key": "items/nier_text#2200500", "es": "Recupera hasta el 30 % de los PV del usuario."}
+{"key": "items/nier_text#2200600", "es": "Recupera hasta el 50 % de los PV del usuario."}
+{"key": "items/nier_text#2200700", "es": "Recupera hasta el 100 % de los PV del usuario."}
+{"key": "items/nier_text#2201100", "es": "Recupera 2 PV cada tres segundos durante dos minutos."}
+{"key": "items/nier_text#2201200", "es": "Recupera 5 PV cada tres segundos durante dos minutos."}
+{"key": "items/nier_text#2201300", "es": "Recupera 10 PV cada tres segundos durante dos minutos."}
+{"key": "items/nier_text#2201600", "es": "Revive a un personaje con todos sus PV. Uso automático después de morir."}
+{"key": "items/nier_text#2202100", "es": "Los ataques físicos causan daño doble durante 30 segundos."}
+{"key": "items/nier_text#2202200", "es": "Los ataques físicos causan daño doble durante 60 segundos."}
+{"key": "items/nier_text#2202300", "es": "Los ataques mágicos causan daño doble durante 30 segundos."}
+{"key": "items/nier_text#2202400", "es": "Los ataques mágicos causan daño doble durante 60 segundos."}
+{"key": "items/nier_text#2202500", "es": "Reduce a la mitad el daño de los ataques físicos durante 30 segundos."}
+{"key": "items/nier_text#2202600", "es": "Reduce a la mitad el daño de los ataques físicos durante 60 segundos."}
+{"key": "items/nier_text#2202700", "es": "Reduce a la mitad el daño de los ataques mágicos durante 30 segundos."}
+{"key": "items/nier_text#2202800", "es": "Reduce a la mitad el daño de los ataques mágicos durante 60 segundos."}
+{"key": "items/nier_text#2203100", "es": "Cura el veneno."}
+{"key": "items/nier_text#2203200", "es": "Te permite volver a usar magia."}
+{"key": "items/nier_text#2203300", "es": "Un agente con un olor fortísimo que reanima a los aliados inconscientes."}
+{"key": "items/nier_text#2204100", "es": "Aumenta la velocidad de crecimiento, lo que permite recoger la cosecha antes."}
+{"key": "items/nier_text#2204200", "es": "Aumenta la duración de los periodos de floración y cosecha."}
+{"key": "items/nier_text#2204300", "es": "Aumenta el rendimiento de una cosecha."}
+{"key": "items/nier_text#2204600", "es": "Una semilla de calabaza que puedes plantar en el terreno."}
+{"key": "items/nier_text#2204700", "es": "Una semilla de sandía que puedes plantar en el terreno."}
+{"key": "items/nier_text#2204800", "es": "Una semilla de melón que puedes plantar en el terreno."}
+{"key": "items/nier_text#2204900", "es": "Una semilla de calabacino que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205000", "es": "Una semilla de tomate que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205100", "es": "Una semilla de berenjena que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205200", "es": "Una semilla de pimiento morrón que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205300", "es": "Una semilla de alubia que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205400", "es": "Un plantón de trigo que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205500", "es": "Un plantón de planta de arroz que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205600", "es": "Un bulbo de dalia que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205700", "es": "Un bulbo de tulipán que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205800", "es": "Un bulbo de fresia que puedes plantar en el terreno."}
+{"key": "items/nier_text#2205900", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2206000", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2206100", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2206200", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2206300", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2206400", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2206500", "es": "Una semilla de luna que puedes plantar en el terreno."}
+{"key": "items/nier_text#2207100", "es": "Una fruta de color naranja que se usa a menudo para decorar durante\nlos meses de invierno."}
+{"key": "items/nier_text#2207200", "es": "Los niños suelen hacer concursos de escupir con las semillas de esta fruta."}
+{"key": "items/nier_text#2207300", "es": "Una fruta de olor dulce que es muy popular entre las señoras mayores."}
+{"key": "items/nier_text#2207400", "es": "Mucha gente lo deja hueco para usarlo como recipiente de agua."}
+{"key": "items/nier_text#2207500", "es": "Una hortaliza que vale tanto para comérsela como para arrojársela\na algún mal cantante."}
+{"key": "items/nier_text#2207600", "es": "Una fruta suave y de color oscuro que vuelve locos a los vegetarianos."}
+{"key": "items/nier_text#2207700", "es": "Una hortaliza con un sabor amargo. A casi todos los niños\nles da pavor."}
+{"key": "items/nier_text#2207800", "es": "Según la tradición antigua, se puede hacer música con ella."}
+{"key": "items/nier_text#2207900", "es": "Se utiliza para hacer pan, pero también se come tal cual en tiempos de escasez."}
+{"key": "items/nier_text#2208000", "es": "Algunos paisanos lo cocinan y se lo comen, otros lo utilizan para elaborar\nsu propio vino."}
+{"key": "items/nier_text#2208100", "es": "Una bonita flor con una larga y rica historia."}
+{"key": "items/nier_text#2208200", "es": "Una flor que soporta el frío. Antes se utilizaba como unidad\nmonetaria."}
+{"key": "items/nier_text#2208300", "es": "Flores muy populares entre las señoritas. ¡No te presentes a una cita\nsin una de estas!"}
+{"key": "items/nier_text#2208400", "es": "Una flor de luna roja. Úsala para restaurar el 30 % de tus PV."}
+{"key": "items/nier_text#2208500", "es": "Una flor de luna dorada. Úsala para restaurar el 30 % de tus PV."}
+{"key": "items/nier_text#2208600", "es": "Una flor de luna naranja. Úsala para restaurar el 60 % de tus PV."}
+{"key": "items/nier_text#2208700", "es": "Una flor de luna rosa. Úsala para restaurar el 60 % de tus PV."}
+{"key": "items/nier_text#2208800", "es": "Una flor de luna azul. Úsala para restaurar el 30 % de tus PV."}
+{"key": "items/nier_text#2208900", "es": "Una flor de luna añil. Úsala para restaurar el 60 % de tus PV."}
+{"key": "items/nier_text#2209000", "es": "Una flor de luna blanca extremadamente rara.\nTambién se la conoce como Lágrima lunar.\nÚsala para recuperar todos tus PV."}
+{"key": "items/nier_text#2210100", "es": "A los peces de agua salada les encanta este cebo. Úsalo en el lugar adecuado para pescar."}
+{"key": "items/nier_text#2210200", "es": "A los peces de agua dulce les encanta este cebo. Úsalo en el lugar adecuado para pescar."}
+{"key": "items/nier_text#2210300", "es": "Aparejo de pesca. Úsalo en el lugar adecuado para pescar."}
+{"key": "items/nier_text#2211100", "es": "Un pez común de agua salada que también puede utilizarse como cebo."}
+{"key": "items/nier_text#2211200", "es": "Un popular pez de agua dulce que también puede utilizarse como cebo."}
+{"key": "items/nier_text#2211300", "es": "Un pez de agua salada tóxico. Las partes que no son letales están deliciosas."}
+{"key": "items/nier_text#2211400", "es": "Un pez de agua salada muy preciado que se come en ocasiones especiales. "}
+{"key": "items/nier_text#2211500", "es": "Un pez de agua salada famoso por su ferocidad."}
+{"key": "items/nier_text#2211600", "es": "Un pez de agua salada de gran tamaño con una mandíbula en forma de espada."}
+{"key": "items/nier_text#2211700", "es": "Un pez de agua salada legendario considerado a menudo como un fósil viviente."}
+{"key": "items/nier_text#2211800", "es": "Un pez de agua dulce de colores vivos."}
+{"key": "items/nier_text#2211900", "es": "Un pez de agua dulce que se encuentra con mucha frecuencia."}
+{"key": "items/nier_text#2212000", "es": "Un pez de agua dulce famoso por sus bigotes felinos."}
+{"key": "items/nier_text#2212100", "es": "Un pez de agua dulce cuyas huevas son muy apreciadas en la cocina gourmet."}
+{"key": "items/nier_text#2212200", "es": "Un pez de agua dulce legendario que existe desde hace miles de años."}
+{"key": "items/nier_text#2212300", "es": "Un crustáceo singular que disfruta escarbando en la arena."}
+{"key": "items/nier_text#2212400", "es": "Un pez extraño que puede sobrevivir en tierra durante cortos periodos de tiempo."}
+{"key": "items/nier_text#2212500", "es": "Un pez de agua salada atrapado en la ensenada.\nSe cuenta que si te lo comes entero, incluidas las vísceras,\naporta muchos beneficios... ¡Pero las vísceras saben a rayos!"}
+{"key": "items/nier_text#2213100", "es": "Una especie vegetal que vive en el agua."}
+{"key": "items/nier_text#2213200", "es": "Una rama de árbol rota."}
+{"key": "items/nier_text#2213300", "es": "Un cubo oxidado hecho de aleaciones de metal raras y valiosas."}
+{"key": "items/nier_text#2213400", "es": "Una lata vacía hecha de aleaciones de metal raras y valiosas."}
+{"key": "items/nier_text#2213800", "es": "Oro extraído de la tierra."}
+{"key": "items/nier_text#2213900", "es": "Plata extraída de la tierra."}
+{"key": "items/nier_text#2214000", "es": "Cobre extraído de la tierra."}
+{"key": "items/nier_text#2214100", "es": "Hierro extraído de la tierra."}
+{"key": "items/nier_text#2214200", "es": "Roca de cristal extraída de la tierra."}
+{"key": "items/nier_text#2214300", "es": "Una piedra extraída que lanza chispas al ser golpeada."}
+{"key": "items/nier_text#2214400", "es": "Una piedra extraída que puede tallarse para formar una bonita joya verde."}
+{"key": "items/nier_text#2214500", "es": "Un meteorito extraído de la tierra."}
+{"key": "items/nier_text#2214600", "es": "Una joya translúcida hecha de savia fosilizada."}
+{"key": "items/nier_text#2214700", "es": "Una piedra extraída que reluce cuando se expone a la luz."}
+{"key": "items/nier_text#2214800", "es": "Material versátil utilizado en alfarería y construcción."}
+{"key": "items/nier_text#2215300", "es": "Bayas caídas de un árbol."}
+{"key": "items/nier_text#2215400", "es": "Un tipo de helecho con brotes comestibles."}
+{"key": "items/nier_text#2215500", "es": "Una rama de árbol con un tamaño perfecto."}
+{"key": "items/nier_text#2215600", "es": "Madera procesada lista para ser utilizada."}
+{"key": "items/nier_text#2215700", "es": "Una sustancia elástica que se obtiene de los árboles."}
+{"key": "items/nier_text#2215800", "es": "Una planta trepadora. Se utiliza a menudo para cuerdas."}
+{"key": "items/nier_text#2215900", "es": "Una planta que retiene agua y se utiliza para decorar y como fertilizante."}
+{"key": "items/nier_text#2216000", "es": "Un hongo multiusos que se encuentra en la base de los árboles."}
+{"key": "items/nier_text#2216100", "es": "Un líquido pegajoso que segregan los troncos de los árboles."}
+{"key": "items/nier_text#2216700", "es": "La sabrosa pierna de una oveja."}
+{"key": "items/nier_text#2216800", "es": "La sabrosa pierna de un jabalí."}
+{"key": "items/nier_text#2216900", "es": "Lana mullida de una oveja."}
+{"key": "items/nier_text#2217000", "es": "La piel de un jabalí."}
+{"key": "items/nier_text#2217100", "es": "La piel de un lobo."}
+{"key": "items/nier_text#2217200", "es": "Un colmillo afilado obtenido de un lobo."}
+{"key": "items/nier_text#2217300", "es": "Hilo obtenido de una araña gigante."}
+{"key": "items/nier_text#2217400", "es": "El colmillo minúsculo de un murciélago."}
+{"key": "items/nier_text#2217500", "es": "El ala de un murciélago."}
+{"key": "items/nier_text#2217600", "es": "La pierna no especialmente sabrosa de una cabra."}
+{"key": "items/nier_text#2217700", "es": "La piel de una cabra."}
+{"key": "items/nier_text#2217800", "es": "La sabrosa pierna de un ciervo."}
+{"key": "items/nier_text#2217900", "es": "Hilo multicolor de una araña gigante."}
+{"key": "items/nier_text#2218000", "es": "Un remedio popular para el dolor de estómago y la resaca."}
+{"key": "items/nier_text#2218100", "es": "Una resistente pinza de escorpión."}
+{"key": "items/nier_text#2218200", "es": "La cola venenosa de un escorpión."}
+{"key": "items/nier_text#2218300", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2218400", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2218500", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2218600", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2218700", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2218800", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2218900", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2219000", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2219100", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2219200", "es": "Una pieza de una máquina."}
+{"key": "items/nier_text#2219300", "es": "Una pieza de una máquina hecha de un metal extremadamente raro."}
+{"key": "items/nier_text#2219400", "es": "Una pieza de una máquina hecha de un metal extremadamente raro."}
+{"key": "items/nier_text#2219500", "es": "Una pieza de una máquina oxidada a conciencia."}
+{"key": "items/nier_text#2219600", "es": "Aceite que goteaba de una máquina."}
+{"key": "items/nier_text#2220100", "es": "Un collar que dejó caer una Sombra."}
+{"key": "items/nier_text#2220200", "es": "Un anillo que dejó caer una Sombra."}
+{"key": "items/nier_text#2220300", "es": "Un pendiente que dejó caer una Sombra."}
+{"key": "items/nier_text#2220400", "es": "Un collar corto que dejó caer una Sombra."}
+{"key": "items/nier_text#2220500", "es": "Un pendiente que dejó caer una Sombra."}
+{"key": "items/nier_text#2220600", "es": "Un brazalete que dejó caer una Sombra."}
+{"key": "items/nier_text#2220700", "es": "Un libro técnico escrito en un idioma indescifrable."}
+{"key": "items/nier_text#2220800", "es": "Un libro demasiado sucio y estropeado para poder leerlo."}
+{"key": "items/nier_text#2220900", "es": "Un libro grueso lleno de palabras rebuscadas."}
+{"key": "items/nier_text#2221000", "es": "Un álbum de fotos con páginas pegadas entre sí."}
+{"key": "items/nier_text#2221100", "es": "Un libro ilustrado garabateado."}
+{"key": "items/nier_text#2221200", "es": "Un libro de texto rasgado."}
+{"key": "items/nier_text#2221300", "es": "Una bolsa sucia y gastada."}
+{"key": "items/nier_text#2221400", "es": "Un sombrero sofisticado."}
+{"key": "items/nier_text#2221500", "es": "Guantes de piel agrietados y rígidos."}
+{"key": "items/nier_text#2221600", "es": "Un pañuelo de seda desgastado."}
+{"key": "items/nier_text#2221700", "es": "Botas de piel de suela gruesa y fabricación excelente."}
+{"key": "items/nier_text#2221800", "es": "Una máquina compleja sin una función clara."}
+{"key": "items/nier_text#2221900", "es": "Una máquina elaborada sin una función clara."}
+{"key": "items/nier_text#2222000", "es": "Una máquina tan simple que resulta imposible imaginar para qué sirve."}
+{"key": "items/nier_text#2222100", "es": "Un reloj inutilizable."}
+{"key": "items/nier_text#2222200", "es": "Un reloj que ya no da la hora."}
+{"key": "items/nier_text#2222300", "es": "Un cuchillo de cocina oxidado que tiene el filo serrado estropeado."}
+{"key": "items/nier_text#2222400", "es": "Una sierra a la que le faltan demasiados dientes para poder usarse."}
+{"key": "items/nier_text#2222500", "es": "Un llamativo bate de metal dentado."}
+{"key": "items/nier_text#2222700", "es": "Una concha arrastrada hasta la orilla."}
+{"key": "items/nier_text#2222800", "es": "Un gasterópodo marino. Delicioso en un buen guiso."}
+{"key": "items/nier_text#2222900", "es": "Un bivalvo marino. Suele utilizarse en recetas sencillas."}
+{"key": "items/nier_text#2223000", "es": "Alga marina. Producto básico de cocina."}
+{"key": "items/nier_text#2223100", "es": "Una botella vacía arrastrada hasta la orilla."}
+{"key": "items/nier_text#2223200", "es": "Madera vieja arrastrada hasta la orilla."}
+{"key": "items/nier_text#2223300", "es": "Una perla reluciente."}
+{"key": "items/nier_text#2223400", "es": "Perla enorme y valiosa con revestimiento negro."}
+{"key": "items/nier_text#2223500", "es": "Un animal que vive en el mar. ¡Mucho cuidado con sus pinzas!"}
+{"key": "items/nier_text#2223600", "es": "Una criatura marina con varias extremidades."}
+{"key": "items/nier_text#2224200", "es": "Un objeto poco común que se encontró en el mar."}
+{"key": "items/nier_text#2224300", "es": "Un objeto poco común extraído mientras se excavaba en busca de minerales."}
+{"key": "items/nier_text#2224400", "es": "Un objeto poco común que se encontró en el desierto."}
+{"key": "items/nier_text#2224500", "es": "Un huevo poco común demasiado grande para provenir de una gallina."}
+{"key": "items/nier_text#2224600", "es": "Un objeto poco común que se encontró en la chatarrería."}
+{"key": "items/nier_text#2224700", "es": "Un huevo de águila del valle."}
+{"key": "items/nier_text#2224800", "es": "Un simple huevo de gallina que se encuentra en determinadas zonas."}
+{"key": "items/nier_text#2225000", "es": "Una cola de ratón enroscada."}
+{"key": "items/nier_text#2225100", "es": "Una cola de reptil que todavía se retuerce."}
+{"key": "items/nier_text#2225501", "es": "El asta de un ciervo arrancada cuando todavía estaba en desarrollo.\nSe utiliza en medicamentos."}
+{"key": "items/nier_text#2225502", "es": "Una llave que se encontró en la mansión. Tiene la palabra \"luz\" escrita en ella. "}
+{"key": "items/nier_text#2225503", "es": "Una llave que se encontró en la mansión. Tiene la palabra \"oscuridad\" escrita en ella. "}
+{"key": "items/nier_text#2225504", "es": "Una fresia exprimida que dejó caer una Sombra."}
+{"key": "items/nier_text#2225505", "es": "Una maceta con una fresia lista para entregar en Nido del Águila."}
+{"key": "items/nier_text#2225506", "es": "Una Fresia lista para entregar en Fachada."}
+{"key": "items/nier_text#2225507", "es": "Un montón de chatarra. Este es el \"tesoro\" que indicaba el mapa."}
+{"key": "items/nier_text#2225508", "es": "Una moneda de oro puro. Sirve para comerciar con otras naciones."}
+{"key": "items/nier_text#2225509", "es": "Un mapa redactado con caracteres antiguos. Está demasiado gastado para descifrarlo."}
+{"key": "items/nier_text#2225510", "es": "Una llave de tarjeta con una marca que indica \"AA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225511", "es": "Una llave de tarjeta con una marca que indica \"KA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225512", "es": "Una llave de tarjeta con una marca que indica \"SA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225513", "es": "Una llave de tarjeta con una marca que indica \"TA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225514", "es": "Una llave de tarjeta con una marca que indica \"NA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225515", "es": "Una llave de tarjeta con una marca que indica \"HA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225516", "es": "Una llave de tarjeta con una marca que indica \"MA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225517", "es": "Una llave de tarjeta con una marca que indica \"YA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225518", "es": "Una llave de tarjeta con una marca que indica \"RA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225519", "es": "Una llave de tarjeta con una marca que indica \"WA\". Se encontró en el sótano de la mansión."}
+{"key": "items/nier_text#2225600", "es": "Una llave que se encontró en la mansión. Tiene la palabra \"luna\" escrita en ella. "}
+{"key": "items/nier_text#2225700", "es": "Una llave que se encontró en la mansión. Tiene la palabra \"estrella\" escrita en ella. "}
+{"key": "items/nier_text#2225800", "es": "Harina de calidad elaborada moliendo el mejor trigo minuciosamente."}
+{"key": "items/nier_text#2225900", "es": "Harina gruesa elaborada moliendo trigo seco y pasado sin demasiado cuidado."}
+{"key": "items/nier_text#2226000", "es": "Un frasco de perfume que contenía una fragancia un tanto vulgar."}
+{"key": "items/nier_text#2226100", "es": "Una caja que el cartero te ha pedido que entregues por él."}
+{"key": "items/nier_text#2226200", "es": "Una carta que te dio el cartero para la anciana del faro."}
+{"key": "items/nier_text#2226300", "es": "Un dispositivo que filtra y purifica el agua."}
+{"key": "items/nier_text#2226400", "es": "Una brújula real que sirve para orientarse en las tormentas de arena."}
+{"key": "items/nier_text#2226500", "es": "Un medicamento para paliar la tos de Yonah."}
+{"key": "items/nier_text#2226600", "es": "Un hilo de araña pegajoso y fuerte que se utiliza como pegamento."}
+{"key": "items/nier_text#2226700", "es": "Un libro de referencia sobre la fauna de las llanuras."}
+{"key": "items/nier_text#2226800", "es": "Un libro de referencia sobre los metales que pueden extraerse en las llanuras."}
+{"key": "items/nier_text#2226900", "es": "Un libro de referencia sobre la flora de las llanuras."}
+{"key": "items/nier_text#2227000", "es": "Parte de la colección de la biblioteca."}
+{"key": "items/nier_text#2227100", "es": "Parte de la colección de la biblioteca."}
+{"key": "items/nier_text#2227200", "es": "Un medicamento que hay que entregarle a la anciana."}
+{"key": "items/nier_text#2227300", "es": "Un medicamento potente que hay que entregarle a la anciana."}
+{"key": "items/nier_text#2227400", "es": "Un paquete que hay que llevar a Nido del Águila. ¡Es muy frágil!"}
+{"key": "items/nier_text#2227500", "es": "Un paquete que hay que llevar a Ciudad Costera. ¡Es muy frágil!"}
+{"key": "items/nier_text#2227600", "es": "Un libro lleno de recetas."}
+{"key": "items/nier_text#2227700", "es": "Un paquete que hay que llevar a Fachada. ¡Es muy frágil!"}
+{"key": "items/nier_text#2227800", "es": "Max las tenía en la boca incluso en el momento de su muerte."}
+{"key": "items/nier_text#2227900", "es": "Mercancía que se encontró en el agua. ¿Qué habrá en su interior?"}
+{"key": "items/nier_text#2228000", "es": "Mercancía que se encontró en el agua. ¿Qué habrá en su interior?"}
+{"key": "items/nier_text#2228100", "es": "Mercancía que se encontró en el agua. ¿Qué habrá en su interior?"}
+{"key": "items/nier_text#2228200", "es": "Mercancía que se encontró en el agua. ¿Qué habrá en su interior?"}
+{"key": "items/nier_text#2228300", "es": "Un paquete antiguo muy bien embalado."}
+{"key": "items/nier_text#2228400", "es": "Cuenta la leyenda que esta gema era en realidad el ojo de una sirena solitaria."}
+{"key": "items/nier_text#2228500", "es": "Unas hierbas muy potentes empleadas como materia prima\nen magia y alquimia."}
+{"key": "items/nier_text#2228600", "es": "Un potenciador de vigor."}
+{"key": "items/nier_text#2228700", "es": "Un objeto de la chatarrería. Es un medicamento muy útil."}
+{"key": "items/nier_text#2228800", "es": "Un medicamento que permite permanecer hasta siete días sin dormir."}
+{"key": "items/nier_text#2228900", "es": "Un antídoto para los frutos venenosos del Bosque de las Leyendas."}
+{"key": "items/nier_text#2229000", "es": "Un brazalete de oro que llevaba el cuerpo sin vida de un hombre."}
+{"key": "items/nier_text#2229100", "es": "Un cuchillo de cocina muy afilado de la armería de los hermanos."}
+{"key": "items/nier_text#2229200", "es": "Piezas de repuesto para el ascensor de la chatarrería."}
+{"key": "items/nier_text#2229300", "es": "Un mapa del tesoro demasiado antiguo y gastado para poder leerlo."}
+{"key": "items/nier_text#2229400", "es": "Un mapa del tesoro restaurado y, ahora, totalmente legible."}
+{"key": "items/nier_text#2229500", "es": "Un accesorio de jade para el pelo desgastado por su propietaria:\nuna esposa inquieta."}
+{"key": "items/nier_text#2229600", "es": "Una lista de los empleados del laboratorio."}
+{"key": "items/nier_text#2229700", "es": "Una caja fuerte portátil, pero recia. No se abre."}
+{"key": "items/nier_text#2229800", "es": "Una llave necesaria para abrir la caja fuerte portátil."}
+{"key": "items/nier_text#2229900", "es": "Un trozo de raíz del árbol enorme que se encuentra en el Santuario Perdido."}
+{"key": "items/nier_text#2230000", "es": "Una piedra que le muestra a su propietario lo que quiere ver."}
+{"key": "items/nier_text#2230100", "es": "Un lazo para el pelo de una chica. ¡Es precioso!"}
+{"key": "items/nier_text#2230200", "es": "Un lazo precioso que Yonah llevaba en el pelo."}
+{"key": "items/nier_text#2230300", "es": "Una llave de bronce encontrada en el Santuario Perdido."}
+{"key": "items/nier_text#2230400", "es": "Una llave de latón encontrada en el Santuario Perdido."}
+{"key": "items/nier_text#2230500", "es": "El colmillo de un jabalí viejo y astuto. Los guerreros que lo portan\nse ganan el respeto de los demás jabalíes."}
+{"key": "items/nier_text#2230600", "es": "Una guía para la élite cultural. Léela y sacia tus ansias de conocimiento."}
+{"key": "items/nier_text#2232000", "es": "Una carta de Yonah."}
+{"key": "items/nier_text#2232100", "es": "Una carta de Yonah."}
+{"key": "items/nier_text#2232200", "es": "Una carta de Yonah."}
+{"key": "items/nier_text#2232300", "es": "Una carta del amante desaparecido de la anciana del faro."}
+{"key": "items/nier_text#2232400", "es": "Una carta del amante desaparecido de la anciana del faro."}
+{"key": "items/nier_text#2232500", "es": "Una carta del amante desaparecido de la anciana del faro."}
+{"key": "items/nier_text#2232600", "es": "Una carta del alcalde que vive en el Bosque de las Leyendas."}
+{"key": "items/nier_text#2232700", "es": "Una petición del cartero de Ciudad Costera."}
+{"key": "items/nier_text#2232800", "es": "Una nota de agradecimiento del cartero de Ciudad Costera."}
+{"key": "items/nier_text#2232900", "es": "Una invitación de un remitente desconocido."}
+{"key": "items/nier_text#2233000", "es": "Un anuncio de la armería de los hermanos."}
+{"key": "items/nier_text#2233100", "es": "Una invitación de boda del rey de Fachada."}
+{"key": "items/nier_text#2233200", "es": "Una carta del rey de Fachada."}
+{"key": "items/nier_text#2233300", "es": "Un documento con información sobre un antiguo proyecto de investigación."}
+{"key": "items/nier_text#2233400", "es": "Un documento con información sobre un antiguo proyecto de investigación."}
+{"key": "items/nier_text#2233500", "es": "Un documento con información sobre un antiguo proyecto de investigación."}
+{"key": "items/nier_text#2233600", "es": "Un documento con información sobre un antiguo proyecto de investigación."}
+{"key": "items/nier_text#2233700", "es": "Una carta del alcalde de Ciudad Costera para el jefe de Nido del Águila."}
+{"key": "items/nier_text#2233800", "es": "Una carta de la compañía de Ciudad Costera para la armería de los hermanos."}
+{"key": "items/nier_text#2233900", "es": "Una carta sobre la actividad de las Sombras en Nido del Águila."}
+{"key": "items/nier_text#2234000", "es": "Una carta de un chico para su amada, que se encuentra muy lejos."}
+{"key": "items/nier_text#2234100", "es": "Novedades de Emil."}
+{"key": "items/nier_text#2234200", "es": "Una carta de la armería de los hermanos avisando de que han completado\nla mejora de tu arma."}
+{"key": "items/nier_text#2234300", "es": "La respuesta del jefe de Nido del Águila a la consulta de Popola."}
+{"key": "items/nier_text#2235200", "es": "Un documento con información sobre el proyecto Gestalt."}
+{"key": "items/nier_text#2235300", "es": "Un documento con información sobre el proyecto Gestalt."}
+{"key": "items/nier_text#2235400", "es": "Un documento con información sobre el proyecto Gestalt."}
+{"key": "items/nier_text#2235500", "es": "Un documento con información sobre el proyecto Gestalt."}
+{"key": "items/nier_text#2251200", "es": "Un mapa de toda la región."}
+{"key": "items/nier_text#2251500", "es": "Un mapa de la aldea de <NIER>."}
+{"key": "items/nier_text#2251600", "es": "Un mapa de la zona cercana al Santuario Perdido."}
+{"key": "items/nier_text#2251700", "es": "Un mapa del Santuario Perdido."}
+{"key": "items/nier_text#2251800", "es": "Un mapa de Nido del Águila."}
+{"key": "items/nier_text#2251900", "es": "Un mapa de Ciudad Costera."}
+{"key": "items/nier_text#2252000", "es": "Un mapa del desierto."}
+{"key": "items/nier_text#2252100", "es": "Un mapa de Fachada."}
+{"key": "items/nier_text#2252200", "es": "Un mapa del Templo Árido."}
+{"key": "items/nier_text#2252300", "es": "Un mapa de la zona cercana a la chatarrería."}
+{"key": "items/nier_text#2252400", "es": "Un mapa de la chatarrería."}
+{"key": "items/nier_text#2252500", "es": "Un mapa de la mansión."}
+{"key": "items/nier_text#2252600", "es": "Un mapa del Bosque de las Leyendas."}
+{"key": "items/nier_text#2252700", "es": "Un mapa de las instalaciones subterráneas."}
+{"key": "items/nier_text#2252900", "es": "Un mapa del castillo del Señor de las sombras."}
+{"key": "items/nier_text#2253100", "es": "Un mapa de las llanuras del norte."}
+{"key": "items/nier_text#2253200", "es": "Un mapa de las llanuras del sur."}
+{"key": "items/nier_text#2253300", "es": "Un mapa de la carretera del este."}
+{"key": "items/nier_text#2253500", "es": "Un mapa de Tokio."}
+{"key": "items/nier_text#3000000", "es": "Hoja sin nombre"}
+{"key": "items/nier_text#3000100", "es": "Daga fénix"}
+{"key": "items/nier_text#3000200", "es": "Azote de bestias"}
+{"key": "items/nier_text#3000300", "es": "Susurro del laberinto"}
+{"key": "items/nier_text#3000400", "es": "Abrazo del idiota"}
+{"key": "items/nier_text#3000500", "es": "Señor antiguo"}
+{"key": "items/nier_text#3000600", "es": "Renacer"}
+{"key": "items/nier_text#3000700", "es": "Garra de sierpe terráquea"}
+{"key": "items/nier_text#3000800", "es": "Daga del nirvana"}
+{"key": "items/nier_text#3000900", "es": "Alzamiento lunar"}
+{"key": "items/nier_text#3001000", "es": "Hoja traicionera"}
+{"key": "items/nier_text#3001100", "es": "Espada de hojas de lirio"}
+{"key": "items/nier_text#3001200", "es": "Fe"}
+{"key": "items/nier_text#3001300", "es": "Tubería de hierro"}
+{"key": "items/nier_text#3001400", "es": "Kusanagi"}
+{"key": "items/nier_text#3001500", "es": "Espada fénix"}
+{"key": "items/nier_text#3001600", "es": "Señor de bestias"}
+{"key": "items/nier_text#3001700", "es": "Canción del laberinto"}
+{"key": "items/nier_text#3001800", "es": "Lamento del idiota"}
+{"key": "items/nier_text#3001900", "es": "Colmillo de las gemelas"}
+{"key": "items/nier_text#3002000", "es": "Hacha de decapitación"}
+{"key": "items/nier_text#3002100", "es": "Hacha vil"}
+{"key": "items/nier_text#3002200", "es": "Voluntad férrea"}
+{"key": "items/nier_text#3002300", "es": "Fugacidad"}
+{"key": "items/nier_text#3002400", "es": "Lanza fénix"}
+{"key": "items/nier_text#3002500", "es": "Maldición bestial"}
+{"key": "items/nier_text#3002600", "es": "Grito del laberinto"}
+{"key": "items/nier_text#3002700", "es": "Pacto del idiota"}
+{"key": "items/nier_text#3002800", "es": "Reina diabólica"}
+{"key": "items/nier_text#3002900", "es": "Amanecer"}
+{"key": "items/nier_text#3003000", "es": "Lanza del usurpador"}
+{"key": "items/nier_text#3003100", "es": "Lanza dracónica"}
+{"key": "items/nier_text#3003200", "es": "Lanza sagrada del capitán"}
+{"key": "items/nier_text#3200000", "es": "Una espada sencilla forjada por un herrero de la aldea. No es muy apta para el combate."}
+{"key": "items/nier_text#3200100", "es": "Espada ceremonial creada con plumas del legendario pájaro de fuego. Nunca se ha usado como arma."}
+{"key": "items/nier_text#3200200", "es": "Una espada adornada con un motivo repugnante. Su fina hoja parece querer desaparecer de la vista."}
+{"key": "items/nier_text#3200300", "es": "Forjada con acero y colmillos de bestias. Debe su color a la sangre de incontables sacrificios. "}
+{"key": "items/nier_text#3200400", "es": "Una espada creada después de que un hombre, cegado por la furia, encerrase a un dragón maldito."}
+{"key": "items/nier_text#3200500", "es": "Un antiguo señor de la guerra asesinaba con ella a sus súbditos, esperando obtener la vida eterna."}
+{"key": "items/nier_text#3200600", "es": "Una espada única de hoja redonda. La leyenda cuenta que arrebata al que la blande su fuerza vital."}
+{"key": "items/nier_text#3200700", "es": "Hecha con el fósil de una bestia antigua. Poco manejable, pero se puede forjar más para mejorarla."}
+{"key": "items/nier_text#3200800", "es": "Un grupo de chicas utilizó esta espada para consagrar con su sangre un templo recién construido."}
+{"key": "items/nier_text#3200900", "es": "El arma de un espadachín ciego. Al brillar en la oscuridad, su portador es un blanco fácil."}
+{"key": "items/nier_text#3201000", "es": "Cuando un hombre que ha perdido su camino blande esta espada, la hoja se vuelve roma como madera."}
+{"key": "items/nier_text#3201100", "es": "Espada que perteneció a una mujer tan bella que hacía que los hombres suplicaran por su muerte."}
+{"key": "items/nier_text#3201200", "es": "Una espada portada por el siervo más leal del mundo. Su hoja es tan recta como esa lealtad."}
+{"key": "items/nier_text#3201300", "es": "Una reliquia de la época civilizada. Su aroma oxidado se debe a la sangre de incautos desafiantes."}
+{"key": "items/nier_text#3202000", "es": "Un hombre usó esta espada para aniquilar a la bestia de ocho cabezas que secuestró a su prometida."}
+{"key": "items/nier_text#3202100", "es": "Una gran espada usada por guardias de templo, supuestamente hecha con plumas de pájaro de fuego."}
+{"key": "items/nier_text#3202200", "es": "Una espada monstruosa lista para eliminar a aquel que cuestione el derecho divino de su portador."}
+{"key": "items/nier_text#3202300", "es": "Una espada hecha de metal y cuernos de bestias. Su pálido brillo te sumerge en el laberinto."}
+{"key": "items/nier_text#3202400", "es": "Un arma con un adorno de un dragón heroico, utilizada por un hombre que intentó salvar el mundo."}
+{"key": "items/nier_text#3202500", "es": "Un hacha gigante y maldita, bañada en sangre de gemelos antes de ser presentada a los dioses."}
+{"key": "items/nier_text#3202600", "es": "La locura llevó a un hombre a atacar con esta hacha al novio de su hija, la cual recibió el golpe."}
+{"key": "items/nier_text#3202700", "es": "Un mago de alma pútrida impregnó esta hacha con la esencia de un lagarto de fuego. "}
+{"key": "items/nier_text#3202800", "es": "Una espada enorme que pesa más con cada muerte, ya que la sangre y la carne se agarran a la hoja."}
+{"key": "items/nier_text#3204000", "es": "A un caballero le conmovió tanto el pesar de un mendigo que quitó todos los adornos a esta lanza."}
+{"key": "items/nier_text#3204100", "es": "Forjada con plumas de pájaro de fuego por unos monjes, esta lanza fue creada para la autodefensa."}
+{"key": "items/nier_text#3204200", "es": "Un noble encargó el forjado de esta monstruosa arma como símbolo para el mundo de su poder."}
+{"key": "items/nier_text#3204300", "es": "Hecha de metal y garras de bestias, esta devastadora lanza está llena de odio hacia el mundo."}
+{"key": "items/nier_text#3204400", "es": "Una lanza nacida de un pacto con un antiguo dragón rojo."}
+{"key": "items/nier_text#3204500", "es": "La lanza favorita de una reina cuyas ansias de poder la llevaron a matar a todas sus nueras."}
+{"key": "items/nier_text#3204600", "es": "La punta de esta lanza está tan afilada que todos a los que roza mueren al instante y sin dolor."}
+{"key": "items/nier_text#3204700", "es": "Una lanza utilizada por el doble de un príncipe para matarlo. El traidor fue ejecutado con ella."}
+{"key": "items/nier_text#3204800", "es": "Una lanza que simboliza un pacto entre un gran señor de la guerra y un antiguo dragón."}
+{"key": "items/nier_text#3204900", "es": "Una lanza blandida por un monje guerrero que sacrificó su vida para proteger a sus camaradas."}
+{"key": "items/nier_text#3210000", "es": "Una espada sencilla forjada por un herrero de la aldea. No es muy apta para el combate."}
+{"key": "items/nier_text#3210100", "es": "Espada ceremonial creada con plumas del legendario pájaro de fuego. Nunca se ha usado como arma."}
+{"key": "items/nier_text#3210200", "es": "Una espada adornada con un motivo repugnante. Su fina hoja parece querer desaparecer de la vista."}
+{"key": "items/nier_text#3210300", "es": "Forjada con acero y colmillos de bestias. Debe su color a la sangre de incontables sacrificios. "}
+{"key": "items/nier_text#3210400", "es": "Una espada creada después de que un hombre, cegado por la furia, encerrase a un dragón maldito."}
+{"key": "items/nier_text#3210500", "es": "Un antiguo señor de la guerra asesinaba con ella a sus súbditos, esperando obtener la vida eterna."}
+{"key": "items/nier_text#3210600", "es": "Una espada única de hoja redonda. La leyenda cuenta que arrebata al que la blande su fuerza vital."}
+{"key": "items/nier_text#3210700", "es": "Hecha con el fósil de una bestia antigua. Poco manejable, pero se puede forjar más para mejorarla."}
+{"key": "items/nier_text#3210800", "es": "Un grupo de chicas utilizó esta espada para consagrar con su sangre un templo recién construido."}
+{"key": "items/nier_text#3210900", "es": "El arma de un espadachín ciego. Al brillar en la oscuridad, su portador es un blanco fácil."}
+{"key": "items/nier_text#3211000", "es": "Cuando un hombre que ha perdido su camino blande esta espada, la hoja se vuelve roma como madera."}
+{"key": "items/nier_text#3211100", "es": "Espada que perteneció a una mujer tan bella que hacía que los hombres suplicaran por su muerte."}
+{"key": "items/nier_text#3211200", "es": "Una espada portada por el siervo más leal del mundo. Su hoja es tan recta como esa lealtad."}
+{"key": "items/nier_text#3211300", "es": "Una reliquia de la época civilizada. Su aroma oxidado se debe a la sangre de incautos desafiantes."}
+{"key": "items/nier_text#3212000", "es": "Un hombre usó esta espada para aniquilar a la bestia de ocho cabezas que secuestró a su prometida."}
+{"key": "items/nier_text#3212100", "es": "Una gran espada usada por guardias de templo, supuestamente hecha con plumas de pájaro de fuego."}
+{"key": "items/nier_text#3212200", "es": "Una espada monstruosa lista para eliminar a aquel que cuestione el derecho divino de su portador."}
+{"key": "items/nier_text#3212300", "es": "Una espada hecha de metal y cuernos de bestias. Su pálido brillo te sumerge en el laberinto."}
+{"key": "items/nier_text#3212400", "es": "Un arma con un adorno de un dragón heroico, utilizada por un hombre que intentó salvar el mundo."}
+{"key": "items/nier_text#3212500", "es": "Un hacha gigante y maldita, bañada en sangre de gemelos antes de ser presentada a los dioses."}
+{"key": "items/nier_text#3212600", "es": "La locura llevó a un hombre a atacar con esta hacha al novio de su hija, la cual recibió el golpe."}
+{"key": "items/nier_text#3212700", "es": "Un mago de alma pútrida impregnó esta hacha con la esencia de un lagarto de fuego. "}
+{"key": "items/nier_text#3212800", "es": "Una espada enorme que pesa más con cada muerte, ya que la sangre y la carne se agarran a la hoja."}
+{"key": "items/nier_text#3214000", "es": "A un caballero le conmovió tanto el pesar de un mendigo que quitó todos los adornos a esta lanza."}
+{"key": "items/nier_text#3214100", "es": "Forjada con plumas de pájaro de fuego por unos monjes, esta lanza fue creada para la autodefensa."}
+{"key": "items/nier_text#3214200", "es": "Un noble encargó el forjado de esta monstruosa arma como símbolo para el mundo de su poder."}
+{"key": "items/nier_text#3214300", "es": "Hecha de metal y garras de bestias, esta devastadora lanza está llena de odio hacia el mundo."}
+{"key": "items/nier_text#3214400", "es": "Una lanza nacida de un pacto con un antiguo dragón rojo."}
+{"key": "items/nier_text#3214500", "es": "La lanza favorita de una reina cuyas ansias de poder la llevaron a matar a todas sus nueras."}
+{"key": "items/nier_text#3214600", "es": "La punta de esta lanza está tan afilada que todos a los que roza mueren al instante y sin dolor."}
+{"key": "items/nier_text#3214700", "es": "Una lanza utilizada por el doble de un príncipe para matarlo. El traidor fue ejecutado con ella."}
+{"key": "items/nier_text#3214800", "es": "Una lanza que simboliza un pacto entre un gran señor de la guerra y un antiguo dragón."}
+{"key": "items/nier_text#3214900", "es": "Una lanza blandida por un monje guerrero que sacrificó su vida para proteger a sus camaradas."}
+{"key": "items/nier_text#3220000", "es": "Una espada sencilla forjada por un herrero de la aldea. No es muy apta para el combate."}
+{"key": "items/nier_text#3220100", "es": "Espada ceremonial creada con plumas del legendario pájaro de fuego. Nunca se ha usado como arma."}
+{"key": "items/nier_text#3220200", "es": "Una espada adornada con un motivo repugnante. Su fina hoja parece querer desaparecer de la vista."}
+{"key": "items/nier_text#3220300", "es": "Forjada con acero y colmillos de bestias. Debe su color a la sangre de incontables sacrificios. "}
+{"key": "items/nier_text#3220400", "es": "Una espada creada después de que un hombre, cegado por la furia, encerrase a un dragón maldito."}
+{"key": "items/nier_text#3220500", "es": "Un antiguo señor de la guerra asesinaba con ella a sus súbditos, esperando obtener la vida eterna."}
+{"key": "items/nier_text#3220600", "es": "Una espada única de hoja redonda. La leyenda cuenta que arrebata al que la blande su fuerza vital."}
+{"key": "items/nier_text#3220700", "es": "Hecha con el fósil de una bestia antigua. Poco manejable, pero se puede forjar más para mejorarla."}
+{"key": "items/nier_text#3220800", "es": "Un grupo de chicas utilizó esta espada para consagrar con su sangre un templo recién construido."}
+{"key": "items/nier_text#3220900", "es": "El arma de un espadachín ciego. Al brillar en la oscuridad, su portador es un blanco fácil."}
+{"key": "items/nier_text#3221000", "es": "Cuando un hombre que ha perdido su camino blande esta espada, la hoja se vuelve roma como madera."}
+{"key": "items/nier_text#3221100", "es": "Espada que perteneció a una mujer tan bella que hacía que los hombres suplicaran por su muerte."}
+{"key": "items/nier_text#3221200", "es": "Una espada portada por el siervo más leal del mundo. Su hoja es tan recta como esa lealtad."}
+{"key": "items/nier_text#3221300", "es": "Una reliquia de la época civilizada. Su aroma oxidado se debe a la sangre de incautos desafiantes."}
+{"key": "items/nier_text#3222000", "es": "Un hombre usó esta espada para aniquilar a la bestia de ocho cabezas que secuestró a su prometida."}
+{"key": "items/nier_text#3222100", "es": "Una gran espada usada por guardias de templo, supuestamente hecha con plumas de pájaro de fuego."}
+{"key": "items/nier_text#3222200", "es": "Una espada monstruosa lista para eliminar a aquel que cuestione el derecho divino de su portador."}
+{"key": "items/nier_text#3222300", "es": "Una espada hecha de metal y cuernos de bestias. Su pálido brillo te sumerge en el laberinto."}
+{"key": "items/nier_text#3222400", "es": "Un arma con un adorno de un dragón heroico, utilizada por un hombre que intentó salvar el mundo."}
+{"key": "items/nier_text#3222500", "es": "Un hacha gigante y maldita, bañada en sangre de gemelos antes de ser presentada a los dioses."}
+{"key": "items/nier_text#3222600", "es": "La locura llevó a un hombre a atacar con esta hacha al novio de su hija, la cual recibió el golpe."}
+{"key": "items/nier_text#3222700", "es": "Un mago de alma pútrida impregnó esta hacha con la esencia de un lagarto de fuego. "}
+{"key": "items/nier_text#3222800", "es": "Una espada enorme que pesa más con cada muerte, ya que la sangre y la carne se agarran a la hoja."}
+{"key": "items/nier_text#3224000", "es": "A un caballero le conmovió tanto el pesar de un mendigo que quitó todos los adornos a esta lanza."}
+{"key": "items/nier_text#3224100", "es": "Forjada con plumas de pájaro de fuego por unos monjes, esta lanza fue creada para la autodefensa."}
+{"key": "items/nier_text#3224200", "es": "Un noble encargó el forjado de esta monstruosa arma como símbolo para el mundo de su poder."}
+{"key": "items/nier_text#3224300", "es": "Hecha de metal y garras de bestias, esta devastadora lanza está llena de odio hacia el mundo."}
+{"key": "items/nier_text#3224400", "es": "Una lanza nacida de un pacto con un antiguo dragón rojo."}
+{"key": "items/nier_text#3224500", "es": "La lanza favorita de una reina cuyas ansias de poder la llevaron a matar a todas sus nueras."}
+{"key": "items/nier_text#3224600", "es": "La punta de esta lanza está tan afilada que todos a los que roza mueren al instante y sin dolor."}
+{"key": "items/nier_text#3224700", "es": "Una lanza utilizada por el doble de un príncipe para matarlo. El traidor fue ejecutado con ella."}
+{"key": "items/nier_text#3224800", "es": "Una lanza que simboliza un pacto entre un gran señor de la guerra y un antiguo dragón."}
+{"key": "items/nier_text#3224900", "es": "Una lanza blandida por un monje guerrero que sacrificó su vida para proteger a sus camaradas."}
+{"key": "items/nier_text#3330000", "es": "Una espada sencilla forjada por un herrero de la aldea. No es muy apta para el combate."}
+{"key": "items/nier_text#3330100", "es": "Espada ceremonial creada con plumas del legendario pájaro de fuego. Nunca se ha usado como arma."}
+{"key": "items/nier_text#3330200", "es": "Una espada adornada con un motivo repugnante. Su fina hoja parece querer desaparecer de la vista."}
+{"key": "items/nier_text#3330300", "es": "Forjada con acero y colmillos de bestias. Debe su color a la sangre de incontables sacrificios. "}
+{"key": "items/nier_text#3330400", "es": "Una espada creada después de que un hombre, cegado por la furia, encerrase a un dragón maldito."}
+{"key": "items/nier_text#3330500", "es": "Un antiguo señor de la guerra asesinaba con ella a sus súbditos, esperando obtener la vida eterna."}
+{"key": "items/nier_text#3330600", "es": "Una espada única de hoja redonda. La leyenda cuenta que arrebata al que la blande su fuerza vital."}
+{"key": "items/nier_text#3330700", "es": "Hecha con el fósil de una bestia antigua. Poco manejable, pero se puede forjar más para mejorarla."}
+{"key": "items/nier_text#3330800", "es": "Un grupo de chicas utilizó esta espada para consagrar con su sangre un templo recién construido."}
+{"key": "items/nier_text#3330900", "es": "El arma de un espadachín ciego. Al brillar en la oscuridad, su portador es un blanco fácil."}
+{"key": "items/nier_text#3331000", "es": "Cuando un hombre que ha perdido su camino blande esta espada, la hoja se vuelve roma como madera."}
+{"key": "items/nier_text#3331100", "es": "Espada que perteneció a una mujer tan bella que hacía que los hombres suplicaran por su muerte."}
+{"key": "items/nier_text#3331200", "es": "Una espada portada por el siervo más leal del mundo. Su hoja es tan recta como esa lealtad."}
+{"key": "items/nier_text#3331300", "es": "Una reliquia de la época civilizada. Su aroma oxidado se debe a la sangre de incautos desafiantes."}
+{"key": "items/nier_text#3332000", "es": "Un hombre usó esta espada para aniquilar a la bestia de ocho cabezas que secuestró a su prometida."}
+{"key": "items/nier_text#3332100", "es": "Una gran espada usada por guardias de templo, supuestamente hecha con plumas de pájaro de fuego."}
+{"key": "items/nier_text#3332200", "es": "Una espada monstruosa lista para eliminar a aquel que cuestione el derecho divino de su portador."}
+{"key": "items/nier_text#3332300", "es": "Una espada hecha de metal y cuernos de bestias. Su pálido brillo te sumerge en el laberinto."}
+{"key": "items/nier_text#3332400", "es": "Un arma con un adorno de un dragón heroico, utilizada por un hombre que intentó salvar el mundo."}
+{"key": "items/nier_text#3332500", "es": "Un hacha gigante y maldita, bañada en sangre de gemelos antes de ser presentada a los dioses."}
+{"key": "items/nier_text#3332600", "es": "La locura llevó a un hombre a atacar con esta hacha al novio de su hija, la cual recibió el golpe."}
+{"key": "items/nier_text#3332700", "es": "Un mago de alma pútrida impregnó esta hacha con la esencia de un lagarto de fuego. "}
+{"key": "items/nier_text#3332800", "es": "Una espada enorme que pesa más con cada muerte, ya que la sangre y la carne se agarran a la hoja."}
+{"key": "items/nier_text#3334000", "es": "A un caballero le conmovió tanto el pesar de un mendigo que quitó todos los adornos a esta lanza."}
+{"key": "items/nier_text#3334100", "es": "Forjada con plumas de pájaro de fuego por unos monjes, esta lanza fue creada para la autodefensa."}
+{"key": "items/nier_text#3334200", "es": "Un noble encargó el forjado de esta monstruosa arma como símbolo para el mundo de su poder."}
+{"key": "items/nier_text#3334300", "es": "Hecha de metal y garras de bestias, esta devastadora lanza está llena de odio hacia el mundo."}
+{"key": "items/nier_text#3334400", "es": "Una lanza nacida de un pacto con un antiguo dragón rojo."}
+{"key": "items/nier_text#3334500", "es": "La lanza favorita de una reina cuyas ansias de poder la llevaron a matar a todas sus nueras."}
+{"key": "items/nier_text#3334600", "es": "La punta de esta lanza está tan afilada que todos a los que roza mueren al instante y sin dolor."}
+{"key": "items/nier_text#3334700", "es": "Una lanza utilizada por el doble de un príncipe para matarlo. El traidor fue ejecutado con ella."}
+{"key": "items/nier_text#3334800", "es": "Una lanza que simboliza un pacto entre un gran señor de la guerra y un antiguo dragón."}
+{"key": "items/nier_text#3334900", "es": "Una lanza blandida por un monje guerrero que sacrificó su vida para proteger a sus camaradas."}
+{"key": "items/nier_text#5000000", "es": "Ninguno"}
+{"key": "items/nier_text#5000100", "es": "Defender"}
+{"key": "items/nier_text#5000200", "es": "Esquivar"}
+{"key": "items/nier_text#5000300", "es": "Explosión oscura"}
+{"key": "items/nier_text#5000400", "es": "Fantasma oscuro"}
+{"key": "items/nier_text#5000500", "es": "Mano oscura"}
+{"key": "items/nier_text#5000600", "es": "Lanza oscura"}
+{"key": "items/nier_text#5000700", "es": "Remolino oscuro"}
+{"key": "items/nier_text#5000800", "es": "Voracidad oscura"}
+{"key": "items/nier_text#5000900", "es": "Muro oscuro"}
+{"key": "items/nier_text#5001000", "es": "Ejecución oscura"}
+{"key": "items/nier_text#8000000", "es": "Pah"}
+{"key": "items/nier_text#8000100", "es": "Paha"}
+{"key": "items/nier_text#8000200", "es": "Pahi"}
+{"key": "items/nier_text#8000300", "es": "Paho"}
+{"key": "items/nier_text#8000400", "es": "Pahu"}
+{"key": "items/nier_text#8000500", "es": "Pahal"}
+{"key": "items/nier_text#8000600", "es": "Pahil"}
+{"key": "items/nier_text#8000700", "es": "Pahol"}
+{"key": "items/nier_text#8000800", "es": "Pahul"}
+{"key": "items/nier_text#8000900", "es": "Pahuloth"}
+{"key": "items/nier_text#8001000", "es": "Var"}
+{"key": "items/nier_text#8001100", "es": "Vara"}
+{"key": "items/nier_text#8001200", "es": "Vari"}
+{"key": "items/nier_text#8001300", "es": "Varo"}
+{"key": "items/nier_text#8001400", "es": "Varu"}
+{"key": "items/nier_text#8001500", "es": "Varal"}
+{"key": "items/nier_text#8001600", "es": "Varil"}
+{"key": "items/nier_text#8001700", "es": "Varol"}
+{"key": "items/nier_text#8001800", "es": "Varul"}
+{"key": "items/nier_text#8001900", "es": "Varuloth"}
+{"key": "items/nier_text#8002000", "es": "Geb"}
+{"key": "items/nier_text#8002100", "es": "Geba"}
+{"key": "items/nier_text#8002200", "es": "Gebi"}
+{"key": "items/nier_text#8002300", "es": "Gebo"}
+{"key": "items/nier_text#8002400", "es": "Gebu"}
+{"key": "items/nier_text#8002500", "es": "Gebal"}
+{"key": "items/nier_text#8002600", "es": "Gebil"}
+{"key": "items/nier_text#8002700", "es": "Gebol"}
+{"key": "items/nier_text#8002800", "es": "Gebul"}
+{"key": "items/nier_text#8002900", "es": "Gebuloth"}
+{"key": "items/nier_text#8003000", "es": "Ul"}
+{"key": "items/nier_text#8003100", "es": "Ula"}
+{"key": "items/nier_text#8003200", "es": "Uli"}
+{"key": "items/nier_text#8003300", "es": "Ulo"}
+{"key": "items/nier_text#8003400", "es": "Ulu"}
+{"key": "items/nier_text#8003500", "es": "Ulal"}
+{"key": "items/nier_text#8003600", "es": "Ulil"}
+{"key": "items/nier_text#8003700", "es": "Ulol"}
+{"key": "items/nier_text#8003800", "es": "Ulul"}
+{"key": "items/nier_text#8003900", "es": "Ululoth"}
+{"key": "items/nier_text#8004000", "es": "Hod"}
+{"key": "items/nier_text#8004100", "es": "Hoda"}
+{"key": "items/nier_text#8004200", "es": "Hodi"}
+{"key": "items/nier_text#8004300", "es": "Hodo"}
+{"key": "items/nier_text#8004400", "es": "Hodu"}
+{"key": "items/nier_text#8004500", "es": "Hodal"}
+{"key": "items/nier_text#8004600", "es": "Hodil"}
+{"key": "items/nier_text#8004700", "es": "Hodol"}
+{"key": "items/nier_text#8004800", "es": "Hodul"}
+{"key": "items/nier_text#8004900", "es": "Hoduloth"}
+{"key": "items/nier_text#8005000", "es": "Bes"}
+{"key": "items/nier_text#8005100", "es": "Besa"}
+{"key": "items/nier_text#8005200", "es": "Besi"}
+{"key": "items/nier_text#8005300", "es": "Beso"}
+{"key": "items/nier_text#8005400", "es": "Besu"}
+{"key": "items/nier_text#8005500", "es": "Besal"}
+{"key": "items/nier_text#8005600", "es": "Besil"}
+{"key": "items/nier_text#8005700", "es": "Besol"}
+{"key": "items/nier_text#8005800", "es": "Besul"}
+{"key": "items/nier_text#8005900", "es": "Besuloth"}
+{"key": "items/nier_text#8006400", "es": "Lug"}
+{"key": "items/nier_text#8006500", "es": "Lugir"}
+{"key": "items/nier_text#8006600", "es": "Luges"}
+{"key": "items/nier_text#8006700", "es": "Lugka"}
+{"key": "items/nier_text#8006800", "es": "Lugza"}
+{"key": "items/nier_text#8006900", "es": "Lugira"}
+{"key": "items/nier_text#8007000", "es": "Lugesra"}
+{"key": "items/nier_text#8007100", "es": "Lugkarr"}
+{"key": "items/nier_text#8007200", "es": "Lugzarr"}
+{"key": "items/nier_text#8007300", "es": "Lugzarken"}
+{"key": "items/nier_text#8007400", "es": "Ot"}
+{"key": "items/nier_text#8007500", "es": "Otir"}
+{"key": "items/nier_text#8007600", "es": "Otes"}
+{"key": "items/nier_text#8007700", "es": "Otka"}
+{"key": "items/nier_text#8007800", "es": "Otza"}
+{"key": "items/nier_text#8007900", "es": "Otira"}
+{"key": "items/nier_text#8008000", "es": "Otesra"}
+{"key": "items/nier_text#8008100", "es": "Otkarr"}
+{"key": "items/nier_text#8008200", "es": "Otzarr"}
+{"key": "items/nier_text#8008300", "es": "Otzarken"}
+{"key": "items/nier_text#8008400", "es": "Mah"}
+{"key": "items/nier_text#8008500", "es": "Mahir"}
+{"key": "items/nier_text#8008600", "es": "Mahes"}
+{"key": "items/nier_text#8008700", "es": "Mahka"}
+{"key": "items/nier_text#8008800", "es": "Mahza"}
+{"key": "items/nier_text#8008900", "es": "Mahira"}
+{"key": "items/nier_text#8009000", "es": "Mahesra"}
+{"key": "items/nier_text#8009100", "es": "Mahkarr"}
+{"key": "items/nier_text#8009200", "es": "Mahzarr"}
+{"key": "items/nier_text#8009300", "es": "Mahzarken"}
+{"key": "items/nier_text#8009400", "es": "Ashur"}
+{"key": "items/nier_text#8009500", "es": "Ashurir"}
+{"key": "items/nier_text#8009600", "es": "Ashures"}
+{"key": "items/nier_text#8009700", "es": "Ashurka"}
+{"key": "items/nier_text#8009800", "es": "Ashurza"}
+{"key": "items/nier_text#8009900", "es": "Ashurira"}
+{"key": "items/nier_text#8010000", "es": "Ashuresra"}
+{"key": "items/nier_text#8010100", "es": "Ashurkarr"}
+{"key": "items/nier_text#8010200", "es": "Ashurzarr"}
+{"key": "items/nier_text#8010300", "es": "Ashurzarken"}
+{"key": "items/nier_text#8010400", "es": "Kon"}
+{"key": "items/nier_text#8010500", "es": "Konir"}
+{"key": "items/nier_text#8010600", "es": "Kones"}
+{"key": "items/nier_text#8010700", "es": "Konka"}
+{"key": "items/nier_text#8010800", "es": "Konza"}
+{"key": "items/nier_text#8010900", "es": "Konira"}
+{"key": "items/nier_text#8011000", "es": "Konesra"}
+{"key": "items/nier_text#8011100", "es": "Konkarr"}
+{"key": "items/nier_text#8011200", "es": "Konzarr"}
+{"key": "items/nier_text#8011300", "es": "Konzarken"}
+{"key": "items/nier_text#8011400", "es": "Sol"}
+{"key": "items/nier_text#8011500", "es": "Solir"}
+{"key": "items/nier_text#8011600", "es": "Soles"}
+{"key": "items/nier_text#8011700", "es": "Solka"}
+{"key": "items/nier_text#8011800", "es": "Solza"}
+{"key": "items/nier_text#8011900", "es": "Solira"}
+{"key": "items/nier_text#8012000", "es": "Solesra"}
+{"key": "items/nier_text#8012100", "es": "Solkarr"}
+{"key": "items/nier_text#8012200", "es": "Solzarr"}
+{"key": "items/nier_text#8012300", "es": "Solzarken"}

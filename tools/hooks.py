@@ -3,7 +3,7 @@ import re
 
 TAG_RX = re.compile(r"<[^>\r\n\t]+>")
 DUMMY_RX = re.compile(
-    r"^(?:レベル[１-４1-4]武器説明|貴重品(?:の説明)?[０-９0-9]+|メモの文章[０-９0-9]+|×)$"
+    r"^(?:レベル[１-４1-4]武器説明|貴重品(?:の説明)?[０-９0-9]+|メモの文章[０-９0-9]+|×|〆☆＠＆％＊※)$"
 )
 
 # Exact non-CJK Unicode codepoint ranges shared by FONT_MAIN_JP.PS3.BIN and FONT_MAIN.PS3.BIN (TNOF).

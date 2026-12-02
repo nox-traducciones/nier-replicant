@@ -44,6 +44,6 @@ Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un núm
 
 ## Qué se traduce
 
-- **T-6** Se excluyen mediante `hooks.excluded` los 156 marcadores de relleno sin usar en `TEXT/NIER_TEXT.TXD` (`レベル１武器説明`..`レベル４武器説明`, `貴重品５０`..`６２`, `貴重品の説明５０`..`６２`, `メモの文章６１`..`６３` y el símbolo aislado `×`).
+- **T-6** Se excluyen mediante `hooks.excluded` los 156 marcadores de relleno sin usar en `TEXT/NIER_TEXT.TXD` (`レベル１武器説明`..`レベル４武器説明`, `貴重品５０`..`６２`, `貴重品の説明５０`..`６２`, `メモの文章６１`..`６３` y el símbolo aislado `×`) y las 162 líneas de glifos crípticos literales `〆☆＠＆％＊※` (intraducibles en todos los idiomas oficiales de *ver. 1.22*).
 - **T-7** Solo se exportan y traducen las columnas de texto visible para el jugador; los IDs numéricos, etiquetas internas (`EID_*`, `SEID_*`, `IN_EID_*`, `NV_ID_*`), marcas de tiempo y columnas de idiomas no usados no se tocan.
 - **T-8** Toda línea no excluida se traduce completa: ninguna queda vacía, igual al original japonés ni con texto japonés sin traducir mezclado. (`vacia`, `sin_traducir`, `japones_mezclado`)
