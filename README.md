@@ -6,13 +6,13 @@ Traducción al español de *NieR Replicant* para PlayStation 3 (RPCS3), que port
 
 ## Instalar
 <!-- loc:install -->
-Necesitas tu propia copia de la versión japonesa de NieR Replicant para PlayStation 3 (BLJM-60223): una imagen .iso descifrada (p. ej. *.iso o *.desc.iso) o la carpeta descomprimida con PS3_GAME/USRDIR/MEDIA/STABLE.SDAT. En RPCS3, activa Write Color Buffers en la configuración de GPU.
+Necesitas tu propia copia de la versión japonesa de NieR Replicant para PlayStation 3 (BLJM-60223): una imagen .iso descifrada (p. ej. *.iso o *.dec.iso) o la carpeta descomprimida con PS3_GAME/USRDIR/MEDIA/STABLE.SDAT. En RPCS3, activa Write Color Buffers en la configuración de GPU.
 
 **Windows:**
 
 1. Descarga **nier-replicant-esp-install.exe** de la [última versión](https://github.com/nox-traducciones/nier-replicant/releases/latest). No hace falta Python.
 2. Ábrelo con doble clic, arrastra tu imagen `.iso` descifrada (o la carpeta del juego con `PS3_GAME`, o el archivo `STABLE.SDAT`) a la ventana y presiona Enter.
-3. Al lado de tu copia aparece otra, traducida: «NOMBRE (Español).iso» (o «NOMBRE (Español)»). Ábrela en RPCS3 (con **Write Color Buffers** activado en GPU) o en tu PS3. La original no se toca.
+3. Al lado de tu copia aparece otra, traducida: «NOMBRE (Español).dec.iso» (o «NOMBRE (Español).iso» / «NOMBRE (Español)»). Ábrela en RPCS3 (con **Write Color Buffers** activado en GPU) o en tu PS3. La original no se toca.
 
 <details>
 <summary>Linux o macOS</summary>

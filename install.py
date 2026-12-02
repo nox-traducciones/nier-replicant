@@ -98,9 +98,11 @@ def _resolve_input(raw_path: Path) -> tuple[str, Path, Path]:
 def _default_output(mode: str, src: Path) -> Path:
     if mode == "iso":
         low = src.name.lower()
-        if low.endswith(".desc.iso"):
-            base = src.name[:-len(".desc.iso")]
-            return src.with_name(f"{base} (Español).iso")
+        for compound in (".dec.iso", ".desc.iso"):
+            if low.endswith(compound):
+                base = src.name[:-len(compound)]
+                suffix = src.name[-len(compound):]
+                return src.with_name(f"{base} (Español){suffix}")
         return src.with_name(f"{src.stem} (Español){src.suffix}")
     if mode == "sdat":
         return src.with_name(f"{src.stem} (Español){src.suffix}")
